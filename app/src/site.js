@@ -9,7 +9,7 @@ document.querySelector('.foot').append(
     el('p', {}, 'Bahi Khata prepares mock drafts. It does not file anything, approve anything or replace a CA. A GST officer makes the decision.'),
     el('p', {}, el('a', { href: 'https://www.gst.gov.in', ...out }, 'Official GST portal'))),
   el('div', {}, el('h2', {}, 'Official documents used'),
-    el('ul', {}, documents.map(x => el('li', {}, el('a', { href: `/sources/${x.file}`, ...out }, x.name.replace(/, section \d+$/, ''))))),
+    el('ul', {}, [...documents, { file: 'notif-05-2026.pdf', name: 'Notification 05/2026-Central Tax' }, { file: 'law-now.txt', name: 'Act and Rules in today\'s wording, from ICAI, November 2025' }].map(x => el('li', {}, el('a', { href: `/sources/${x.file}`, ...out }, x.name.replace(/, section \d+$/, ''))))),
     el('p', {}, `Legal limits last checked on ${CHECKED_ON}.`)),
   el('div', {}, el('h2', {}, 'Your information'),
     el('p', {}, 'Your case stays in this browser tab and disappears when you close it. When AI speech is on, your speech, text and photos go to an outside AI service to be read, and it may use them to improve its products.')),

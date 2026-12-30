@@ -34,3 +34,9 @@ test('the quick check uses the real limits', () => {
   const far = quickCheck({ sells: 'goods', turnover: 1e5, interstate: true });
   assert.equal(far.path, 'REGULAR'); assert.equal(far.limit, null);
 });
+
+test('every document in the footer can be opened', async () => {
+  const { readFileSync, existsSync } = await import('node:fs');
+  const server = readFileSync(new URL('../server.js', import.meta.url), 'utf8'), footer = readFileSync(new URL('../src/site.js', import.meta.url), 'utf8');
+  for (const [, f] of footer.matchAll(/file: '([^']+)'/g)) { assert.ok(existsSync(new URL('../../sources/' + f, import.meta.url)), f); assert.ok(f.endsWith('.pdf') || server.includes(f.replace('.', '\\.')), f); }
+});

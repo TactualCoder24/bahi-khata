@@ -34,11 +34,12 @@ It works without a key, using Chrome's speech recognition and typed papers. For 
 ## How it works
 1. `app/src/gst/listen.js` and the AI model each read the sentence. If they disagree, Bahi Khata asks.
 2. `app/src/gst/rules.js` decides the path with ordinary code. AI never decides.
-3. `app/src/interview.js` asks a question only if an answer could change the result, and confirms a number only if a likely mishearing would change it.
-4. `app/src/gst/officer.js` checks papers against CBIC Instruction 03/2025-GST, the instruction officers follow.
-5. `app/src/pack.js` writes the decision pack, mock REG-01, mock REG-04 reply or CA brief.
+3. `app/ask.js` answers the owner's own questions. Code finds the right sections, AI writes a short answer and copies the words that prove it, and code rejects the answer if those words are not in the document or if it contains a number the document does not. It never answers "ask a CA".
+4. `app/src/interview.js` asks a question only if an answer could change the result, and confirms a number only if a likely mishearing would change it.
+5. `app/src/gst/officer.js` checks papers against CBIC Instruction 03/2025-GST, the instruction officers follow.
+6. `app/src/pack.js` writes the decision pack, mock REG-01, mock REG-04 reply or CA brief.
 
-Everything specific to GST is in `app/src/gst/`. Official documents are in `sources/`, and a test checks that every quote shown is really in them.
+Everything specific to GST is in `app/src/gst/`. Official documents are in `sources/`. Tests check that every fixed quote is really in them and is still the law today. `sources/law-now.txt` holds the current wording of the Act and Rules (to 31 October 2025, from ICAI's bare-law book) and the rules changed on 1 November 2026.
 
 ## Results so far (31 December 2026)
 **Typed sentences the rules were not written for (26 sentences, 52 facts)**
@@ -58,6 +59,8 @@ The rules were improved after seeing set 1, so the baseline flatters them: on fi
 
 These voices are synthetic, and bugs found with these clips were fixed, so they are no longer unseen. "Monthly 1 and a half lakhs" was read as half a lakh in this run; that is fixed and tested, but the table is unchanged. The unnoticed error was "furniture" heard as "printing". Results vary between runs.
 
+**Owners' own questions (real AI):** 24 development questions, all as expected on their latest run. Two of them have no answer in the documents, and Bahi Khata said so. Of 6 new questions, 4 were right the first time and 2 were held back instead of guessed. Both now work, so those are no longer unseen. The expected answers were checked against the documents, not by a CA.
+
 **Paper photos:** 5 of 5 fictional papers handled correctly, including tilted, dim and Hindi ones. In later repeat runs some calls were refused by the free-tier limit; every answered call in the runs checked was right. In one earlier run the AI accepted a blurred bill, so the app now measures blur itself.
 
 **Misheard numbers (simulation, 259 trials):** never confirming gives 52 wrong paths; always confirming gives 0 with 259 extra questions; Bahi Khata gives 0 with 117. The mishearings come from Bahi Khata's own list, so this shows the logic works, not how microphones perform.
@@ -66,14 +69,14 @@ These voices are synthetic, and bugs found with these clips were fixed, so they 
 - AI replies: about 1 second for text and 2 for speech or a photo (medians). The slowest was about 17 seconds, when the free tier was busy.
 - If the AI is busy, the server retries and switches model. If that fails, the recording is kept and can be sent again.
 - Cost now: nothing, on the free tier.
-- Paid estimate: about $0.003 a case (roughly 30 paise at an assumed ₹90 to the dollar). This uses measured tokens (about 500 in and 115 out per spoken answer, 1,180 in and 65 out per photo), 6 spoken answers, 2 photos, and list prices of $0.30 and $2.50 per million tokens. Check the current prices before quoting this.
+- Paid estimate: about $0.003 a case (roughly 30 paise at an assumed ₹90 to the dollar). This uses measured tokens (about 500 in and 115 out per spoken answer, 1,180 in and 65 out per photo), 6 spoken answers, 2 photos, and list prices of $0.30 and $2.50 per million tokens. Each question the owner asks adds about $0.0015, because the passages are sent along. Check the current prices before quoting this.
 
 ## Not yet tested
 - Real people's voices and accents, and real phone photos
 - Answers checked by a CA: `app/eval/ca-cases.csv`
 
 ## Known limits
-- The saved CGST Act is the September 2020 edition. Later changes must be checked, especially sections 10 and 23.
-- 16 states are covered. Others go to a person.
-- Restaurants asking for composition, agents, temporary stalls, reverse charge and handicrafts go to a person, but only if the owner mentions them. SEZ units and companies' papers are not covered or detected.
+- All states are covered. Four points the documents do not settle get a safe step and a ready brief: marketplace goods sellers between ₹20 lakh and ₹40 lakh, small handicraft makers selling to other states, exempt sellers who pay reverse charge, and restaurants wanting both composition and a delivery app. Goods missing from the rate chart are handled the same way.
+- The law text is current to 31 October 2025 plus Notification 05/2026. The rate chart is current to 31 March 2026. Later changes must be added by hand.
+- Agents, temporary stalls, reverse charge and handicrafts are noticed only if the owner mentions them. SEZ units and companies' papers are not covered or detected.
 - Mixed taxable and exempt sales are not analysed.

@@ -39,6 +39,7 @@ button:disabled { opacity: .7; cursor: progress; }
 .talk .done:last-child { font-size: 21px; line-height: 1.32; }
 .talk .confirm:last-child { background: var(--haldi); color: var(--ink); padding: 14px 16px; border-radius: 4px; font-size: 23px; }
 .talk .refuse { border-left: 4px solid var(--haldi); padding-left: 12px; }
+.talk q { display: block; font-size: 15px; font-weight: 400; line-height: 1.4; margin-top: 8px; border-left: 3px solid var(--thread); padding-left: 10px; }
 .talk .app a { display: block; font-size: 15px; font-weight: 500; margin-top: 6px; }
 .talk .explain:last-child { font-size: 20px; line-height: 1.35; }
 .talk .live { opacity: .85; font-style: italic; }

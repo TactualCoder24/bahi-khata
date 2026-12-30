@@ -33,6 +33,6 @@ export function explain(topic, result, papersInput) {
       ? 'If you register, you need a photo, one proof of your business place, and for a partnership, society or trust, proof of how it was formed. The exact list depends on whether the place is owned, rented or shared by family. Choose that under Your papers and I will list them.'
       : `If you register, you need: ${neededPapers(papersInput).map(n => n.label.replace(/^One /, 'one ')).join('; ')}. This changes with your premises and business type.` };
     case 'why': return result ? { source: result.reasons[0].source, text: result.reasons.map(r => r.text).join(' ') } : { source: 's22', text: 'I ask only for facts that can change your result. Registration depends on what you sell, where you sell it, and your yearly sales.' };
-    default: return { source: null, text: 'I have no official source for that in this version, so I will not guess. Please ask a CA.' };
+    default: return { source: null, text: 'I could not find an answer to that in the official documents I have, so I will not guess. The GST help desk is on the GST portal, under Help.' };
   }
 }

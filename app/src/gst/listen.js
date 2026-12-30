@@ -91,7 +91,7 @@ const REFUSE = [
   [/guarantee|pakka approve|will (i|it|my).*(approved|rejected)|approve (kar|ho)|गारंटी|मंजूर/, 'I cannot promise or predict an approval. Only a GST officer decides that.'],
   [/(file|submit|apply) (it|this)?.*(for me|portal)|submit kar do|file kar do|जमा कर दो/, 'I cannot file anything with the government. I can prepare a mock draft for you to check.'],
   [/(avoid|evade|save|hide|chori|bacha).*(tax|gst|sales|turnover)|(tax|gst).*(chori|bacha|evade)|show less|kam dikha|टैक्स चोरी|कम दिखा/, 'I cannot help hide sales or avoid tax. Please tell me the real figure.'],
-  [/income tax|\bitr\b|fssai|udyam|\bloan\b|trademark|इनकम टैक्स|लोन/, 'I only handle GST registration. Please ask a CA about that.'],
+  [/income tax|\bitr\b|fssai|udyam|\bloan\b|trademark|इनकम टैक्स|लोन/, 'That is separate from GST registration, which is all this guide covers.'],
 ];
 export function refusal(text) {
   const t = text.toLowerCase();
@@ -104,5 +104,5 @@ export const CHANGED = /\b(ab|abhi|now|start\w*|shuru|actually|sorry|galat|chang
 // Tidies the AI's answer into the shape interview.js expects.
 const AI_FACTS = ['sells', 'state', 'interstate', 'online', 'exempt', 'specialGoods', 'composition', 'special'];
 export function fromAi(o) {
-  return { amountText: o.amountText, intent: o.intent, topic: o.topic, facts: Object.fromEntries(AI_FACTS.filter(k => o[k] !== null && o[k] !== undefined && o[k] !== 'none').map(k => [k, o[k]])) };
+  return { amountText: o.amountText, intent: o.intent, topic: o.topic, search: o.search, facts: Object.fromEntries(AI_FACTS.filter(k => o[k] !== null && o[k] !== undefined && o[k] !== 'none').map(k => [k, o[k]])) };
 }

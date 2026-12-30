@@ -12,3 +12,12 @@ for (const [id, s] of Object.entries(SOURCES))
 import { PARA_QUOTES } from '../src/gst/officer.js';
 const instruction = flat(readFileSync(new URL('../../sources/ins-03-2025.txt', import.meta.url), 'utf8').replace(/Page \d of 8/g, ''));
 for (const [para, quote] of Object.entries(PARA_QUOTES)) test(`${para}: quote is exact`, () => assert.ok(instruction.includes(flat(quote)), quote));
+
+import { ITEMS, gstFree } from '../src/gst/items.js';
+const rates = flat(readFileSync(new URL('../../sources/gst-rates-2026.txt', import.meta.url), 'utf8'));
+test('every everyday item is really in the official rate chart', () => { for (const i of ITEMS) assert.ok(rates.includes(flat(i.quote)), i.name); });
+test('unknown goods are not guessed', () => { assert.equal(gstFree('kirana store'), null); assert.equal(gstFree('khadi kapda'), null); assert.equal(gstFree('vegetables and clothes').value, 'no'); });
+
+const today = flat(readFileSync(new URL('../../sources/law-now.txt', import.meta.url), 'utf8')).replace(/[^a-z0-9]/g, '');
+for (const [id, s] of Object.entries(SOURCES)) if (/^cgst-(act|rules)/.test(s.file))
+  test(`${id}: the quote is still the law today`, () => assert.ok(today.includes(flat(s.quote).replace(/[^a-z0-9]/g, '')), s.quote));

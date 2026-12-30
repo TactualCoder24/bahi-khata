@@ -1,0 +1,2029 @@
+# Current wording of the GST registration law, used to answer owners' questions.
+# Act and Rules: as amended to 31 October 2025, taken from "GST Act(s) and Rule(s) - Bare Law", ICAI, November 2025. Footnotes, brackets and omission marks removed.
+# Rules 14B, 19, 20 and 21: Notification 05/2026-Central Tax, in force from 1 November 2026. Parts of that notification that start later are left out.
+@ section 9 | 39 | Levy and collection
+(1) Subject to the provisions of sub-section (2), there shall be levied a tax called the central
+goods and services tax on all intra-State supplies of goods or services or both, except on the
+supply of alcoholic liquor for human consumption and un-denatured extra neutral alcohol or
+rectified spirit used for manufacture of alcoholic liquor, for human consumption on the value
+determined under section 15 and at such rates, not exceeding twenty per cent., as may be notified
+by the Government on the recommendations of the Council and collected in such manner as may
+be prescribed and shall be paid by the taxable person.
+(2) The central tax on the supply of petroleum crude, high speed diesel, motor spirit (commonly
+known as petrol), natural gas and aviation turbine fuel shall be levied with effect from such date as
+may be notified by the Government on the recommendations of the Council.
+(3) The Government may, on the recommendations of the Council, by notification, specify
+categories of supply of goods or services or both, the tax on which shall be paid on reverse charge
+basis by the recipient of such goods or services or both and all the provisions of this Act shall
+apply to such recipient as if he is the person liable for paying the tax in relation to the supply of
+such goods or services or both.
+(4) The Government may, on the recommendations of the Council, by notification, specify a
+class of registered persons who shall, in respect of supply of specified categories of goods or
+services or both received from an unregistered supplier, pay the tax on reverse charge basis as
+the recipient of such supply of goods or services or both, and all the provisions of this Act shall
+apply to such recipient as if he is the person liable for paying the tax in relation to such supply of
+goods or services or both.
+(5) The Government may, on the recommendations of the Council, by notification, specify
+categories of services the tax on intra-State supplies of which shall be paid by the electronic
+commerce operator if such services are supplied through it, and all the provisions of this Act shall
+apply to such electronic commerce operator as if he is the supplier liable for paying the tax in
+relation to the supply of such services:
+Provided that where an electronic commerce operator does not have a physical presence in the
+taxable territory, any person representing such electronic commerce operator for any purpose in
+the taxable territory shall be liable to pay tax:
+Provided further that where an electronic commerce operator does not have a physical presence
+in the taxable territory and also he does not have a representative in the said territory, such
+electronic commerce operator shall appoint a person in the taxable territory for the purpose of
+paying tax and such person shall be liable to pay tax.
+@ section 10 | 40 | Composition levy
+(1) Notwithstanding anything to the contrary contained in this Act but subject to the provisions of
+sub-sections (3) and (4) of section 9, a registered person, whose aggregate turnover in the
+preceding financial year did not exceed fifty lakh rupees, may opt to pay, in lieu of the tax
+payable by him under sub-section (1) of section 9, an amount of tax calculated at such rate as
+may be prescribed, but not exceeding, -
+(a) one percent of the turnover in State or turnover in Union territory in case of a
+manufacturer,
+(b) two and a half percent of the turnover in State or turnover in Union territory in case of
+persons engaged in making supplies referred to in clause (b) of paragraph 6 of
+Schedule II, and
+(c) half percent of the turnover in State or turnover in Union territory in case of other
+suppliers,
+subject to such conditions and restrictions as may be prescribed:
+Provided that the Government may, by notification, increase the said limit of fifty lakh rupees to
+such higher amount, not exceeding one crore and fifty lakh rupees, as may be recommended
+by the Council:
+Provided further that a person who opts to pay tax under clause (a) or clause (b) or clause (c)
+may supply services (other than those referred to in clause (b) of paragraph 6 of Schedule II), of
+value not exceeding ten per cent. of turnover in a State or Union territory in the preceding financial
+year or five lakh rupees, whichever is higher.
+Explanation.- For the purposes of second proviso, the value of exempt supply of services
+provided by way of extending deposits, loans or advances in so far as the consideration is
+represented by way of interest or discount shall not be taken into account for determining the
+value of turnover in a State or Union territory.
+(2) The registered person shall be eligible to opt under sub-section (1), if :-
+(a) save as provided in sub-section (1), he is not engaged in the supply of services;
+(b) he is not engaged in making any supply of goods or services which are not leviable
+to tax under this Act;
+(c) he is not engaged in making any inter-State outward supplies of goods or services;
+(d) he is not engaged in making any supply of services through an electronic
+commerce operator who is required to collect tax at source under section 52;
+(e) he is not a manufacturer of such goods as may be notified by the Government on the
+recommendations of the Council; and
+(f) he is neither a casual taxable person nor a non-resident taxable person:
+Provided that where more than one registered persons are having the same Permanent Account
+Number issued under the Income-tax Act, 1961(43 of 1961), the registered person shall not be
+eligible to opt for the scheme under sub-section (1) unless all such registered persons opt to pay
+tax under that sub-section.
+(2A) Notwithstanding anything to the contrary contained in this Act, but subject to the provisions
+of sub-sections (3) and (4) of section 9, a registered person, not eligible to opt to pay tax under
+sub-section (1) and sub-section (2), whose aggregate turnover in the preceding financial year did
+not exceed fifty lakh rupees, may opt to pay, in lieu of the tax payable by him under sub-section (1)
+of section 9, an amount of tax calculated at such rate as may be prescribed, but not exceeding
+three per cent. of the turnover in State or turnover in Union territory, if he is not-
+(a) engaged in making any supply of goods or services which are not leviable to tax under
+this Act;
+(b) engaged in making any inter-State outward supplies of goods or services;
+(c) engaged in making any supply of services through an electronic commerce
+operator who is required to collect tax at source under section 52;
+(d) a manufacturer of such goods or supplier of such services as may be notified by the
+Government on the recommendations of the Council; and
+(e) a casual taxable person or a non-resident taxable person:
+Provided that where more than one registered person are having the same Permanent Account
+Number issued under the Income-tax Act, 1961 (43 of 1961), the registered person shall not be
+eligible to opt for the scheme under this sub-section unless all such registered persons opt to pay
+tax under this sub-section.
+(3) The option availed of by a registered person under sub-section (1) or subsection (2A), as
+the case may be, shall lapse with effect from the day on which his aggregate turnover during a
+financial year exceeds the limit specified under sub-section (1) or sub-section (2A), as the case
+may be.
+(4) A taxable person to whom the provisions of sub-section (1) or, as the case may be, sub-
+section (2A) apply shall not collect any tax from the recipient on supplies made by him nor shall
+he be entitled to any credit of input tax.
+(5) If the proper officer has reasons to believe that a taxable person has paid tax under sub-
+section (1) or sub-section (2A), as the case may be, despite not being eligible, such person
+shall, in addition to any tax that may be payable by him under any other provisions of this Act, be
+liable to a penalty and the provisions of section 73 or section 74 or section 74A shall, mutatis
+mutandis , apply for determination of tax and penalty.
+Explanation 1 .- For the purposes of computing aggregate turnover of a person for determining
+his eligibility to pay tax under this section, the expression "aggregate turnover " shall include the
+value of supplies made by such person from the 1st day of April of a financial year up to the date
+when he becomes liable for registration under this Act, but shall not include the value of exempt
+supply of services provided by way of extending deposits, loans or advances in so far as the
+consideration is represented by way of interest or discount.
+Explanation 2.- For the purposes of determining the tax payable by a person under this section,
+the expression " turnover in State or turnover in Union territory" shall not include the value of
+following supplies, namely:-
+(i) supplies from the first day of April of a financial year up to the date when such person
+becomes liable for registration under this Act; and
+(ii) exempt supply of services provided by way of extending deposits, loans or advances in
+so far as the consideration is represented by way of interest or discount.
+@ section 16 | 49 | Eligibility and conditions for taking input tax credit
+(1) Every registered person shall, subject to such conditions and restrictions as may be
+prescribed and in the manner specified in section 49, be entitled to take credit of input tax charged
+on any supply of goods or services or both to him which are used or intended to be used in the
+course or furtherance of his business and the said amount shall be credited to the electronic credit
+ledger of such person.
+(2) Notwithstanding anything contained in this section, no registered person shall be entitled to
+the credit of any input tax in respect of any supply of goods or services or both to him unless,-
+(a) he is in possession of a tax invoice or debit note issued by a supplier registered under
+this Act, or such other tax paying documents as may be prescribed;
+(aa) the details of the invoice or debit note referred to in clause (a) has been furnished by
+the supplier in the statement of outward supplies and such details have been
+communicated to the recipient of such invoice or debit note in the manner specified
+under section 37;
+(b) he has received the goods or services or both.
+Explanation.- For the purposes of this clause, it shall be deemed that the registered
+person has received the goods or, as the case may be, services-
+(i) where the goods are delivered by the supplier to a recipient or any other person on
+the direction of such registered person, whether acting as an agent or otherwise,
+before or during movement of goods, either by way of transfer of documents of title
+to goods or otherwise;
+(ii) where the services are provided by the supplier to any person on the direction of
+and on account of such registered person;
+(ba) the details of input tax credit in respect of the said supply communicated to such
+registered person under section 38 has not been restricted;
+(c) subject to the provisions of section 41 , the tax charged in respect of such supply
+has been actually paid to the Government, either in cash or through utilisation of input
+tax credit admissible in respect of the said supply; and
+(d) he has furnished the return under section 39:
+Provided that where the goods against an invoice are received in lots or instalments, the
+registered person shall be entitled to take credit upon receipt of the last lot or instalment:
+Provided further that where a recipient fails to pay to the supplier of goods or services or both,
+other than the supplies on which tax is payable on reverse charge basis, the amount towards the
+value of supply along with tax payable thereon within a period of one hundred and eighty days
+from the date of issue of invoice by the supplier, an amount equal to the input tax credit availed by
+the recipient shall be paid by him along with interest payable under section 50, in such manner
+as may be prescribed:
+Provided also that the recipient shall be entitled to avail of the credit of input tax on payment
+made by him to the supplier of the amount towards the value of supply of goods or services or
+both along with tax payable thereon.
+(3) Where the registered person has claimed depreciation on the tax component of the cost of
+capital goods and plant and machinery under the provisions of the Income tax Act, 1961 (43 of
+1961), the input tax credit on the said tax component shall not be allowed.
+(4) A registered person shall not be entitled to take input tax credit in respect of any invoice or
+debit note for supply of goods or services or both after the thirtieth day of November following
+the end of financial year to which such invoice or debit note pertains or furnishing of the
+relevant annual return, whichever is earlier.
+Provided that the registered person shall be entitled to take input tax credit after the due date of
+furnishing of the return under section 39 for the month of September, 2018 till the due date of
+furnishing of the return under the said section for the month of March, 2019 in respect of any
+invoice or invoice relating to such debit note for supply of goods or services or both made during
+the financial year 2017-18, the details of which have been uploaded by the supplier under sub-
+section (1) of section 37 till the due date for furnishing the details under sub-section (1) of said
+section for the month of March, 2019.
+(5) Notwithstanding anything contained in sub-section (4), in respect of an invoice or debit note
+for supply of goods or services or both pertaining to the Financial Years 2017- 18, 2018-19, 2019-
+20 and 2020-21, the registered person shall be entitled to take input tax credit in any return under
+section 39 which is filed upto the thirtieth day of November, 2021.
+(6) Where registration of a registered person is cancelled under section 29 and subsequently the
+cancellation of registration is revoked by any order, either under section 30 or pursuant to any
+order made by the Appellate Authority or the Appellate Tribunal or court and where availment of
+input tax credit in respect of an invoice or debit note was not restricted under sub-section (4) on
+the date of order of cancellation of registration, the said person shall be entitled to take the input
+tax credit in respect of such invoice or debit note for supply of goods or services or both, in a
+return under section 39,––
+(i) filed upto thirtieth day of November following the financial year to which such invoice or
+debit note pertains or furnishing of the relevant annual return, whichever is earlier; or
+(ii) for the period from the date of cancellation of registration or the effective date of
+cancellation of registration, as the case may be, till the date of order of revocation of
+cancellation of registration, where such return is filed within thirty days from the date of
+order of revocation of cancellation of registration,
+whichever is later.
+@ section 18 | 54 | Availability of credit in special circumstances
+(1) Subject to such conditions and restrictions as may be prescribed-
+(a) a person who has applied for registration under this Act within thirty days from the date
+on which he becomes liable to registration and has been granted such registration shall
+be entitled to take credit of input tax in respect of inputs held in stock and inputs
+contained in semi-finished or finished goods held in stock on the day immediately
+preceding the date from which he becomes liable to pay tax under the provisions of this
+Act;
+(b) a person who takes registration under sub-section (3) of section 25 shall be entitled to
+take credit of input tax in respect of inputs held in stock and inputs contained in semi-
+finished or finished goods held in stock on the day immediately preceding the date of
+grant of registration;
+(c) where any registered person ceases to pay tax under section 10, he shall be entitled to
+take credit of input tax in respect of inputs held in stock, inputs contained in semi-
+finished or finished goods held in stock and on capital goods on the day immediately
+preceding the date from which he becomes liable to pay tax under section 9:
+Provided that the credit on capital goods shall be reduced by such percentage points as
+may be prescribed;
+(d) where an exempt supply of goods or services or both by a registered person becomes a
+taxable supply, such person shall be entitled to take credit of input tax in respect of
+inputs held in stock and inputs contained in semi-finished or finished goods held in stock
+relatable to such exempt supply and on capital goods exclusively used for such exempt
+supply on the day immediately preceding the date from which such supply becomes
+taxable:
+Provided that the credit on capital goods shall be reduced by such percentage points as
+may be prescribed.
+(2) A registered person shall not be entitled to take input tax credit under sub-section (1) in
+respect of any supply of goods or services or both to him after the expiry of one year from the date
+of issue of tax invoice relating to such supply.
+(3) Where there is a change in the constitution of a registered person on account of sale,
+merger, demerger, amalgamation, lease or transfer of the business with the specific provisions for
+transfer of liabilities, the said registered person shall be allowed to transfer the input tax credit
+which remains unutilised in his electronic credit ledger to such sold, merged, demerged,
+amalgamated, leased or transferred business in such manner as may be prescribed.
+(4) Where any registered person who has availed of input tax credit opts to pay tax under section
+10 or, where the goods or services or both supplied by him become wholly exempt, he shall pay an
+amount, by way of debit in the electronic credit ledger or electronic cash ledger, equivalent to the
+credit of input tax in respect of inputs held in stock and inputs contained in semi-finished or
+finished goods held in stock and on capital goods, reduced by such percentage points as may be
+prescribed, on the day immediately preceding the date of exercising of such option or, as the case
+may be, the date of such exemption:
+Provided that after payment of such amount, the balance of input tax credit, if any, lying in his
+electronic credit ledger shall lapse.
+(5) The amount of credit under sub-section (1) and the amount payable under sub-section (4)
+shall be calculated in such manner as may be prescribed.
+(6) In case of supply of capital goods or plant and machinery, on which input tax credit has been
+taken, the registered person shall pay an amount equal to the input tax credit taken on the said
+capital goods or plant and machinery reduced by such percentage points as may be prescribed or
+the tax on the transaction value of such capital goods or plant and machinery determined under
+section 15, whichever is higher:
+Provided that where refractory bricks, moulds and dies, jigs and fixtures are supplied as scrap,
+the taxable person may pay tax on the transaction value of such goods determined under section
+15.
+@ section 22 | 58 | Persons liable for registration
+(1) Every supplier shall be liable to be registered under this Act in the State or Union territory,
+other than special category States, from where he makes a taxable supply of goods or services or
+both, if his aggregate turnover in a financial year exceeds twenty lakh rupees:
+Provided that where such person makes taxable supplies of goods or services or both from any of
+the special category States, he shall be liable to be registered if his aggregate turnover in a
+financial year exceeds ten lakh rupees:
+Provided further that the Government may, at the request of a special category State and on the
+recommendations of the Council, enhance the aggregate turnover referred to in the first proviso
+from ten lakh rupees to such amount, not exceeding twenty lakh rupees and subject to such
+conditions and limitations, as may be so notified:
+Provided also that the Government may, at the request of a State and on the recommendations
+of the Council, enhance the aggregate turnover from twenty lakh rupees to such amount not
+exceeding forty lakh rupees in case of supplier who is engaged exclusively in the supply of goods,
+subject to such conditions and limitations, as may be notified:
+Explanation.-For the purposes of this sub-section, a person shall be considered to be engaged
+exclusively in the supply of goods even if he is engaged in exempt supply of services provided by
+way of extending deposits, loans or advances in so far as the consideration is represented by way
+of interest or discount.
+(2) Every person who, on the day immediately preceding the appointed day, is registered or
+holds a licence under an existing law, shall be liable to be registered under this Act with effect
+from the appointed day.
+(3) Where a business carried on by a taxable person registered under this Act is transferred,
+whether on account of succession or otherwise, to another person as a going concern, the
+transferee or the successor, as the case may be, shall be liable to be registered with effect from
+the date of such transfer or succession.
+(4) Notwithstanding anything contained in sub-sections (1) and (3), in a case of transfer pursuant
+to sanction of a scheme or an arrangement for amalgamation or, as the case may be, demerger of
+two or more companies pursuant to an order of a High Court, Tribunal or otherwise, the transferee
+shall be liable to be registered, with effect from the date on which the Registrar of Companies
+issues a certificate of incorporation giving effect to such order of the High Court or Tribunal.
+Explanation.- For the purposes of this section,-
+(i) the expression "aggregate turnover" shall include all supplies made by the taxable person,
+whether on his own account or made on behalf of all his principals;
+(ii) the supply of goods, after completion of job work, by a registered job worker shall be treated
+as the supply of goods by the principal referred to in section 143, and the value of such
+goods shall not be included in the aggregate turnover of the registered job worker;
+(iii) the expression "special category States" shall mean the States as specified in sub-clause (g)
+of clause (4) of article 279A of the Constitution except the State of Jammu and Kashmir
+and States of Arunachal Pradesh, Assam, Himachal Pradesh, Meghalaya, Sikkim and
+Uttarakhand.
+@ section 23 | 59 | Persons not liable for registration
+(1) The following persons shall not be liable to registration, namely:-
+(a) any person engaged exclusively in the business of supplying goods or services or both
+that are not liable to tax or wholly exempt from tax under this Act or under the Integrated
+Goods and Services Tax Act;
+(b) an agriculturist, to the extent of supply of produce out of cultivation of land.
+(2) Notwithstanding anything to the contrary contained in sub-section (1) of section 22 or section
+24, the Government may, on the recommendations of the Council, by notification, subject to such
+conditions and restrictions as may be specified therein, specify the category of persons who may
+be exempted from obtaining registration under this Act.
+@ section 24 | 59 | Compulsory registration in certain cases
+Notwithstanding anything contained in sub-section (1) of section 22, the following categories of
+persons shall be required to be registered under this Act,-
+(i) persons making any inter-State taxable supply;
+(ii) casual taxable persons making taxable supply;
+(iii) persons who are required to pay tax under reverse charge;
+(iv) person who are required to pay tax under sub-section (5) of section 9;
+(v) non-resident taxable persons making taxable supply;
+(vi) persons who are required to deduct tax under section 51, whether or not separately
+registered under this Act;
+(vii) persons who make taxable supply of goods or services or both on behalf of other
+taxable persons whether as an agent or otherwise;
+(viii) Input Service Distributor, whether or not separately registered under this Act;
+(ix) persons who supply goods or services or both, other than supplies specified under sub-
+section (5) of section 9, through such electronic commerce operator who is required to
+collect tax at source under section 52;
+(x) every electronic commerce operator who is required to collect tax at source under
+section 52;
+(xi) every person supplying online information and database access or retrieval services
+from a place outside India to a person in India, other than a registered person;
+(xia) every person supplying online money gaming from a place outside India to a person in
+India; and
+(xii) such other person or class of persons as may be notified by the Government on the
+recommendations of the Council.
+@ section 25 | 60 | Procedure for registration
+(1) Every person who is liable to be registered under section 22 or section 24 shall apply for
+registration in every such State or Union territory in which he is so liable within thirty days from the
+date on which he becomes liable to registration, in such manner and subject to such conditions as
+may be prescribed:
+Provided that a casual taxable person or a non-resident taxable person shall apply for registration
+at least five days prior to the commencement of business:
+Provided further that a person having a unit, as defined in the Special Economic Zones Act,
+2005 (28 of 2005), in a Special Economic Zone or being a Special Economic Zone developer shall
+have to apply for a separate registration, as distinct from his place of business located outside the
+Special Economic Zone in the same State or Union territory.
+Explanation.-Every person who makes a supply from the territorial waters of India shall obtain
+registration in the coastal State or Union territory where the nearest point of the appropriate
+baseline is located.
+(2) A person seeking registration under this Act shall be granted a single registration in a State
+or Union territory:
+Provided that a person having multiple places of business in a State or Union territory may be
+granted a separate registration for each such place of business, subject to such conditions as may
+be prescribed.
+(3) A person, though not liable to be registered under section 22 or section 24 may get himself
+registered voluntarily, and all provisions of this Act, as are applicable to a registered person, shall
+apply to such person.
+(4) A person who has obtained or is required to obtain more than one registration, whether in
+one State or Union territory or more than one State or Union territory shall, in respect of each such
+registration, be treated as distinct persons for the purposes of this Act.
+(5) Where a person who has obtained or is required to obtain registration in a State or Union
+territory in respect of an establishment, has an establishment in another State or Union territory,
+then such establishments shall be treated as establishments of distinct persons for the purposes of
+this Act.
+(6) Every person shall have a Permanent Account Number issued under the Income- tax Act,
+1961 (43 of 1961) in order to be eligible for grant of registration:
+Provided that a person required to deduct tax under section 51 may have, in lieu of a Permanent
+Account Number, a Tax Deduction and Collection Account Number issued under the said Act in
+order to be eligible for grant of registration.
+(6A) Every registered person shall undergo authentication, or furnish proof of possession of
+Aadhaar number, in such form and manner and within such time as may be prescribed:
+Provided that if an Aadhaar number is not assigned to the registered person, such person shall be
+offered alternate and viable means of identification in such manner as Government may, on the
+recommendations of the Council, prescribe:
+Provided further that in case of failure to undergo authentication or furnish proof of possession of
+Aadhaar number or furnish alternate and viable means of identification, registration allotted to
+such person shall be deemed to be invalid and the other provisions of this Act shall apply as if
+such person does not have a registration.
+(6B) On and from the date of notification, every individual shall, in order to be eligible for grant of
+registration, undergo authentication, or furnish proof of possession of Aadhaar number, in such
+manner as the Government may, on the recommendations of the Council, specify in the said
+notification:
+Provided that if an Aadhaar number is not assigned to an individual, such individual shall be
+offered alternate and viable means of identification in such manner as the Government may, on
+the recommendations of the Council, specify in the said notification.
+(6C) On and from the date of notification, every person, other than an individual, shall, in order to
+be eligible for grant of registration, undergo authentication, or furnish proof of possession of
+Aadhaar number of the Karta, Managing Director, whole time Director, such number of partners,
+Members of Managing Committee of Association, Board of Trustees, authorised representative,
+authorised signatory and such other class of persons, in such manner, as the Government may, on
+the recommendations of the Council, specify in the said notification:
+Provided that where such person or class of persons have not been assigned the Aadhaar
+Number, such person or class of persons shall be offered alternate and viable means of
+identification in such manner as the Government may, on the recommendations of the Council,
+specify in the said notification.
+(6D) The provisions of sub-section (6A) or sub-section (6B) or sub-section (6C) shall not apply to
+such person or class of persons or any State or Union territory or part thereof, as the Government
+may, on the recommendations of the Council, specify by notification.
+Explanation. For the purposes of this section, the expression - "Aadhaar number" - shall have the
+same meaning as assigned to it in clause (a) of section 2 of the Aadhaar (Targeted Delivery of
+Financial and Other Subsidies, Benefits and Services) Act, 2016 (18 of 2016).
+(7) Notwithstanding anything contained in sub-section (6), a non-resident taxable person may be
+granted registration under sub-section (1) on the basis of such other documents as may be
+prescribed.
+(8) Where a person who is liable to be registered under this Act fails to obtain registration, the
+proper officer may, without prejudice to any action which may be taken under this Act or under any
+other law for the time being in force, proceed to register such person in such manner as may be
+prescribed.
+(9) Notwithstanding anything contained in sub-section (1),-
+(a) any specialised agency of the United Nations Organisation or any Multilateral Financial
+Institution and Organisation notified under the United Nations (Privileges and
+Immunities) Act, 1947 (46 of 1947), Consulate or Embassy of foreign countries; and
+(b) any other person or class of persons, as may be notified by the Commissioner, shall be
+granted a Unique Identity Number in such manner and for such purposes, including
+refund of taxes on the notified supplies of goods or services or both received by them,
+as may be prescribed.
+(10) The registration or the Unique Identity Number shall be granted or rejected after due
+verification in such manner and within such period as may be prescribed.
+(11) A certificate of registration shall be issued in such form and with effect from such date as
+may be prescribed
+(12) A registration or a Unique Identity Number shall be deemed to have been granted after the
+expiry of the period prescribed under sub-section (10), if no deficiency has been communicated to
+the applicant within that period.
+@ section 26 | 62 | Deemed registration
+(1) The grant of registration or the Unique Identity Number under the State Goods and Services
+Tax Act or the Union Territory Goods and Services Tax Act shall be deemed to be a grant of
+registration or the Unique Identity Number under this Act subject to the condition that the
+application for registration or the Unique Identity Number has not been rejected under this Act
+within the time specified in sub-section (10) of section 25.
+(2) Notwithstanding anything contained in sub-section (10) of section 25, any rejection of
+application for registration or the Unique Identity Number under the State Goods and Services Tax
+Act or the Union Territory Goods and Services Tax Act shall be deemed to be a rejection of
+application for registration under this Act.
+@ section 27 | 62 | Special provisions relating to casual taxable person and non-resident taxable person
+(1) The certificate of registration issued to a casual taxable person or a non-resident taxable
+person shall be valid for the period specified in the application for registration or ninety days from
+the effective date of registration, whichever is earlier and such person shall make taxable supplies
+only after the issuance of the certificate of registration:
+Provided that the proper officer may, on sufficient cause being shown by the said taxable person,
+extend the said period of ninety days by a further period not exceeding ninety days.
+(2) A casual taxable person or a non-resident taxable person shall, at the time of submission of
+application for registration under sub-section (1) of section 25, make an advance deposit of tax in
+an amount equivalent to the estimated tax liability of such person for the period for which the
+registration is sought:
+Provided that where any extension of time is sought under sub-section (1), such taxable person
+shall deposit an additional amount of tax equivalent to the estimated tax liability of such person for
+the period for which the extension is sought.
+(3) The amount deposited under sub-section (2) shall be credited to the electronic cash ledger of
+such person and shall be utilised in the manner provided under section 49.
+@ section 28 | 62 | Amendment of registration
+(1) Every registered person and a person to whom a Unique Identity Number has been assigned
+shall inform the proper officer of any changes in the information furnished at the time of
+registration or subsequent thereto, in such form and manner and within such period as may be
+prescribed.
+(2) The proper officer may, on the basis of information furnished under subsection (1) or as
+ascertained by him, approve or reject amendments in the registration particulars in such manner
+and within such period as may be prescribed:
+Provided that approval of the proper officer shall not be required in respect of amendment of such
+particulars as may be prescribed:
+Provided further that the proper officer shall not reject the application for amendment in the
+registration particulars without giving the person an opportunity of being heard.
+(3) Any rejection or approval of amendments under the State Goods and Services Tax Act or the
+Union Territory Goods and Services Tax Act, as the case may be, shall be deemed to be a
+rejection or approval under this Act.
+@ section 29 | 63 | Cancellation or suspension of registration
+(1) The proper officer may, either on his own motion or on an application filed by the registered
+person or by his legal heirs, in case of death of such person, cancel the registration, in such
+manner and within such period as may be prescribed, having regard to the circumstances where,-
+(a) the business has been discontinued, transferred fully for any reason including death of
+the proprietor, amalgamated with other legal entity, demerged or otherwise disposed of;
+or
+(b) there is any change in the constitution of the business; or
+(c) the taxable person is no longer liable to be registered under section 22 or section 24 or
+intends to optout of the registration voluntarily made under sub-section (3) of section
+25:
+Provided that during pendency of the proceedings relating to cancellation of registration filed by
+the registered person, the registration may be suspended for such period and in such manner as
+may be prescribed.
+(2) The proper officer may cancel the registration of a person from such date, including any
+retrospective date, as he may deem fit, where,-
+(a) a registered person has contravened such provisions of the Act or the rules made
+thereunder as may be prescribed; or
+(b) a person paying tax under section 10 has not furnished the return for a financial year
+beyond three months from the due date of furnishing the said return; or
+(c) any registered person, other than a person specified in clause (b), has not furnished
+returns for a such continuous tax period as may be prescribed; or
+(d) any person who has taken voluntary registration under sub-section (3) of section 25 has
+not commenced business within six months from the date of registration; or
+(e) registration has been obtained by means of fraud, wilful misstatement or suppression of
+facts:
+Provided that the proper officer shall not cancel the registration without giving the person an
+opportunity of being heard:
+Provided further that during pendency of the proceedings relating to cancellation of registration,
+the proper officer may suspend the registration for such period and in such manner as may be
+prescribed.
+(3) the cancellation of registration under this section shall not affect the liability of the person to
+pay tax and other dues under this Act or to discharge any obligation under this Act or the rules
+made thereunder for any period prior to the date of cancellation whether or not such tax and other
+dues are determined before or after the date of cancellation.
+(4) The cancellation of registration under the State Goods and Services Tax Act or the Union
+Territory Goods and Services Tax Act, as the case may be, shall be deemed to be a cancellation
+of registration under this Act.
+(5) Every registered person whose registration is cancelled shall pay an amount, by way of debit
+in the electronic credit ledger or electronic cash ledger, equivalent to the credit of input tax in
+respect of inputs held in stock and inputs contained in semi-finished or finished goods held in
+stock or capital goods or plant and machinery on the day immediately preceding the date of such
+cancellation or the output tax payable on such goods, whichever is higher, calculated in such
+manner as may be prescribed:
+Provided that in case of capital goods or plant and machinery, the taxable person shall pay an
+amount equal to the input tax credit taken on the said capital goods or plant and machinery,
+reduced by such percentage points as may be prescribed or the tax on the transaction value of
+such capital goods or plant and machinery under section 15, whichever is higher.
+(6) The amount payable under sub-section (5) shall be calculated in such manner as may be
+prescribed.
+@ section 30 | 64 | Revocation of cancellation of registration
+(1) Subject to such conditions as may be prescribed, any registered person, whose registration is
+cancelled by the proper officer on his own motion, may apply to such officer for revocation of
+cancellation of the registration in such manner, within such time and subject to such conditions
+and restrictions, as may be prescribed
+(2) The proper officer may, in such manner and within such period as may be prescribed, by
+order, either revoke cancellation of the registration or reject the application:
+Provided that the application for revocation of cancellation of registration shall not be rejected
+unless the applicant has been given an opportunity of being heard.
+Provided further that such revocation of cancellation of registration shall be subject to such
+conditions and restrictions, as may be prescribed.
+(3) The revocation of cancellation of registration under the State Goods and Services Tax Act or
+the Union Territory Goods and Services Tax Act, as the case may be, shall be deemed to be a
+revocation of cancellation of registration under this Act.
+Rules 8-26 of the CGST Rules, 2017 corresponding to Chapter-VI of the CGST Act, 2017,
+are given at page nos. 166-186
+@ section 31 | 66 | Tax Invoice
+(1) A registered person supplying taxable goods shall, before or at the time of,-
+(a) removal of goods for supply to the recipient, where the supply involves movement of
+goods; or
+(b) delivery of goods or making available thereof to the recipient, in any other case, issue a
+tax invoice showing the description, quantity and value of goods, the tax charged
+thereon and such other particulars as may be prescribed:
+Provided that the Government may, on the recommendations of the Council, by notification,
+specify the categories of goods or supplies in respect of which a tax invoice shall be issued, within
+such time and in such manner as may be prescribed.
+(2) A registered person supplying taxable services shall, before or after the provision of service
+but within a prescribed period, issue a tax invoice, showing the description, value, tax charged
+thereon and such other particulars as may be prescribed:
+Provided that the Government may, on the recommendations of the Council, by notification,-
+(a) specify the categories of services or supplies in respect of which a tax invoice shall be
+issued, within such time and in such manner as may be prescribed;
+(b) subject to the condition mentioned therein, specify the categories of services in respect
+of which-
+(i) any other document issued in relation to the supply shall be deemed to be a tax
+invoice; or
+(ii) tax invoice may not be issued.
+(3) Notwithstanding anything contained in sub-sections (1) and (2)-
+(a) a registered person may, within one month from the date of issuance of certificate of
+registration and in such manner as may be prescribed, issue a revised invoice against
+the invoice already issued during the period beginning with the effective date of
+registration till the date of issuance of certificate of registration to him;
+(b) a registered person may not issue a tax invoice if the value of the goods or services or
+both supplied is less than two hundred rupees subject to such conditions and in such
+manner as may be prescribed;
+(c) a registered person supplying exempted goods or services or both or paying tax under
+the provisions of section 10 shall issue, instead of a tax invoice, a bill of supply
+containing such particulars and in such manner as may be prescribed:
+Provided that the registered person may not issue a bill of supply if the value of the
+goods or services or both supplied is less than two hundred rupees subject to such
+conditions and in such manner as may be prescribed;
+(d) a registered person shall, on receipt of advance payment with respect to any supply of
+goods or services or both, issue a receipt voucher or any other document, containing
+such particulars as may be prescribed, evidencing receipt of such payment;
+(e) where, on receipt of advance payment with respect to any supply of goods or services
+or both the registered person issues a receipt voucher, but subsequently no supply is
+made and no tax invoice is issued in pursuance thereof, the said registered person may
+issue to the person who had made the payment, a refund voucher against such
+payment;
+(f) a registered person who is liable to pay tax under sub-section (3) or subsection (4) of
+section 9 shall within the period as may be prescribed issue an invoice in respect of
+goods or services or both received by him from the supplier who is not registered on the
+date of receipt of goods or services or both;
+(g) a registered person who is liable to pay tax under sub-section (3) or subsection (4) of
+section 9 shall issue a payment voucher at the time of making payment to the supplier.
+Explanation – For the purposes of clause (f), the expression “supplier who is not registered”
+shall include the supplier who is registered solely for the purpose of deduction of tax under
+section 51.
+(4) In case of continuous supply of goods, where successive statements of accounts or
+successive payments are involved, the invoice shall be issued before or at the time each such
+statement is issued or, as the case may be, each such payment is received.
+(5) Subject to the provisions of clause (d) of sub-section (3), in case of continuous supply of
+services,-
+(a) where the due date of payment is ascertainable from the contract, the invoice shall be
+issued on or before the due date of payment;
+(b) where the due date of payment is not ascertainable from the contract, the invoice shall
+be issued before or at the time when the supplier of service receives the payment;
+(c) where the payment is linked to the completion of an event, the invoice shall be issued
+on or before the date of completion of that event.
+(6) In a case where the supply of services ceases under a contract before the completion of the
+supply, the invoice shall be issued at the time when the supply ceases and such invoice shall be
+issued to the extent of the supply made before such cessation.
+(7) Notwithstanding anything contained in sub-section (1), where the goods being sent or taken on
+approval for sale or return are removed before the supply takes place, the invoice shall be issued
+before or at the time of supply or six months from the date of removal, whichever is earlier.
+Explanation.-For the purposes of this section, the expression "tax invoice" shall include any
+revised invoice issued by the supplier in respect of a supply made earlier.
+@ section 32 | 67 | Prohibition of unauthorised collection of tax
+(1) A person who is not a registered person shall not collect in respect of any supply of goods or
+services or both any amount by way of tax under this Act.
+(2) No registered person shall collect tax except in accordance with the provisions of this Act or
+the rules made thereunder.
+@ section 35 | 70 | Accounts and other records
+(1) Every registered person shall keep and maintain, at his principal place of business, as
+mentioned in the certificate of registration, a true and correct account of-
+(a) production or manufacture of goods;
+(b) inward and outward supply of goods or services or both;
+(c) stock of goods;
+(d) input tax credit availed;
+(e) output tax payable and paid; and
+(f) such other particulars as may be prescribed:
+Provided that where more than one place of business is specified in the certificate of registration,
+the accounts relating to each place of business shall be kept at such places of business:
+Provided further that the registered person may keep and maintain such accounts and other
+particulars in electronic form in such manner as may be prescribed.
+(2) Every owner or operator of warehouse or godown or any other place used for storage of
+goods and every transporter, irrespective of whether he is a registered person or not, shall
+maintain records of the consigner, consignee and other relevant details of the goods in such
+manner as may be prescribed.
+(3) The Commissioner may notify a class of taxable persons to maintain additional accounts or
+documents for such purpose as may be specified therein.
+(4) Where the Commissioner considers that any class of taxable person is not in a position to
+keep and maintain accounts in accordance with the provisions of this section, he may, for reasons
+to be recorded in writing, permit such class of taxable persons to maintain accounts in such
+manner as may be prescribed.
+(5)
+(6) Subject to the provisions of clause (h) of sub-section (5) of section 17, where the registered
+person fails to account for the goods or services or both in accordance with the provisions of sub-
+section (1), the proper officer shall determine the amount of tax payable on the goods or services
+or both that are not accounted for, as if such goods or services or both had been supplied by such
+person and the provisions of section 73 or section 74 or section 74A, as the case may be, shall,
+mutatis mutandis, apply for determination of such tax.
+@ section 39 | 75 | Furnishing of returns
+(1) Every registered person, other than an Input Service Distributor or a non-resident taxable
+person or a person paying tax under the provisions of section 10 or section 51 or section 52 shall,
+for every calendar month or part thereof, furnish, a return, electronically, of inward and outward
+supplies of goods or services or both, input tax credit availed, tax payable, tax paid and such other
+particulars, in such form and manner, within such time, and subject to such conditions and
+restrictions, as may be prescribed:
+Provided that the Government may, on the recommendations of the Council, notify certain class of
+registered persons who shall furnish a return for every quarter or part thereof, subject to such
+conditions and restrictions as may be specified therein.
+(2) A registered person paying tax under the provisions of section 10, shall, for each financial
+year or part thereof, furnish a return, electronically, of turnover in the State or Union territory,
+inward supplies of goods or services or both, tax payable, tax paid and such other particulars in
+such form and manner, and within such time, as may be prescribed.
+(3) Every registered person required to deduct tax at source under section 51 shall electronically
+furnish a return for every calendar month of the deductions made during the month in such form
+and manner and within such time as may be prescribed:
+Provided that the said registered person shall furnish a return for every calendar month whether or
+not any deductions have been made during the said month.
+(4) Every taxable person registered as an Input Service Distributor shall, for every calendar
+month or part thereof, furnish, in such form and manner as may be prescribed, a return,
+electronically, within thirteen days after the end of such month.
+(5) Every registered non-resident taxable person shall, for every calendar month or part thereof,
+furnish, in such form and manner as may be prescribed, a return, electronically, within thirteen
+days after the end of a calendar month or within seven days after the last day of the period of
+registration specified under sub-section (1) of section 27, whichever is earlier.
+(6) The Commissioner may, for reasons to be recorded in writing, by notification, extend the time
+limit for furnishing the returns under this section for such class of registered persons as may be
+specified therein:
+Provided that any extension of time limit notified by the Commissioner of State tax or Union
+territory tax shall be deemed to be notified by the Commissioner.
+(7) Every registered person who is required to furnish a return under sub-section (1), other than
+the person referred to in the proviso thereto, or sub-section (3) or sub-section (5), shall pay to the
+Government the tax due as per such return not later than the last date on which he is required to
+furnish such return:
+Provided that every registered person furnishing return under the proviso to sub-section (1)
+shall pay to the Government, in such form and manner, and within such time, as may be
+prescribed,––
+(a) an amount equal to the tax due taking into account inward and outward supplies of
+goods or services or both, input tax credit availed, tax payable and such other
+particulars during a month; or
+(b) in lieu of the amount referred to in clause (a), an amount determined in such manner
+and subject to such conditions and restrictions as may be prescribed
+Provided further that every registered person furnishing return under sub-section (2) shall pay to
+the Government, the tax due taking into account turnover in the State or Union territory, inward
+supplies of goods or services or both, tax payable, and such other particulars during a quarter, in
+such form and manner, and within such time, as may be prescribed.
+(8) Every registered person who is required to furnish a return under sub-section (1) or sub-
+section (2) shall furnish a return for every tax period whether or not any supplies of goods or
+services or both have been made during such tax period.
+(9) Where any registered person after furnishing a return under sub-section (1) or sub-section
+(2) or sub-section (3) or subsection (4) or sub-section (5) discovers any omission or incorrect
+particulars therein, other than as a result of scrutiny, audit, inspection or enforcement activity by
+the tax authorities, he shall rectify such omission or incorrect particulars in such form and
+manner as may be prescribed, subject to payment of interest under this Act:
+Provided that no such rectification of any omission or incorrect particulars shall be allowed after
+the thirtieth day of November following the end of the financial year to which such details
+pertain, or the actual date of furnishing of relevant annual return, whichever is earlier.
+(10) A registered person shall not be allowed to furnish a return for a tax period if the return for
+any of the previous tax periods or the details of outward supplies under sub-section (1) of
+section 37 for the said tax period has not been furnished by him:
+Provided that the Government may, on the recommendations of the Council, by notification,
+subject to such conditions and restrictions as may be specified therein, allow a registered person
+or a class of registered persons to furnish the return, even if he has not furnished the returns for
+one or more previous tax periods or has not furnished the details of outward supplies under sub-
+section (1) of section 37 for the said tax period
+(11) A registered person shall not be allowed to furnish a return for a tax period after the expiry
+of a period of three years from the due date of furnishing the said return:
+Provided that the Government may, on the recommendations of the Council, by notification,
+subject to such conditions and restrictions as may be specified therein, allow a registered person
+or a class of registered persons to furnish the return for a tax period, even after the expiry of the
+said period of three years from the due date of furnishing the said return.
+@ section 44 | 80 | Annual return
+(1) Every registered person, other than an Input Service Distributor, a person paying tax under
+section 51 or section 52, a casual taxable person and a non-resident taxable person shall furnish
+an annual return which may include a self-certified reconciliation statement, reconciling the value
+of supplies declared in the return furnished for the financial year, with the audited annual financial
+statement for every financial year electronically, within such time and in such form and in such
+manner as may be prescribed:
+Provided that the Commissioner may, on the recommendations of the Council, by notification,
+exempt any class of registered persons from filing annual return under this section:
+Provided further that nothing contained in this section shall apply to any department of the Central
+Government or a State Government or a local authority, whose books of account are subject to
+audit by the Comptroller and Auditor-General of India or an auditor appointed for auditing the
+accounts of local authorities under any law for the time being in force.
+(2) A registered person shall not be allowed to furnish an annual return under sub-section (1) for
+a financial year after the expiry of a period of three years from the due date of furnishing the said
+annual return:
+Provided that the Government may, on the recommendations of the Council, by notification, and
+subject to such conditions and restrictions as may be specified therein, allow a registered person
+or a class of registered persons to furnish an annual return for a financial year under sub-section
+(1), even after the expiry of the said period of three years from the due date of furnishing the said
+annual return.
+@ section 47 | 82 | Levy of late fee
+(1) Any registered person who fails to furnish the details of outward supplies required
+under section 37 or returns required under section 39 or section 45 or section 52 by the
+due date shall pay a late fee of one hundred rupees for every day during which such failure
+continues subject to a maximum amount of five thousand rupees.
+(2) Any registered person who fails to furnish the return required under section 44 by the due
+date shall be liable to pay a late fee of one hundred rupees for every day during which such
+failure continues subject to a maximum of an amount calculated at a quarter per cent. of his
+turnover in the State or Union territory.
+@ section 50 | 85 | Interest on delayed payment of tax
+(1) Every person who is liable to pay tax in accordance with the provisions of this Act or the rules
+made thereunder, but fails to pay the tax or any part thereof to the Government within the period
+prescribed, shall for the period for which the tax or any part thereof remains unpaid, pay, on his
+own, interest at such rate, not exceeding eighteen per cent., as may be notified by the
+Government on the recommendations of the Council:
+Provided that the interest on tax payable in respect of supplies made during a tax period and
+declared in the return for the said period furnished after the due date in accordance with the
+provisions of section 39, except where such return is furnished after commencement of any
+proceedings under section 73 or section 74 or section 74A in respect of the said period, shall
+be levied on that portion of the tax that is paid by debiting the electronic cash ledger.
+(2) The interest under sub-section (1) shall be calculated, in such manner as may be prescribed,
+from the day succeeding the day on which such tax was due to be paid.
+(3) Where the input tax credit has been wrongly availed and utilised, the registered person shall
+pay interest on such input tax credit wrongly availed and utilised, at such rate not exceeding
+twenty-four percent as may be notified by the Government, on the recommendations of the
+Council, and the interest shall be calculated, in such manner as may be prescribed
+@ section 122 | 143 | Penalty for certain offences
+(1) Where a taxable person who-
+(i) supplies any goods or services or both without issue of any invoice or issues an
+incorrect or false invoice with regard to any such supply;
+(ii) issues any invoice or bill without supply of goods or services or both in violation of the
+provisions of this Act or the rules made thereunder;
+(iii) collects any amount as tax but fails to pay the same to the Government beyond a
+period of three months from the date on which such payment becomes due;
+(iv) collects any tax in contravention of the provisions of this Act but fails to pay the same
+to the Government beyond a period of three months from the date on which such
+payment becomes due;
+(v) fails to deduct the tax in accordance with the provisions of sub-section (1) of section
+51, or deducts an amount which is less than the amount required to be deducted under
+the said sub-section, or where he fails to pay to the Government under sub-section (2)
+thereof, the amount deducted as tax;
+(vi) fails to collect tax in accordance with the provisions of sub-section (1) of section 52, or
+collects an amount which is less than the amount required to be collected under the
+said sub-section or where he fails to pay to the Government the amount collected as
+tax under sub-section (3) of section 52;
+(vii) takes or utilises input tax credit without actual receipt of goods or services or both
+either fully or partially, in contravention of the provisions of this Act or the rules made
+thereunder;
+(viii) fraudulently obtains refund of tax under this Act;
+(ix) takes or distributes input tax credit in contravention of section 20, or the rules made
+thereunder;
+(x) falsifies or substitutes financial records or produces fake accounts or documents or
+furnishes any false information or return with an intention to evade payment of tax due
+under this Act;
+(xi) is liable to be registered under this Act but fails to obtain registration;
+(xii) furnishes any false information with regard to registration particulars, either at the time
+of applying for registration, or subsequently;
+(xiii) obstructs or prevents any officer in discharge of his duties under this Act;
+(xiv) transports any taxable goods without the cover of documents as may be specified in
+this behalf;
+(xv) suppresses his turnover leading to evasion of tax under this Act;
+(xvi) fails to keep, maintain or retain books of account and other documents in accordance
+with the provisions of this Act or the rules made thereunder;
+(xvii) fails to furnish information or documents called for by an officer in accordance with the
+provisions of this Act or the rules made thereunder or furnishes false information or
+documents during any proceedings under this Act;
+(xviii) supplies, transports or stores any goods which he has reasons to believe are liable to
+confiscation under this Act;
+(xix) issues any invoice or document by using the registration number of another registered
+person;
+(xx) tampers with, or destroys any material evidence or document;
+(xxi) disposes off or tampers with any goods that have been detained, seized, or attached
+under this Act,
+he shall be liable to pay a penalty of ten thousand rupees or an amount equivalent to the tax
+evaded or the tax not deducted under section 51 or short deducted or deducted but not paid to the
+Government or tax not collected under section 52 or short collected or collected but not paid to the
+Government or input tax credit availed of or passed on or distributed irregularly, or the refund
+claimed fraudulently, whichever is higher.
+(1A) Any person who retains the benefit of a transaction covered under clauses (i), (ii), (vii) or
+clause (ix) of sub-section (1) and at whose instance such transaction is conducted, shall be liable
+to a penalty of an amount equivalent to the tax evaded or input tax credit availed of or passed on.
+(1B) Any electronic commerce operator, who is liable to collect tax at source under section
+52,––
+(i) allows a supply of goods or services or both through it by an unregistered person other
+than a person exempted from registration by a notification issued under this Act to make
+such supply;
+(ii) allows an inter-State supply of goods or services or both through it by a person who is
+not eligible to make such inter-State supply; or
+(iii) fails to furnish the correct details in the statement to be furnished under sub-section (4)
+of section 52 of any outward supply of goods effected through it by a person exempted
+from obtaining registration under this Act,
+shall be liable to pay a penalty of ten thousand rupees, or an amount equivalent to the amount of
+tax involved had such supply been made by a registered person other than a person paying tax
+under section 10, whichever is higher.
+(2) Any registered person who supplies any goods or services or both on which any tax has not
+been paid or short-paid or erroneously refunded, or where the input tax credit has been wrongly
+availed or utilised,-
+(a) for any reason, other than the reason of fraud or any wilful misstatement or suppression
+of facts to evade tax, shall be liable to a penalty of ten thousand rupees or ten per cent.
+of the tax due from such person, whichever is higher;
+(b) for reason of fraud or any wilful misstatement or suppression of facts to evade tax, shall
+be liable to a penalty equal to ten thousand rupees or the tax due from such person,
+whichever is higher.
+(3) Any person who-
+(a) aids or abets any of the offences specified in clauses (i) to (xxi) of subsection (1);
+(b) acquires possession of, or in any way concerns himself in transporting, removing,
+depositing, keeping, concealing, supplying, or purchasing or in any other manner deals
+with any goods which he knows or has reasons to believe are liable to confiscation
+under this Act or the rules made thereunder;
+(c) receives or is in any way concerned with the supply of, or in any other manner deals
+with any supply of services which he knows or has reasons to believe are in
+contravention of any provisions of this Act or the rules made thereunder;
+(d) fails to appear before the officer of central tax, when issued with a summon for
+appearance to give evidence or produce a document in an inquiry;
+(e) fails to issue invoice in accordance with the provisions of this Act or the rules made
+thereunder or fails to account for an invoice in his books of account, shall be liable to a
+penalty which may extend to twenty-five thousand rupees.
+@ section 125 | 146 | General penalty
+Any person, who contravenes any of the provisions of this Act or any rules made thereunder for
+which no penalty is separately provided for in this Act, shall be liable to a penalty which may
+extend to twenty-five thousand rupees.
+@ rule 3 | 187 | Intimation for composition levy
+(1) Any person who has been granted registration on a provisional basis under clause (b) of sub-
+rule (1) of rule 24 and who opts to pay tax under section 10, shall electronically file an intimation in
+FORM GST CMP-01, duly signed or verified through electronic verification code, on the common
+portal, either directly or through a Facilitation Centre notified by the Commissioner, prior to the
+appointed day, but not later than thirty days after the said day, or such further period as may be
+extended by the Commissioner in this behalf:
+Provided that where the intimation in FORM GST CMP-01 is filed after the appointed day, the
+registered person shall not collect any tax from the appointed day but shall issue bill of supply for
+supplies made after the said day.
+(2) Any person who applies for registration under sub-rule (1) of rule 8 may give an option to pay
+tax under section 10 in Part B of FORM GST REG-01, which shall be considered as an intimation
+to pay tax under the said section.
+(3) Any registered person who opts to pay tax under section 10 shall electronically file an
+intimation in FORM GST CMP-02, duly signed or verified through electronic verification code, on
+the common portal, either directly or through a Facilitation Centre notified by the Commissioner,
+prior to the commencement of the financial year for which the option to pay tax under the aforesaid
+section is exercised and shall furnish the statement in FORM GST ITC-03 in accordance with the
+provisions of sub-rule (4) of rule 44 within a period of sixty days from the commencement of the
+relevant financial year:
+Provided that any registered person who opts to pay tax under section 10 for the financial year
+2020-21 shall electronically file an intimation in FORM GST CMP-02, duly signed or verified
+through electronic verification code, on the common portal, either directly or through a Facilitation
+Centre notified by the Commissioner, on or before 30th day of June, 2020 and shall furnish the
+statement in FORM GST ITC-03 in accordance with the provisions of sub-rule (4) of rule 44 upto
+the 31st day of July, 2020.
+(3A) Notwithstanding anything contained in sub-rules (1), (2) and (3), a person who has been
+granted registration on a provisional basis under rule 24 or who has been granted certificate of
+registration under sub-rule (1) of rule 10 may opt to pay tax under section 10 with effect from
+the first day of the month immediately succeeding the month in which he files an intimation in
+FORM GST CMP-02, on the common portal either directly or through a Facilitation Centre notified
+by the Commissioner, on or before the 31st day of March, 2018, and shall furnish the statement in
+FORM GST ITC-03 in accordance with the provisions of sub-rule (4) of rule 44 within a period of
+one hundred and eighty days from the day on which such person commences to pay tax under
+section 10:
+Provided that the said persons shall not be allowed to furnish the declaration in FORM GST
+TRAN-1 after the statement in FORM GST ITC-03 has been furnished.
+(4) Any person who files an intimation under sub-rule (1) to pay tax under section 10 shall furnish
+the details of stock, including the inward supply of goods received from unregistered persons, held
+by him on the day preceding the date from which he opts to pay tax under the said section,
+electronically, in FORM GST CMP-03, on the common portal, either directly or through a
+Facilitation Centre notified by the Commissioner, within a period of ninety days from the date on
+which the option for composition levy is exercised or within such further period as may be
+extended by the Commissioner in this behalf.
+(5) Any intimation under sub-rule (1) or sub-rule (3) or sub-rule (3A) in respect of any place of
+business in any State or Union territory shall be deemed to be an intimation in respect of all other
+places of business registered on the same Permanent Account Number.
+@ rule 4 | 188 | Effective date for composition levy
+(1) The option to pay tax under section 10 shall be effective from the beginning of the financial
+year, where the intimation is filed under sub-rule (3) of rule 3 and the appointed day where the
+intimation is filed under sub-rule (1) of the said rule.
+(2) The intimation under sub-rule (2) of rule 3, shall be considered only after the grant of
+registration to the applicant and his option to pay tax under section 10 shall be effective from the
+date fixed under sub-rule (2) or (3) of rule 10.
+@ rule 5 | 188 | Conditions and restrictions for composition levy
+(1) The person exercising the option to pay tax under section 10 shall comply with the following
+conditions, namely: -
+(a) he is neither a casual taxable person nor a non-resident taxable person;
+(b) the goods held in stock by him on the appointed day have not been purchased in the
+course of inter-State trade or commerce or imported from a place outside India or
+received from his branch situated outside the State or from his agent or principal outside
+the State, where the option is exercised under sub-rule (1) of rule 3;
+(c) the goods held in stock by him have not been purchased from an unregistered supplier
+and where purchased, he pays the tax under sub-section (4) of section 9;
+(d) he shall pay tax under sub-section (3) or sub-section (4) of section 9 on inward supply
+of goods or services or both;
+(e) he was not engaged in the manufacture of goods as notified under clause (e) of sub-
+section (2) of section 10, during the preceding financial year;
+(f) he shall mention the words "composition taxable person, not eligible to collect tax on
+supplies" at the top of the bill of supply issued by him; and
+(g) he shall mention the words "composition taxable person" on every notice or signboard
+displayed at a prominent place at his principal place of business and at every additional
+place or places of business.
+(2) The registered person paying tax under section 10 may not file a fresh intimation every year
+and he may continue to pay tax under the said section subject to the provisions of the Act and
+these rules.
+@ rule 6 | 189 | Validity of composition levy
+(1) The option exercised by a registered person to pay tax under section 10 shall remain valid so
+long as he satisfies all the conditions mentioned in the said section and under these rules.
+(2) The person referred to in sub-rule (1) shall be liable to pay tax under sub-section (1) of
+section 9 from the day he ceases to satisfy any of the conditions mentioned in section 10 or the
+provisions of this Chapter and shall issue tax invoice for every taxable supply made thereafter and
+he shall also file an intimation for withdrawal from the scheme in FORM GST CMP-04 within seven
+days of the occurrence of such event.
+(3) The registered person who intends to withdraw from the composition scheme shall, before
+the date of such withdrawal, file an application in FORM GST CMP-04, duly signed or verified
+through electronic verification code, electronically on the common portal.
+(4) Where the proper officer has reasons to believe that the registered person was not eligible to
+pay tax under section 10 or has contravened the provisions of the Act or provisions of this
+Chapter, he may issue a notice to such person in FORM GSTCMP-05 to show cause within fifteen
+days of the receipt of such notice as to why the option to pay tax under section 10 shall not be
+denied.
+(5) Upon receipt of the reply to the show-cause notice issued under sub-rule (4) from the
+registered person in FORM GST CMP-06, the proper officer shall issue an order in FORMGST
+CMP-07 within a period of thirty days of the receipt of such reply, either accepting the reply, or
+denying the option to pay tax under section 10 from the date of the option or from the date of the
+event concerning such contravention, as the case may be.
+(6) Every person who has furnished an intimation under sub-rule (2) or filed an application for
+withdrawal under sub-rule (3) or a person in respect of whom an order of withdrawal of option has
+been passed in FORM GST CMP-07 under sub-rule (5), may electronically furnish at the common
+portal, either directly or through a Facilitation Centre notified by the Commissioner, a statement in
+FORM GST ITC-01 containing details of the stock of inputs and inputs contained in semi-finished
+or finished goods held in stock by him on the date on which the option is withdrawn or denied,
+within a period of thirty days from the date from which the option is withdrawn or from the date of
+the order passed in FORM GST CMP-07, as the case may be.
+(7) Any intimation or application for withdrawal under sub-rule (2) or (3) or denial of the option to
+pay tax under section 10 in accordance with sub-rule (5) in respect of any place of business in any
+State or Union territory, shall be deemed to be an intimation in respect of all other places of
+business registered on the same Permanent Account Number.
+@ rule 7 | 189 | Rate of tax of the composition levy
+The category of registered persons, eligible for composition levy under section 10 and the
+provisions of this Chapter, specified in column (2) of the Table below shall pay tax under section
+10 at the rate specified in column (3) of the said Table:
+TABLE
+Sl. Section under Category of registered Rate of tax
+No. which persons
+composition levy
+is opted
+(1) (1A) (2) (3)
+1. Sub-sections (1) Manufacturers, other than half per cent. of the turnover in
+and (2) of section manufacturers of such goods as the State or Union territory
+10 may be notified by the
+Government
+2. Sub-sections (1) Suppliers making supplies two and a half per cent. of the
+and (2) of section referred to in clause (b) of turnover in the State or Union
+10 paragraph 6 of Schedule II territory
+3. Sub-sections (1) Any other supplier eligible for half per cent. of the turnover of
+and (2) of section composition levy under sub- taxable supplies of goods and
+10 sections (1) and (2) of section services in the State or Union
+10 territory
+4. Sub-section (2A) of Registered persons not eligible three per cent. of the turnover
+section 10 under the composition levy of supplies of goods and
+under subsections (1) and (2), services in the State or Union
+but eligible to opt to pay tax territory.
+under sub-section (2A), of
+section 10
+@ rule 8 | 191 | Application for registration
+(1) Every person who is liable to be registered under sub-section (1) of section 25 and every
+person seeking registration under sub-section (3) of section 25 (hereafter in this Chapter referred
+to as "the applicant"), except–
+(i) a non-resident taxable person;
+(ii) a person required to deduct tax at source under section 51;
+(iii) a person required to collect tax at source under section 52;
+(iv) a person supplying online information and database access or retrieval services from a place
+outside India to a non-taxable online recipient referred to in section 14 or a person supplying
+online money gaming from a place outside India to a person in India referred to in section
+14A under the Integrated Goods and Services Tax Act, 2017 (13 of 2017),
+shall, before applying for registration, declare his Permanent Account Number, State or Union
+territory in Part A of FORM GST REG-01 on the common portal, either directly or through a
+Facilitation Centre notified by the Commissioner:
+Provided that every person being an Input Service Distributor shall make a separate application for
+registration as such Input Service Distributor.
+(2) (a) The Permanent Account Number shall be validated online by the common portal from
+the database maintained by the Central Board of Direct Taxes and shall also be
+verified through separate one-time passwords sent to the mobile number and e-mail
+address linked to the Permanent Account Number.
+(b)
+(c)
+(3) On successful verification of the Permanent Account Number, mobile number and e-mail
+address, a temporary reference number shall be generated and communicated to the applicant on
+the said mobile number and e-mail address.
+(4) Using the reference number generated under sub-rule (3), the applicant shall electronically
+submit an application in Part B of FORM GST REG-01, duly signed or verified through electronic
+verification code, along with the documents specified in the said Form at the common portal, either
+directly or through a Facilitation Centre notified by the Commissioner.
+(4A) Where an applicant, other than a person notified under sub-section (6D) of section 25, opts
+for authentication of Aadhaar number, he shall, while submitting the application under sub-rule (4),
+undergo authentication of Aadhaar number and the date of submission of the application in such
+cases shall be the date of authentication of the Aadhaar number, or fifteen days from the
+submission of the application in Part B of FORM GST REG-01 under sub-rule (4), whichever is
+earlier.
+Provided that every application made under sub-rule (4) by a person, other than a person notified
+under sub-section (6D) of section 25, who has opted for authentication of Aadhaar number and is
+identified on the common portal, based on data analysis and risk parameters, shall be followed by
+biometric-based Aadhaar authentication and taking photograph of the applicant where the
+applicant is an individual or of such individuals in relation to the applicant as notified under sub-
+section (6C) of section 25 where the applicant is not an individual, along with the verification of the
+original copy of the documents uploaded with the application in FORM GST REG-01 at one of the
+Facilitation Centres notified by the Commissioner for the purpose of this sub-rule and the
+application shall be deemed to be complete only after completion of the process laid down under
+this proviso.”;
+Provided further that every application made under sub-rule (4) by a person, other than a person
+notified under sub-section (6D) of section 25, who has not opted for authentication of Aadhaar
+number, shall be followed by taking photograph of the applicant where the applicant is an
+individual or of such individuals in relation to the applicant as notified under sub-section (6C) of
+section 25 where the applicant is not an individual, along with the verification of the original copy
+of the documents uploaded with the application in FORM GST REG-01 at one of the Facilitation
+Centres notified by the Commissioner for the purpose of this sub-rule and the application shall be
+deemed to be complete only after successful verification as laid down under this proviso.
+(4B) The Central Government may, on the recommendations of the Council, by notification
+specify the States or Union territories wherein the proviso to sub-rule (4A) shall not apply.
+(5) On receipt of an application under sub-rule (4) or sub-rule (4A), an acknowledgement shall
+be issued electronically to the applicant in FORM GST REG-02 .
+(6) A person applying for registration as a casual taxable person shall be given a temporary
+reference number by the common portal for making advance deposit of tax in accordance with the
+provisions of section 27 and the acknowledgement under sub-rule (5) shall be issued electronically
+only after the said deposit.
+@ rule 9 | 193 | Verification of the application and approval
+(1) The application shall be forwarded to the proper officer who shall examine the application
+and the accompanying documents and if the same are found to be in order, approve the grant of
+registration to the applicant within a period of seven working days from the date of submission
+of the application:
+Provided that where -
+(a) a person, other than a person notified under sub-section (6D) of section 25, fails to
+undergo authentication of Aadhaar number as specified in sub-rule (4A) of rule 8 or
+does not opt for authentication of Aadhaar number; or
+(aa) a person, who has undergone authentication of Aadhaar number as specified in sub-rule
+(4A) of rule 8, is identified on the common portal, based on data analysis and risk
+parameters, for carrying out physical verification of places of business; or
+(b) the proper officer, with the approval of an officer authorised by the Commissioner not
+below the rank of Assistant Commissioner, deems it fit to carry out physical verification
+of places of business,
+the registration shall be granted within thirty days of submission of application, after physical
+verification of the place of business , in the manner provided under rule 25 and verification
+of such documents as the proper officer may deem fit;
+(2) Where the application submitted under rule 8 is found to be deficient, either in terms of any
+information or any document required to be furnished under the said rule, or where the proper
+officer requires any clarification with regard to any information provided in the application or
+documents furnished therewith, he may issue a notice to the applicant electronically in FORM GST
+REG-03 within a period of seven working days from the date of submission of the application
+and the applicant shall furnish such clarification, information or documents electronically, in FORM
+GST REG-04, within a period of seven working days from the date of the receipt of such notice.
+Provided that where -
+(a) a person, other than a person notified under sub-section (6D) of section 25, fails to
+undergo authentication of Aadhaar number as specified in sub-rule (4A) of rule 8 or
+does not opt for authentication of Aadhaar number; or
+(aa) a person, who has undergone authentication of Aadhaar number as specified in sub-rule
+(4A) of rule 8, is identified on the common portal, based on data analysis and risk
+parameters, for carrying out physical verification of places of business; or
+(b) the proper officer, with the approval of an officer authorised by the Commissioner not
+below the rank of Assistant Commissioner, deems it fit to carry out physical verification
+of places of business,
+the notice in FORM GST REG-03 may be issued not later than thirty days from the date of
+submission of the application.
+Explanation.- For the purposes of this sub-rule, the expression "clarification" includes modification
+or correction of particulars declared in the application for registration, other than Permanent
+Account Number, State, mobile number and e-mail address declared in Part A of FORM GST
+REG-01.
+(3) Where the proper officer is satisfied with the clarification, information or documents furnished
+by the applicant, he may approve the grant of registration to the applicant within a period of seven
+working days from the date of the receipt of such clarification or information or documents.
+(4) Where no reply is furnished by the applicant in response to the notice issued under sub-rule
+(2) or where the proper officer is not satisfied with the clarification, information or documents
+furnished, he may, for reasons to be recorded in writing, reject such application and inform the
+applicant electronically in FORM GST REG-05.
+(5) If the proper officer fails to take any action, -
+(a) within a period of seven working days from the date of submission of the application in
+cases where the person is not covered under proviso to sub-rule (1); or
+(b) within a period of thirty days from the date of submission of the application in cases
+where a person is covered under proviso to sub-rule (1); or
+(c) within a period of seven working days from the date of the receipt of the clarification,
+information or documents furnished by the applicant under sub-rule (2),
+the application for grant of registration shall be deemed to have been approved.
+@ rule 10 | 195 | Issue of registration certificate
+(1) Subject to the provisions of sub-section (12) of section 25, where the application for grant of
+registration has been approved under rule 9, rule 9A and rule 14A, a certificate of registration in
+FORM GST REG-06 showing the principal place of business and additional place or places of
+business shall be made available to the applicant on the common portal and a Goods and Services
+Tax Identification Number shall be assigned subject to the following characters, namely: -
+(a) two characters for the State code;
+(b) ten characters for the Permanent Account Number or the Tax Deduction and Collection
+Account Number;
+(c) two characters for the entity code; and
+(d) one checksum character.
+(2) The registration shall be effective from the date on which the person becomes liable to
+registration where the application for registration has been submitted within a period of thirty days
+from such date.
+(3) Where an application for registration has been submitted by the applicant after the expiry of
+thirty days from the date of his becoming liable to registration, the effective date of registration
+shall be the date of the grant of registration under sub-rule (1) or sub-rule (3) or sub-rule (5) of
+rule 9.
+(4) Every certificate of registration shall be duly signed or verified through electronic
+verification code by the proper officer under the Act.
+(5) Where the registration has been granted under sub-rule (5) of rule 9, the applicant shall be
+communicated the registration number, and the certificate of registration under sub-rule (1), duly
+signed or verified through electronic verification code, shall be made available to him on the
+common portal, within a period of three days after the expiry of the period specified in sub-rule (5)
+of rule 9.
+@ rule 10A | 196 | Furnishing of Bank Account Details
+After a certificate of registration in FORM GST REG-06 has been made available on the common
+portal and a Goods and Services Tax Identification Number has been assigned, the registered
+person, except those who have been granted registration under rule 12 or, as the case may be
+rule 16, shall within a period of thirty days from the date of grant of registration, or before
+furnishing the details of outward supplies of goods or services or both under section 37 in FORM
+GSTR-1 or using invoice furnishing facility, whichever is earlier, furnish information with respect to
+details of bank account on the common portal.
+Provided that in case of a proprietorship concern, the Permanent Account Number of the
+proprietor shall also be linked with the Aadhaar number of the proprietor.
+@ rule 10B | 197 | Aadhaar authentication for registered person
+The registered person, other than a person notified under sub-section (6D) of section 25, who has
+been issued a certificate of registration under rule 10 shall, undergo authentication of the Aadhaar
+number of the proprietor, in the case of proprietorship firm, or of any partner, in the case of a
+partnership firm, or of the karta, in the case of a Hindu undivided family, or of the Managing
+Director or any whole time Director, in the case of a company, or of any of the Members of the
+Managing Committee of an Association of persons or body of individuals or a Society, or of the
+Trustee in the Board of Trustees, in the case of a Trust and of the authorized signatory, in order to
+be eligible for the purposes as specified in column (2) of the Table below:
+TABLE
+S. No. Purpose
+(1) (2)
+1. For filing of application for revocation of cancellation of registration in FORM GST
+REG-21 under Rule 23
+2. For filing of refund application in FORM RFD-01 under rule 89
+3. For refund under rule 96 of the integrated tax paid on goods exported out of India
+Provided that if Aadhaar number has not been assigned to the person required to undergo
+authentication of the Aadhaar number, such person shall furnish the following identification
+documents, namely: -
+(a) her/his Aadhaar Enrolment ID slip; and
+(b) (i) Bank passbook with photograph; or
+(ii) Voter identity card issued by the Election Commission of India; or
+(iii) Passport; or
+(iv) Driving license issued by the Licensing Authority under the Motor Vehicles Act,1988
+(59 of 1988):
+Provided further that such person shall undergo the authentication of Aadhaar number within a
+period of thirty days of the allotment of the Aadhaar number.
+@ rule 11 | 197 | Separate registration for multiple places of business within a State or a Union
+territory. -
+(1) Any person having multiple places of business within a State or a Union territory, requiring a
+separate registration for any such place of business under sub-section (2) of section 25 shall be
+granted separate registration in respect of each such place of business subject to the following
+conditions, namely: -
+(a) such person has more than one place of business as defined in clause (85) of section 2;
+(b) such person shall not pay tax under section 10 for any of his places of business if he is
+paying tax under section 9 for any other place of business;
+(c) all separately registered places of business of such person shall pay tax under the Act
+on supply of goods or services or both made to another registered place of business of
+such person and issue a tax invoice or a bill of supply, as the case maybe, for such
+supply.
+Explanation.- For the purposes of clause (b), it is hereby clarified that where any place of
+business of a registered person that has been granted a separate registration becomes ineligible
+to pay tax under section 10, all other registered places of business of the said person shall
+become ineligible to pay tax under the said section.
+(2) A registered person opting to obtain separate registration for a place of business shall submit
+a separate application in FORM GST REG-01 in respect of such place of business.
+(3) The provisions of rule 9 and rule 10 relating to the verification and the grant of registration
+shall, mutatis mutandis, apply to an application submitted under this rule".
+@ rule 13 | 199 | Grant of registration to non-resident taxable person
+(1) A non-resident taxable person shall electronically submit an application, along with a self-
+attested copy of his valid passport, for registration, duly signed or verified through electronic
+verification code, in FORM GST REG-09, at least five days prior to the commencement of
+business at the common portal either directly or through a Facilitation Centre notified by the
+Commissioner:
+Provided that in the case of a business entity incorporated or established outside India, the
+application for registration shall be submitted along with its tax identification number or unique
+number on the basis of which the entity is identified by the Government of that country or its
+Permanent Account Number, if available.
+(2) A person applying for registration as a non-resident taxable person shall be given a
+temporary reference number by the common portal for making an advance deposit of tax in
+accordance with the provisions of section 27 and the acknowledgement under sub-rule (5) of rule 8
+shall be issued electronically only after the said deposit in his electronic cash ledger.
+(3) The provisions of rule 9 and rule 10 relating to the verification and the grant of registration
+shall, mutatis mutandis, apply to an application submitted under this rule.
+(4) The application for registration made by a non-resident taxable person shall be duly signed
+or verified through electronic verification code by his authorised signatory who shall be a person
+resident in India having a valid Permanent Account Number.
+@ rule 14A | 199 | Option for taxpayers having monthly output tax liability below threshold limit
+(1) Any person who has made application for registration under rule 8 and who determines that his
+total output tax liability on supply of goods or services or both made to registered persons on
+account of central tax and State tax or Union territory tax and integrated tax and compensation
+cess, does not exceed two lakh and fifty thousand rupees per month, shall have an option to get
+registration electronically, in accordance with the provisions of this rule.
+(2) Any person, other than a person notified under sub-section (6D) of section 25, who has not
+opted for authentication of Aadhaar number, shall not be eligible for grant of registration in terms
+of this rule.
+(3) Notwithstanding anything contained in rule 11, a person registered under this rule in a State or
+Union territory shall not be eligible to obtain another registration in the same State or Union
+territory under this rule against the same Permanent Account Number.
+(4) Upon successful authentication of Aadhar number, the applicant referred to in sub-rule (1) shall
+be granted registration electronically by the common portal, within three working days from the
+date of submission of application.
+(5) The registered person who intends to withdraw from the option availed under sub-rule (1), shall
+file an application, in FORM GST REG-32, duly signed or verified through electronic verification
+code on the common portal, either directly or through a Facilitation Centre notified by the
+Commissioner:
+Provided that the registered person shall not be allowed to file such application unless he has
+furnished,-
+(a) returns for a period of minimum three months, where such application is filed before 1st
+April, 2026;
+(b) returns for a period of minimum one tax period, where such application is filed on or after
+1st April, 2026; and
+(c) all the returns due for the period from the effective date of registration till the date of
+application for withdrawal:
+Provided further that the registered person shall be allowed to file such application where no
+proceedings under section 29 have been initiated against such registered person.
+(6) Where there is any change in particulars furnished in FORM GST REG-01 by the person who
+has been granted registration under this rule, the said registered person shall get the particulars
+amended under rule 19 before filing an application for withdrawal under sub-rule (5).
+(7) Based on data analysis and risk parameters on the common portal, the provisions of sub-rule
+(4A) of rule 8 relating to authentication of Aadhaar number or biometric-based Aadhaar
+authentication, taking photograph of the applicant along with verification of original copy of
+documents uploaded along with registration application in FORM GST REG-01, shall, so far as
+may be, apply to application for withdrawal filed under subrule (5).
+(8) The provisions of sub-rules (5) and (6) of rule 8 relating to issuance of acknowledgment, shall,
+mutatis mutandis, apply to the application filed under sub-rule (5).
+(9) The application filed for withdrawal under sub-rule (5), shall be verified in accordance with the
+provisions of rule 9.
+(10) Upon verification under sub-rule (9), the proper officer shall issue an order in FORM GST
+REG-33 allowing the application for withdrawal from the option availed under sub-rule (1) or order
+for rejection of application in FORM GST REG-05, within a period specified under rule 9, as the
+case may be, which shall be made available to the registered person on the common portal.
+(11) The registered person who has received an order issued under sub-rule (10) allowing
+withdrawal shall be able to furnish the details of output tax liability on supply of goods or services
+or both made to registered persons, exceeding the output tax liability as referred to in sub-rule (1),
+from the first day of succeeding month in which the said order has been issued.
+(12) A registered person to whom an order under sub-rule (10) has been issued, shall not amend
+the details furnished in respect of output tax liability so as to exceed the limit of the output tax
+liability specified in sub-rule (1) for the period prior to the first day of succeeding month in which
+the said order has been issued.
+(13) Where proceedings for cancellation of registration have been initiated by the proper officer
+after the filing of withdrawal application and the said proceedings are pending, the withdrawal
+application under sub-rule (5) shall be rejected by the proper officer and the provisions in relation
+to approval of application on deemed basis under sub-rule (5) of rule 9, shall not be applicable in
+such case.
+@ rule 15 | 201 | Extension in period of operation by casual taxable person and non-resident taxable person
+(1) Where a registered casual taxable person or a non-resident taxable person intends to extend
+the period of registration indicated in his application of registration, an application in FORM GST
+REG-11 shall be submitted electronically through the common portal, either directly or through a
+Facilitation Centre notified by the Commissioner, by such person before the end of the validity of
+registration granted to him.
+(2) The application under sub-rule (1) shall be acknowledged only on payment of the amount
+specified in sub-section (2) of section 27.
+@ rule 16 | 201 | Suo moto registration
+(1) Where, pursuant to any survey, enquiry, inspection, search or any other proceedings under
+the Act, the proper officer finds that a person liable to registration under the Act has failed to apply
+for such registration, such officer may register the said person on a temporary basis and issue an
+order in FORM GST REG-12 .
+(2) The registration granted under sub-rule (1) shall be effective from the date of such order
+granting registration.
+(3) Every person to whom a temporary registration has been granted under sub-rule (1) shall,
+within a period of ninety days from the date of the grant of such registration, submit an application
+for registration in the form and manner provided in rule 8 or rule 12:
+Provided that where the said person has filed an appeal against the grant of temporary
+registration, in such case, the application for registration shall be submitted within a period of thirty
+days from the date of the issuance of the order upholding the liability to registration by the
+Appellate Authority.
+(4) The provisions of rule 9 and rule 10 relating to verification and the issue of the certificate of
+registration shall, mutatis mutandis, apply to an application submitted under sub-rule (3).
+(5) The Goods and Services Tax Identification Number assigned, pursuant to the verification
+under sub-rule (4), shall be effective from the date of the order granting registration under sub-rule
+(1).
+@ rule 16A | 201 | Grant of temporary identification number;
+Where a person is not liable to registration under the Act but is required to make any payment
+under the provisions of the Act, the proper officer may grant the said person a temporary
+identification number and issue an order in Part B of FORM GST REG-12.
+@ rule 18 | 202 | Display of registration certificate and Goods and Services Tax Identification Number on the name board
+(1) Every registered person shall display his certificate of registration in a prominent location at
+his principal place of business and at every additional place or places of business.
+(2) Every registered person shall display his Goods and Services Tax Identification Number on
+the name board exhibited at the entry of his principal place of business and at every additional
+place or places of business.
+@ rule 21A | 204 | Suspension of registration
+(1) Where a registered person has applied for cancellation of registration under rule 20, the
+registration shall be deemed to be suspended from the date of submission of the application or the
+date from which the cancellation is sought, whichever is later, pending the completion of
+proceedings for cancellation of registration under rule 22.
+(2) Where the proper officer has reasons to believe that the registration of a person is liable to
+be cancelled under section 29 or under rule 21, he may, suspend the registration of such
+person with effect from a date to be determined by him, pending the completion of the proceedings
+for cancellation of registration under rule 22.
+(2A) Where,-
+(a) a comparison of the returns furnished by a registered person under section 39 with the
+details of outward supplies furnished in FORM GSTR-1 ,as amended in FORM GSTR-
+1A if any, or the details of inward supplies derived based on the details of outward
+supplies furnished by his suppliers in their FORM GSTR-1 or in FORM GSTR-1A of
+the previous tax period, if any, or such other analysis, as may be carried out on the
+recommendations of the Council, show that there are significant differences or
+anomalies indicating contravention of the provisions of the Act or the rules made
+thereunder, leading to cancellation of registration of the said person, or
+(b) there is a contravention of the provisions of rule 10A by the registered person, the
+registration of such person shall be suspended and the said person shall be intimated in
+FORM GST REG-31, electronically, on the common portal, or by sending a
+communication to his e-mail address provided at the time of registration or as amended
+from time to time, highlighting the said differences, anomalies or non-compliances and
+asking him to explain, within a period of thirty days, as to why his registration shall not
+be cancelled.
+(3) A registered person, whose registration has been suspended under sub-rule (1) or sub-rule
+(2) or sub-rule (2A), shall not make any taxable supply during the period of suspension and
+shall not be required to furnish any return under section 39.
+Explanation. - For the purposes of this sub-rule, the expression "shall not make any taxable
+supply" shall mean that the registered person shall not issue a tax invoice and, accordingly, not
+charge tax on supplies made by him during the period of suspension.
+(3A) A registered person, whose registration has been suspended under sub-rule (2) or
+sub-rule (2A),shall not be granted any refund under section 54, during the period of suspension of
+his registration.
+(4) The suspension of registration under sub-rule (1) or sub-rule (2) or sub-rule (2A) shall be
+deemed to be revoked upon completion of the proceedings by the proper officer under rule 22 and
+such revocation shall be effective from the date on which the suspension had come into effect.
+Provided that the suspension of registration under this rule may be revoked by the proper
+officer, anytime during the pendency of the proceedings for cancellation, if he deems fit.
+Provided further that where the registration has been suspended under sub-rule (2A) for
+contravention of the provisions contained in clause (b) or clause (c) of sub-section (2) of section
+29 and the registration has not already been cancelled by the proper officer under rule 22, the
+suspension of registration shall be deemed to be revoked upon furnishing of all the pending
+returns.
+Provided also that where the registration has been suspended under sub-rule (2A) for
+contravention of provisions of rule 10A and the registration has not already been cancelled by the
+proper officer under rule 22, the suspension of registration shall be deemed to be revoked upon
+compliance with the provisions of rule 10A.
+(5) Where any order having the effect of revocation of suspension of registration has been
+passed, the provisions of clause (a) of sub-section (3) of section 31 and section 40 in respect of
+the supplies made during the period of suspension and the procedure specified therein shall
+apply.
+@ rule 22 | 206 | Cancellation of registration
+(1) Where the proper officer has reasons to believe that the registration of a person is liable to
+be cancelled under section 29, he shall issue a notice to such person in FORM GST REG-17,
+requiring him to show cause, within a period of seven working days from the date of the service of
+such notice, as to why his registration shall not be cancelled.
+(2) The reply to the show cause notice issued under sub-rule (1) shall be furnished in FORM
+REG-18 within the period specified in the said sub-rule.
+(3) Where a person who has submitted an application for cancellation of his registration is no
+longer liable to be registered or his registration is liable to be cancelled, the proper officer shall
+issue an order in FORM GST REG-19, within a period of thirty days from the date of application
+submitted under rule 20 or, as the case may be, the date of the reply to the show cause
+issued under sub-rule (1), or under sub-rule (2A) of rule 21A cancel the registration, with effect
+from a date to be determined by him and notify the taxable person, directing him to pay arrears of
+any tax, interest or penalty including the amount liable to be paid under sub-section (5) of
+section 29.
+(4) Where the reply furnished under sub-rule (2) or in response to the notice issued under sub-
+rule(2A) of rule 21A is found to be satisfactory, the proper officer shall drop the proceedings and
+pass an order in FORM GST REG-20:
+Provided that where the person instead of replying to the notice served under sub-rule (1) for
+contravention of the provisions contained in clause (b) or clause (c) of sub-section (2) of section
+29, furnishes all the pending returns and makes full payment of the tax dues along with applicable
+interest and late fee, the proper officer shall drop the proceedings and pass an order in FORM
+GST REG-20
+(5) The provisions of sub-rule (3) shall, mutatis mutandis, apply to the legal heirs of a deceased
+proprietor, as if the application had been submitted by the proprietor himself.
+@ rule 23 | 207 | Revocation of cancellation of registration
+(1) A registered person, whose registration is cancelled by the proper officer on his own motion,
+may subject to the provisions of rule 10B submit an application for revocation of cancellation of
+registration, in FORM GST REG-21, to such proper officer, within a period of ninety days from
+the date of the service of the order of cancellation of registration at the common portal, either
+directly or through a Facilitation Centre notified by the Commissioner:
+Provided that such period may, on sufficient cause being shown, and for reasons to be recorded
+in writing, be extended by the Commissioner or an officer authorised by him in this behalf, not
+below the rank of Additional Commissioner or Joint Commissioner, as the case may be, for a
+further period not exceeding one hundred and eighty days:
+Provided further that no application for revocation shall be filed, if the registration has been
+cancelled for the failure of the registered person to furnish returns, unless such returns are
+furnished and any amount due as tax, in terms of such returns, has been paid along with any
+amount payable towards interest, penalty and late fee in respect of the said returns:
+Provided also that all returns due for the period from the date of the order of cancellation of
+registration till the date of the order of revocation of cancellation of registration shall be furnished
+by the said person within a period of thirty days from the date of order of revocation of
+cancellation of registration:
+Provided also that where the registration has been cancelled with retrospective effect, the
+registered person shall furnish all returns relating to period from the effective date of cancellation
+of registration till the date of order of revocation of cancellation of registration within a period of
+thirty days from the date of order of revocation of cancellation of registration.
+(2) (a) Where the proper officer is satisfied, for reasons to be recorded in writing, that there are
+sufficient grounds for revocation of cancellation of registration, he shall revoke the
+cancellation of registration by an order in FORM GST REG-22 within a period of thirty
+days from the date of the receipt of the application and communicate the same to the
+applicant.
+(b) The proper officer may, for reasons to be recorded in writing, under circumstances other
+than those specified in clause (a), by an order in FORM GST REG-05, reject the
+application for revocation of cancellation of registration and communicate the same to
+the applicant.
+(3) The proper officer shall, before passing the order referred to in clause (b) of sub-rule (2),
+issue a notice in FORM GST REG-23 requiring the applicant to show cause as to why the
+application submitted for revocation under sub-rule (1) should not be rejected and the applicant
+shall furnish the reply within a period of seven working days from the date of the service of the
+notice in FORM GST REG-24 .
+(4) Upon receipt of the information or clarification in FORM GST REG-24, the proper officer shall
+proceed to dispose of the application in the manner specified in sub-rule (2) within a period of
+thirty days from the date of the receipt of such information or clarification from the applicant.
+@ rule 25 | 209 | Physical verification of business premises in certain cases
+(1) Where the proper officer is satisfied that the physical verification of the place of business of a
+person is required after the grant of registration, he may get such verification of the place of
+business done and the verification report along with the other documents, including photographs,
+shall be uploaded in FORM GST REG-30 on the common portal within a period of fifteen working
+days following the date of such verification.
+(2) Where the physical verification of the place of business of a person is required before the grant
+of registration in the circumstances specified in the proviso to sub-rule (1) of rule 9, the proper
+officer shall get such verification of the place of business done and the verification report along
+with the other documents, including photographs, shall be uploaded in FORM GST REG-30 on the
+common portal at least five working days prior to the completion of the time period specified in the
+said proviso.
+@ rule 26 | 209 | Method of authentication
+(1) All applications, including reply, if any, to the notices, returns including the details of outward
+and inward supplies, appeals or any other document required to be submitted under the provisions
+of these rules shall be so submitted electronically with digital signature certificate or through e-
+signature as specified under the provisions of the Information Technology Act, 2000 (21 of 2000)
+or verified by any other mode of signature or verification as notified by the Board in this behalf:
+(2) Each document including the return furnished online shall be signed or verified through
+electronic verification code-
+(a) in the case of an individual, by the individual himself or where he is absent from India,
+by some other person duly authorised by him in this behalf, and where the individual is
+mentally incapacitated from attending to his affairs, by his guardian or by any other
+person competent to act on his behalf;
+(b) in the case of a Hindu Undivided Family, by a Karta and where the Karta is absent from
+India or is mentally incapacitated from attending to his affairs, by any other adult
+member of such family or by the authorised signatory of such Karta;
+(c) in the case of a company, by the chief executive officer or authorised signatory thereof;
+(d) in the case of a Government or any Governmental agency or local authority, by an
+officer authorised in this behalf;
+(e) in the case of a firm, by any partner thereof, not being a minor or authorised signatory
+thereof;
+(f) in the case of any other association, by any member of the association or persons or
+authorised signatory thereof;
+(g) in the case of a trust, by the trustee or any trustee or authorised signatory thereof; or
+(h) in the case of any other person, by some person competent to act on his behalf, or by a
+person authorised in accordance with the provisions of section 48.
+(3) All notices, certificates and orders under the provisions of this Chapter shall be issued
+electronically by the proper officer or any other officer authorised to issue such notices or
+certificates or orders, through digital signature certificate or through E-signature as specified
+under the provisions of the Information Technology Act, 2000 (21 of 2000) or verified by any other
+mode of signature or verification as notified by the Board in this behalf.
+@ rule 46 | 239 | Tax invoice
+Subject to rule 54, a tax invoice referred to in section 31 shall be issued by the registered person
+containing the following particulars, namely,-
+(a) name, address and Goods and Services Tax Identification Number of the supplier;
+(b) a consecutive serial number not exceeding sixteen characters, in one or multiple series,
+containing alphabets or numerals or special characters- hyphen or dash and slash
+symbolised as "-'' and "/" respectively, and any combination thereof, unique for a
+financial year;
+(c) date of its issue;
+(d) name, address and Goods and Services Tax Identification Number or Unique Identity
+Number, if registered, of the recipient;
+(e) name and address of the recipient and the address of delivery, along with the name of
+the State and its code, if such recipient is un-registered and where the value of the
+taxable supply is fifty thousand rupees or more;
+(f) name and address of the recipient and the address of delivery, along with the name of
+the State and its code, if such recipient is un-registered and where the value of the
+taxable supply is less than fifty thousand rupees and the recipient requests that such
+details be recorded in the tax invoice
+Provided that in cases involving supply of online money gaming or in cases where
+any taxable service is supplied by or through an electronic commerce operator or by a
+supplier of online information and database access or retrieval services to a recipient
+who is un-registered, irrespective of the value of such supply, a tax invoice issued by
+the registered person shall contain the name of the state of the recipient and the same
+shall be deemed to be the address on record of the recipient.;
+(g) Harmonised System of Nomenclature code for goods or services;
+(h) description of goods or services;
+(i) quantity in case of goods and unit or Unique Quantity Code thereof;
+(j) total value of supply of goods or services or both;
+(k) taxable value of the supply of goods or services or both taking into account discount or
+abatement, if any;
+(l) rate of tax (central tax, State tax, integrated tax, Union territory tax or cess);
+(m) amount of tax charged in respect of taxable goods or services (central tax, State tax,
+integrated tax, Union territory tax or cess );
+(n) place of supply along with the name of the State, in the case of a supply in the course of
+inter-State trade or commerce;
+(o) address of delivery where the same is different from the place of supply;
+(p) whether the tax is payable on reverse charge basis; and
+(q) signature or digital signature of the supplier or his authorised representative; and
+(r) Quick Response code, having embedded Invoice Reference Number (IRN) in it, in case
+invoice has been issued in the manner prescribed under sub-rule (4) of rule 48.
+(s) a declaration as below, that invoice is not required to be issued in the manner specified
+under sub-rule (4) of rule 48, in all cases where an invoice is issued, other than in the
+manner so specified under the said sub-rule (4) of rule 48, by the taxpayer having
+aggregate turnover in any preceding financial year from 2017-18 onwards more than the
+aggregate turnover as notified under the said sub-rule (4) of rule 48-
+"I/We hereby declare that though our aggregate turnover in any preceding financial year
+from 2017-18 onwards is more than the aggregate turnover notified under sub-rule (4) of
+rule 48, we are not required to prepare an invoice in terms of the provisions of the said
+sub-rule."
+Provided that the Board may, on the recommendations of the Council, by notification, specify-
+(i) the number of digits of Harmonised System of Nomenclature code for goods or services
+that a class of registered persons shall be required to mention; or
+(ii) a class of supply of goods or services for which specified number of digits of
+Harmonised System of Nomenclature code shall be required to be mentioned by all
+registered taxpayers; and
+(iii) the class of registered persons that would not be required to mention the Harmonised
+System of Nomenclature code for goods or services:
+Provided further that in the case of the export of goods or services, the invoice shall carry an
+endorsement "SUPPLY MEANT FOR EXPORT/SUPPLY TO SEZ UNIT OR SEZ DEVELOPER
+FOR AUTHORISED OPERATIONS ON PAYMENT OF INTEGRATED TAX" or "SUPPLY MEANT
+FOR EXPORT/SUPPLY TO SEZ UNIT OR SEZ DEVELOPER FOR AUTHORISED OPERATIONS
+UNDER BOND OR LETTER OF UNDERTAKING WITHOUT PAYMENT OF INTEGRATED TAX",
+as the case maybe, and shall, in lieu of the details specified in clause (e), contain the following
+details, namely,-
+(i) name and address of the recipient;
+(ii) address of delivery; and
+(iii) name of the country of destination:
+Provided also that a registered person other than the supplier engaged in making supply of
+services by way of admission to exhibition of cinematograph films in multiplex screens, may not
+issue a tax invoice in accordance with the provisions of clause (b) of sub-section (3) of section 31
+subject to the following conditions, namely,-
+(a) the recipient is not a registered person; and
+(b) the recipient does not require such invoice, and
+shall issue a consolidated tax invoice for such supplies at the close of each day in respect of all
+such supplies.
+Provided also that the signature or digital signature of the supplier or his authorised
+representative shall not be required in the case of issuance of an electronic invoice in accordance
+with the provisions of the Information Technology Act,2000 (21 of 2000):
+Provided also that the Government may, by notification, on the recommendations of the
+Council, and subject to such conditions and restrictions as mentioned therein, specify that the tax
+invoice shall have Quick Response (QR) code.
+@ rule 49 | 242 | Bill of supply
+A bill of supply referred to in clause(c) of sub-section (3) of section 31 shall be issued by the
+supplier containing the following details, namely,-
+(a) name, address and Goods and Services Tax Identification Number of the supplier;
+(b) a consecutive serial number not exceeding sixteen characters, in one or multiple series,
+containing alphabets or numerals or special characters - hyphen or dash and slash
+symbolised as "-'' and "/" respectively, and any combination thereof, unique for a
+financial year;
+(c) date of its issue;
+(d) name, address and Goods and Services Tax Identification Number or Unique Identity
+Number, if registered, of the recipient;
+(e) Harmonised System of Nomenclature Code for goods or services;
+(f) description of goods or services or both;
+(g) value of supply of goods or services or both taking into account discount or abatement,
+if any; and
+(h) signature or digital signature of the supplier or his authorised representative:
+Provided that the provisos to rule 46 shall, mutatis mutandis, apply to the bill of supply issued
+under this rule:
+Provided further that any tax invoice or any other similar document issued under any other Act for
+the time being in force in respect of any non-taxable supply shall be treated as a bill of supply for
+the purposes of the Act.
+Provided also that the signature or digital signature of the supplier or his authorised
+representative shall not be required in the case of issuance of an electronic bill of supply in
+accordance with the provisions of the Information Technology Act, 2000 (21 of 2000).
+Provided also that the Government may, by notification, on the recommendations of the
+Council, and subject to such conditions and restrictions as mentioned therein, specify that the bill
+of supply shall have Quick Response (QR) code.
+@ rule 61 | 258 | Form and manner of furnishing of return
+(1) Every registered person other than a person referred to in section 14 of the Integrated Goods
+and Services Tax Act, 2017 (13 of 2017) or an Input Service Distributor or a non-resident taxable
+person or a person paying tax under section 10 or section 51 or, as the case may be, under
+section 52 shall furnish a return in FORM GSTR-3B, electronically through the common portal
+either directly or through a Facilitation Centre notified by the Commissioner, as specified under -
+(i) sub-section (1) of section 39, for each month, or part thereof, on or before the twentieth
+day of the month succeeding such month:
+(ii) proviso to sub-section (1) of section 39,for each quarter, or part thereof, for the class of
+registered persons mentioned in column (2) of the Table given below, on or before the
+date mentioned in the corresponding entry in column (3) of the said Table, namely:-
+Table
+S. Class of registered persons Due Date
+No.
+(1) (2) (3)
+1. Registered persons whose principal place of business is in the twenty-second
+States of Chhattisgarh, Madhya Pradesh, Gujarat, Maharashtra, day of the month
+Karnataka, Goa, Kerala, Tamil Nadu, Telangana, Andhra Pradesh, succeeding such
+the Union territories of Daman and Diu and Dadra and Nagar quarter.
+Haveli, Puducherry, Andaman and Nicobar Islands or
+Lakshadweep.
+2. Registered persons whose principal place of business is in the twenty-fourth day
+States of Himachal Pradesh, Punjab, Uttarakhand, Haryana, of the month
+Rajasthan, Uttar Pradesh, Bihar, Sikkim, Arunachal Pradesh, succeeding such
+quarter. Nagaland, Manipur, Mizoram, Tripura, Meghalaya, Assam, West
+Bengal, Jharkhand or Odisha, the Union territories of Jammu and
+Kashmir, Ladakh, Chandigarh or Delhi.
+(2) Every registered person required to furnish return, under sub-rule (1) shall, subject to the
+provisions of section 49, discharge his liability towards tax, interest, penalty, fees or any other
+amount payable under the Act or the provisions of this Chapter by debiting the electronic cash
+ledger or electronic credit ledger and include the details in the return in FORM GSTR-3B.
+(3) Every registered person required to furnish return, every quarter, under clause (ii) of
+sub rule (1) shall pay the tax due under proviso to sub-section (7) of section 39, for each of the
+first two months of the quarter, by depositing the said amount in FORM GST PMT-06, by the
+twenty fifth day of the month succeeding such month:
+Provided that the Commissioner may, on the recommendations of the Council, by notification,
+extend the due date for depositing the said amount in FORM GST PMT-06, for such class of
+taxable persons as may be specified therein:
+Provided further that any extension of time limit notified by the Commissioner of State tax or
+Union territory tax shall be deemed to be notified by the Commissioner:
+Provided also that while making a deposit in FORM GST PMT-06, such a registered person may -
+(a) for the first month of the quarter, take into account the balance in the electronic cash
+ledger.
+(b) for the second month of the quarter, take into account the balance in the electronic cash
+ledger excluding the tax due for the first month.
+(4) The amount deposited by the registered persons under sub-rule (3) above, shall be debited
+while filing the return for the said quarter in FORM GSTR-3B, and any claim of refund of such
+amount lying in balance in the electronic cash ledger, if any, out of the amount so deposited shall
+be permitted only after the return in FORM GSTR-3B for the said quarter has been filed.
+@ rule 61A | 260 | Manner of opting for furnishing quarterly return
+(1) Every registered person intending to furnish return on a quarterly basis under proviso to sub-
+section (1) of section 39, shall in accordance with the conditions and restrictions notified in this
+regard, indicate his preference for furnishing of return on a quarterly basis, electronically, on the
+common portal, from the 1day of the second month of the preceding quarter till the last day of
+the first month of the quarter for which the option is being exercised:
+Provided that where such option has been exercised once, the said registered person shall
+continue to furnish the return on a quarterly basis for future tax periods, unless the said registered
+person,-
+(a) becomes ineligible for furnishing the return on a quarterly basis as per the conditions and
+restrictions notified in this regard; or
+(b) opts for furnishing of return on a monthly basis, electronically, on the common portal:
+Provided further that a registered person shall not be eligible to opt for furnishing quarterly return
+in case the last return due on the date of exercising such option has not been furnished.
+(2) A registered person, whose aggregate turnover exceeds 5 crore rupees during the current
+financial year, shall opt for furnishing of return on a monthly basis, electronically, on the common
+portal, from the first month of the quarter, succeeding the quarter during which his aggregate
+turnover exceeds 5 crore rupees.
+@ rule 62 | 261 | Form and manner of submission of statement and return
+(1) Every registered person paying tax under section 10 shall-
+(i) furnish a statement, every quarter or, as the case may be, part thereof, containing the
+details of payment of self-assessed tax in FORM GST CMP-08, till the 18th day of the
+month succeeding such quarter; and
+(ii) furnish a return for every financial year or, as the case may be, part thereof in FORM
+GSTR-4, till the thirtieth day of April following the end of such financial year,
+electronically through the common portal, either directly or through a Facilitation Centre
+notified by the Commissioner.
+Provided that the return in FORM GSTR-4 for a financial year from FY 2024-25 onwards shall be
+required to be furnished by the registered person till the thirtieth day of June following the end of
+such financial year.
+(2) Every registered person furnishing the statement under sub-rule (1) shall discharge his
+liability towards tax or interest payable under the Act or the provisions of this Chapter by debiting
+the electronic cash ledger.
+(3) The return furnished under sub-rule(1) shall include the-
+(a) invoice wise inter-State and intra-State inward supplies received from registered and un-
+registered persons; and
+(b) consolidated details of outward supplies made.
+(4) A registered person who has opted to pay tax under section 10 from the beginning of
+a financial year shall, where required, furnish the details of outward and inward supplies and return
+under rules 59, 60 and 61 relating to the period during which the person was liable to furnish such
+details and returns till the due date of furnishing the return for the month of September of the
+succeeding financial year or furnishing of annual return of the preceding financial year, whichever
+is earlier.
+Explanation. - For the purposes of this sub-rule, it is hereby declared that the person shall not be
+eligible to avail input tax credit on receipt of invoices or debit notes from the supplier for the
+period prior to his opting for the composition scheme .
+(5) A registered person opting to withdraw from the composition scheme at his own motion or
+where option is withdrawn at the instance of the proper officer shall, where required, furnish a
+statement in FORM GST CMP-08 for the period for which he has paid tax under the composition
+scheme till the 18th day of the month succeeding the quarter in which the date of withdrawal falls
+and furnish a return in FORM GSTR-4 for the said period till the thirtieth day of April following the
+end of the financial year during which such withdrawal falls.
+(6)
+@ section 2 | 24 | Definitions
+(6) "aggregate turnover" means the aggregate value of all taxable supplies (excluding the value
+of inward supplies on which tax is payable by a person on reverse charge basis), exempt
+supplies, exports of goods or services or both and inter-State supplies of persons having
+the same Permanent Account Number, to be computed on all India basis but excludes
+central tax, State tax, Union territory tax, integrated tax and cess;
+@ section 2 | 24 | Definitions
+(7) "agriculturist" means an individual or a Hindu Undivided Family who undertakes cultivation
+of land-
+(a) by own labour, or
+(b) by the labour of family, or
+(c) by servants on wages payable in cash or kind or by hired labour under personal
+supervision or the personal supervision of any member of the family;
+@ section 2 | 24 | Definitions
+(17) "business" includes -
+(a) any trade, commerce, manufacture, profession, vocation, adventure, wager or any
+other similar activity, whether or not it is for a pecuniary benefit;
+(b) any activity or transaction in connection with or incidental or ancillary to sub-clause
+(a);
+(c) any activity or transaction in the nature of sub-clause (a), whether or not there is
+volume, frequency, continuity or regularity of such transaction;
+(d) supply or acquisition of goods including capital goods and services in connection with
+commencement or closure of business;
+(e) provision by a club, association, society, or any such body (for a subscription or any
+other consideration) of the facilities or benefits to its members;
+(f) admission, for a consideration, of persons to any premises;
+(g) services supplied by a person as the holder of an office which has been accepted by
+him in the course or furtherance of his trade, profession or vocation;
+(h) activities of a race club including by way of totalisator or a license to book maker or
+activities of a licensed book maker in such club; and
+(i) any activity or transaction undertaken by the Central Government, a State Government
+or any local authority in which they are engaged as public authorities;
+@ section 2 | 24 | Definitions
+(20) "casual taxable person" means a person who occasionally undertakes transactions
+involving supply of goods or services or both in the course or furtherance of business,
+whether as principal, agent or in any other capacity, in a State or a Union territory where he
+has no fixed place of business;
+@ section 2 | 24 | Definitions
+(47) "exempt supply" means supply of any goods or services or both which attracts nil rate of tax
+or which may be wholly exempt from tax under section 11, or under section 6 of the
+Integrated Goods and Services Tax Act, and includes non-taxable supply;
+@ section 2 | 24 | Definitions
+(71) "location of the supplier of services" means,-
+(a) where a supply is made from a place of business for which the registration has been
+obtained, the location of such place of business;
+(b) where a supply is made from a place other than the place of business for which
+registration has been obtained (a fixed establishment elsewhere), the location of such
+fixed establishment;
+(c) where a supply is made from more than one establishment, whether the place of
+business or fixed establishment, the location of the establishment most directly
+concerned with the provisions of the supply; and
+(d) in absence of such places, the location of the usual place of residence of the supplier;
+@ section 2 | 24 | Definitions
+(85) "place of business" includes-
+(a) a place from where the business is ordinarily carried on, and includes a warehouse, a
+godown or any other place where a taxable person stores his goods, supplies or
+receives goods or services or both; or
+(b) a place where a taxable person maintains his books of account; or
+(c) a place where a taxable person is engaged in business through an agent, by whatever
+name called;
+@ section 2 | 24 | Definitions
+(89) "principal place of business" means the place of business specified as the principal place of
+business in the certificate of registration;
+@ section 2 | 24 | Definitions
+(99) "Revisional Authority" means an authority appointed or authorised for revision of decision or
+orders as referred to in section 108;
+@ rule 14B | 2026 | Option for suppliers supplying goods through electronic commerce operator
+14B. Option for suppliers supplying goods through electronic commerce operator who are
+required to collect tax at source under section 52-- (1) A person registered in a State or Union
+territory under rule (9) may obtain registration against the same Permanent Account Number in any other
+State or Union territory where the person has no physical presence, by declaring a warehouse, of an
+electronic commerce operator, who is required to collect tax at source under section 52 of the Act, in that
+State or Union territory as principal place of business, subject to the following conditions, namely: --
+(a) the person intends to make supply of goods through electronic commerce operator who are
+required to collect tax at source under section 52 of the Act;
+(b) the person determines that the total output tax liability on such supplies to registered persons
+comprising Central tax and State tax or Union territory tax and integrated tax other than a
+person registered on the same Permanent Account Number, does not exceed two lakh fifty
+thousand rupees per month;
+(c) the electronic commerce operator consents to the registered person for declaring the
+warehouse as the principal place of business.
+(2) A person who intends to obtain registration under sub-rule (1) in a State or Union territory shall apply
+in FORM GST REG-01 and declare the Goods and Services Tax Identification Number obtained on his
+Permanent Account Number in any State or Union territory (hereinafter referred to as the `home State')
+where the person has a physical presence.
+(3) The applicant shall furnish the address and particulars of the warehouse of the electronic commerce
+operator in the State or Union territory where the person intends to obtain registration under sub-rule (1)
+as a principal place of business and the address and particulars of any other warehouse, in that State or
+Union territory, of the same or any other electronic commerce operator as an additional place of business.
+(4) The application under sub-rule (2) shall be forwarded to the concerned electronic commerce operator
+for communicating their consent to the declaration of the warehouse as principal place of business or
+additional place of business, as the case may be.
+(5) The electronic commerce operator may consent within seven working days and where consent is not
+given within that period, the application shall not be processed further.
+(6) On receipt of consent from the electronic commerce operator, the application shall be forwarded to
+the jurisdictional officer of the home State for biometric-based Aadhaar authentication and verification
+of documents, if not done successfully earlier.
+(7) On successful completion of the authentication and verification, the officer shall proceed to the
+physical verification of the principal place of business in the home State, if not done successfully earlier.
+(8) On successful completion of physical verification, registration shall be granted electronically.
+(9) Where the applicant fails to complete the biometric-based Aadhaar authentication and verification of
+documents, the application shall not be processed further.
+(10) Where on physical verification, it is found that the applicant does not conduct any business in the
+home State:
+(a) the application shall be deemed to be rejected;
+(b) the rejection shall be intimated electronically in FORM GST REG-05A.
+(11) Where the proper officer fails to carry out the physical verification within thirty days from the date
+of generation of the application reference number after successful completion of biometric-based
+Aadhaar authentication and document verification, the application shall be deemed to be approved
+(12) Where registration has been granted for the principal place of business in the home State after
+successful completion of biometric based Aadhar Authentication, document verification and physical
+verification of the premises, the registration shall be granted electronically upon receipt of consent from
+the electronic commerce operator.
+(13) The provision of grant of registration under rule 10 shall, mutatis mutandis, apply to the application
+submitted under this rule.
+(14) The certificate of registration shall contain the details of the warehouse of electronic commerce
+operator declared as principal place of business and additional place of business if any, the address of
+principal place of business in the home State where the registered person has a physical presence.
+(15) A person who has obtained registration in the home State under rule 14A and intends to obtain
+registration under sub-rule (1), shall before submitting an application under this rule, submit an
+application in FORM GST REG-32 to withdraw from the option availed under rule 14A.
+(16) Where there is an amendment in the address of the warehouse of the electronic commerce operator
+declared as principal place or additional place of business, the registered person shall apply for
+amendment in FORM GST REG-14 and the provisions of sub-rule (4) relating to consent of the
+electronic commerce operator shall be applicable and on receipt of such consent, the address of the
+principal place of business or additional place of business of the registered person, as the case may be,
+shall stand amended accordingly.
+(17) Where the electronic commerce operator withdraws the consent given to the registered person, the
+electronic commerce operator shall intimate the withdrawal on the common portal.
+(18) Where consent has been withdrawn under sub-rule (17), the registered person may, within thirty
+days from the date of such intimation for withdrawal of consent submit an application in FORM GST
+REG-14, to change the details of principal place of business or additional place of business, as the case
+may be and the provisions of sub-rule (4) relating to consent of the electronic commerce operator shall
+be applicable.
+(19) Where the change is related to any particulars of the certificate of registration other than the address
+of the principal place of business or additional place of business, the certificate of registration shall stand
+amended to the extent applied for, on submission of application in FORM GST REG-14 under sub-rule
+(1) of rule 19.
+(20) A person registered under this rule shall, on demand by the proper officer, furnish the books of
+accounts, records or other information or documents required to be maintained under rule 56.
+(21) Notwithstanding anything contained in sub-rule (7) of rule 56, a person who has obtained
+registration under this rule, shall keep and maintain at his principal place of business in the home State
+for each registration obtained under this rule.
+(22) The electronic commerce operator shall appoint an authorised representative in each State or Union
+territory for arranging and providing the information required to be furnished by a person registered
+under this rule.
+(23) Where the electronic commerce operator withdraws the permission given to the registered person to
+supply goods through it from a warehouse declared as his additional place of business and where the
+registered person has not applied for amendment of details of registration under sub-rule (16) within
+thirty days from the date of withdrawal of permission, the details of such place of business shall be
+deleted from certificate of registration.
+(24) (a) A registration granted under this rule shall be deemed to be cancelled electronically by common
+portal and the same shall be intimated to the said person in FORM GST REG-38 where:
+(i) the electronic commerce operator withdraws the permission given to the registered
+person to supply of goods from a warehouse declared as principal place of business
+by the registered person or whose registration including associated registration for
+collection of tax at source under section 52 has been cancelled and the registered
+person has not applied for amendment of details of registration under sub-rule (18)
+within thirty days from the date of withdrawal of such permission or cancellation of
+such registration, as the case may be;
+(ii) the registration obtained in the home State has been cancelled which was declared
+to obtain the registration under this rule;
+(iii) the application of electronic commerce operator for change of the address declared
+as the principal place of business of the registered person has been approved, and the
+registered person, being required to amend its registration, consequently, has failed to
+file the requisite amendment application within thirty days of such approval.
+(b) Notwithstanding anything contained in this sub-rule and rule 22, the provision of sub-
+rules (14), (15), (16), (17), (18), (19) and (20) of rule 20, shall mutatis mutandis apply to this
+sub-rule.
+(25) A person who has obtained registration under this rule and intends to withdraw from the option
+availed under sub-rule (1), shall file an application, in FORM GST REG-32 along with the details of
+principal place of business as a proof his physical presence, duly signed or verified through electronic
+verification code on the common portal.
+(26) The procedure specified under sub-rules (5), (6), (7), (8), (9), (10), (11), (12) and (13) of rule 14A
+shall, mutatis mutandis, apply to an application made under sub-rule (25).
+(27) Notwithstanding anything contained in rule 18, a person registered under this rule shall not be
+required to display the registration certificate and Goods and Services Tax Identification Number on the
+name board at the warehouse of the electronic commerce operator.
+(28) A person, other than a person notified under sub-section (6D) of section 25 of the Act, who has not
+opted for authentication of Aadhaar number, shall not be eligible for grant of registration in terms of this
+rule.
+(29) Notwithstanding anything contained in rule 11, a person in a State or Union territory shall not be
+eligible to obtain another registration in the same State or Union territory registered under this rule
+against the same Permanent Account Number.
+@ rule 19 | 2026 | Amendment of registration, change of address or other details
+Rule 19. Amendment of registration. - (1) Where there is any change in any of the particulars
+furnished in the application form for registration in FORM GST REG-01 or FORM GST
+REG-07 or FORM GST REG-09 or FORM GST REG-10 or in the intimation furnished by
+the composition taxpayer in FORM GST CMP-02 or in the Unique Identity Number in FORM
+GST-REG-13 or in the Enrolment Number in FORM GST PCT-01, whether at the time of
+obtaining registration, enrolment or Unique Identity Number the registered person or the person
+having a Unique Identity Number or a person having an Enrolment number, as the case may be,
+shall within a period of fifteen days from the date of occurrence of such change, submit an
+application in FORM GST REG-14, along with the documents relating to such change.
+(2) (a) Where the change relates to the details of the principal place of business as furnished in
+FORM GST REG-01 or FORM GST REG-07 or FORM GST REG-09 or in the intimation
+furnished by the composition taxpayer in FORM GST CMP-02 or the place of business of
+representative in India as furnished in FORM GST REG-10 or the entity in respect of which
+the Unique Identification Number is sought in FORM GST REG-13 or the professional
+address as furnished in FORM GST PCT-01, the application submitted by the registered person
+or the person having a Unique Identity Number or a person having an Enrolment number, as the
+case may be, under sub-rule (1) and accompanying documents, shall be forwarded to the proper
+officer for examination.
+(b) Where on examination, the application and accompanying documents are found to be in
+order, the proper officer shall , within a period of fifteen days from the date of the submission
+of the application, approve the application and issue an order in FORM GST REG-
+15 electronically and such amendment shall take effect from the date of the approval of the
+application.
+(c) Where the application submitted under sub-rule (1) is found to be deficient, either in terms
+of any information or any document required to be furnished or where the proper officer requires
+clarification, may issue a notice to the applicant in FORM GST REG-03 within a period
+of fifteen days from the date of submission of the application and the applicant shall furnish
+such clarification, information or documents electronically, in FORM GST REG-04, within a
+period of seven working days from the date of the receipt of such notice.
+(d) Where the proper officer is satisfied with the clarification, information or documents
+furnished by the applicant, the proper officer shall approve the application within a period of
+seven working days from the date of the receipt of such clarification or information or
+documents and issue an order in FORM GST REG-15 electronically and such amendment
+shall take effect from the date of the approval of the application.
+(e) Where the proper officer is not satisfied with the clarification, information or documents
+furnished, the proper officer may, for reasons to be recorded in writing, reject such application
+and inform the applicant electronically in FORM GST REG-05.
+(f) Where the applicant does not furnish a reply to the notice issued under clause (c), within the
+specified time the application submitted under sub-rule (1) shall deemed to be rejected and the
+rejection shall be intimated electronically on the common portal in FORM GST REG-05A.
+(g) Where the proper officer fails to take any action, -
+(iii) within a period of fifteen days from the date of submission of the application under
+sub-rule (1); or
+(iv) within a period of seven working days from the date of the receipt of the
+clarification, information or documents furnished by the applicant under clause
+(c),
+the certificate of registration shall be deemed to have been amended and the amended certificate
+shall be made available to the registered person on the common portal, wherever applicable.
+(3) Where the change relates to the details of the principal place of business of person who has
+obtained registration under rule 14A and who has not opted to withdraw under sub-rule (5) of
+rule 14A , the certificate of registration shall stand amended to the extent applied for, on
+submission of the application under sub-rule (1) and completion of the required online
+validation on the common portal and the amended certificate shall be made available to the
+registered person on the common portal, wherever applicable.
+(4) Where the change relates to any particulars other than details of the principal place of
+business, the certificate of registration shall stand amended to the extent applied for, on
+submission of the application under sub-rule (1) and completion of the required online
+validation on the common portal and the amended certificate shall be made available to the
+registered person on the common portal, wherever applicable.
+(5) Any change relating to legal name of business and addition, deletion or retirement of
+partners or directors, Karta, Managing Committee, Board of Trustees, Chief Executive Officer
+or equivalent, responsible for the day today affairs of the business, in any State or Union
+territory, shall be applicable for all registrations of the registered person obtained under the
+provisions of this Chapter on the same Permanent Account Number.
+(6) Any change in the mobile number or e-mail address of the authorised signatory and
+submitted under this rule, shall be carried out only after online verification through the common
+portal in the manner provided under sub-rule (2) of rule 8.
+(7) Where a change in the constitution of any business results in the change of the Permanent
+Account Number of a registered person, that person shall apply for fresh registration..
+@ rule 20 | 2026 | Cancellation of registration on request of taxpayer
+Rule 20. Cancellation of registration on request of taxpayer. - (1) A registered person
+seeking cancellation of registration under sub-section (1) of section 29 shall within a period of
+thirty days from the occurrence of the event warranting the cancellation submit an application
+in FORM GST REG-16, including therein the details of inputs held in stock or inputs contained
+in semi-finished or finished goods held in stock and capital goods held in stock on the day
+immediately preceding the date of application for cancellation or on the day immediately
+preceding the date from which the cancellation of registration is sought, as the case may be,
+liability thereon, the details of the payment, if any, made against such liability and may furnish,
+along with the application, relevant documents in support thereof, on the common portal.
+Provided that the requirement to submit the application within thirty days of occurrence of event
+warranting cancellation shall not be applicable in the event of death of a sole proprietor.
+(2) No application under sub-rule (1) shall be submitted unless, -
+(c) as on the date of submission of such application, all returns including
+statements in FORM GST CMP-08, where applicable, required to be
+furnished on or before that date in respect of any period ending on or before
+the date from which the cancellation is sought, have been furnished; and
+(d) the details of outward supply in FORM GSTR-1 or Invoice Furnishing
+Facility of a tax period has been furnished, the return in FORM GSTR-3B for
+the that tax period, has also been furnished.
+Illustration 1: A registered person comes to file an application for cancellation of registration
+on 13.07.2026, he is required to filed return in FORM GSTR-3B for the month of May, 2026.
+Illustration 2: Where a registered person has furnished the details of outward supplies for the
+tax period in FORM GSTR-1 on 11.07.2026 for the month of June, 2026, he shall be required
+to file the return in FORM GSTR-3B for the month of June, 2026, before submitting the
+application for cancellation of registration.
+(3) On submission of the application for cancellation under sub-rule (1), the registered person
+shall furnish the return, including statements in FORM GST CMP-08, where applicable, for
+the remaining period upto the date of submission of the application or the date from which
+cancellation is sought, as the case may be, not later than the due date of furnishing such returns.
+(4) On submission of application for cancellation under sub-rule (1), the registration of the
+person shall stand suspended till the completion of the cancellation proceedings.
+(5) Where an application for cancellation of registration is filed under sub-rule (1) and the
+returns referred to in sub-rule (2) and sub-rule (3) have been furnished within the time specified
+therein and tax, interest, fee or penalty or any other amount which is liable to be paid has been
+paid and in cases where -
+(c) the output tax liability on account of central tax and State tax or Union
+territory tax integrated tax and compensation cess, declared by the registered
+person in the details of outward supplies in FORM GSTR-1, as amended in
+FORM GSTR-1A, if any, or using the Invoice Furnishing Facility in respect
+of supply made to registered persons, does not exceed two lakh fifty thousand
+rupees in any of the months from the date of registration till the date of
+submission of application for cancellation under sub-rule (1); or
+(d) (b) the registered person has filed return in FORM GSTR-10 within 3 days
+from the due date of furnishing the returns referred to sub-rule (3), wherever
+applicable,
+the registration shall be cancelled electronically by the common portal with effect from the date
+from which the cancellation of registration is sought and the same shall be communicated
+electronically to the said person in FORM GST REG-38.
+(6) Where any of the returns or statements in FORM GST CMP-08, where applicable, referred
+to in sub-rule (3) or clause (b) of sub-rule (5) have not been furnished or tax, interest, fee or
+penalty or any other amount which is liable to be paid , has not been paid, the application shall
+be forwarded to the proper officer for examination.
+(7) On examination of the application under sub-rule (6), where the proper officer is satisfied
+that the application, -
+(c) is in order, the proper officer shall cancel the registration within a period of
+fifteen days from the date of receipt of the application under sub-rule (6) and
+shall cancel the registration and issue an order, which shall be communicated
+electronically to said person in FORM GST REG-19.
+(d) is deficient, the proper officer may communicate such deficiencies by issuing
+a notice to the applicant electronically in FORM GST REG-03 within a
+period of fifteen days from the date of receipt of the application under sub-
+rule (6).
+(8) On receipt of notice under clause (b) of sub-rule (7), the applicant shall furnish the returns,
+clarification, information or documents electronically, as applicable, in FORM GST REG-04,
+within a period of fifteen days from the date of the receipt of said notice.
+(9) Where the proper officer is satisfied with the reply furnished by the applicant under sub-
+rule (8), the proper officer may within a period of fifteen days from the date of the receipt of
+the reply, approve the application and issue an order for cancellation of registration in FORM
+GST REG-19.
+(10) Where the proper officer is not satisfied with the reply furnished under sub-rule (8), the
+proper officer may within a period of fifteen days from the date of receipt of the reply, reject
+such application and the rejection the same shall be communicated electronically to said person
+in FORM GST REG-05.
+(11) Where reply has not been furnished by the applicant under sub-rule (8) within the time
+specified therein, the application shall be deemed to be rejected and the rejection shall be
+communicated electronically to said person in FORM GST REG-05A.
+(12) Where the proper officer fails to take any action, -
+(c) within a period of fifteen days from the date of receipt of the application under
+sub-rule (6); or
+(d) within a period of fifteen days from the date of the receipt of reply furnished
+by the applicant under sub-rule (8),
+the application for cancellation of registration shall be deemed to be approved and the same
+shall be communicated electronically in FORM GST REG-19.
+(13) The provisions of this rule shall, mutatis mutandis, apply to the legal heirs of a deceased
+proprietor, as if the application had been submitted by the proprietor himself.
+(14) Where, after cancellation of the registration under this rule, the proper officer has reasons
+to believe that the effective date of cancellation of registration is liable to be changed to an
+earlier date in terms of the provisions of sub-section (3) of section 29, the proper officer may,
+issue a notice in FORM GST REG-34 requiring to show cause, why the effective date of
+cancellation of the registration shall not be changed to an earlier date.
+(15) The person shall furnish reply in FORM GST REG-35 to the show cause notice issued
+under sub-rule (14) within a period of thirty days from the date of receipt of the said notice.
+(16) Where the proper officer is satisfied with the reply furnished under sub-rule (15), the
+proper officer shall within a period of thirty days from the date of receipt of the reply, drop the
+proceedings and pass an order in FORM GST REG-36.
+(17) Where the proper officer is not satisfied with the reply furnished under sub-rule (15), the
+proper officer may change the effective date of cancellation of registration and shall issue an
+order in FORM GST REG-37 within a period of thirty days from the date of receipt of the
+reply.
+(18) Where reply to notice issued under sub-rule (14) has not been furnished within a period
+of thirty days from the date of issuance of such notice in accordance with sub-rule (15), the
+proper officer may change the effective date of cancellation of registration and shall issue an
+order in FORM GST REG-37 within a period of sixty days from the date of issuance of notice
+under sub-rule (14).
+(19) Where the proper officer fails to issue an order within a period of sixty days from the date
+of issuance of notice under sub-rule (14), the proceedings for change in effective date of
+cancellation shall be deemed to be dropped and the same shall be communicated electronically
+on the common portal in FORM GST REG-36.
+(20) The effective date of cancellation once changed under this rule shall not be subject to
+further change..
+@ rule 21 | 2026 | Registration to be cancelled in certain cases
+Rule 21. Registration to be cancelled in certain cases. -The registration granted to a person is liable
+to be cancelled, if the said person being a registered person, -
+(a) paying tax under section 10 has not furnished the return for a financial year beyond three
+months from the due date of furnishing the said return; or
+(b) violates provisions of third proviso to sub-rule (1) of rule 23 or fourth proviso to sub-rule
+(1) of rule 23; or
+(c) required to file return under sub-section (1) of section 39 for each month or part thereof,
+has not furnished returns for a continuous period of six months; or
+(d) required to file return under proviso to sub-section (1) of section 39 for each quarter or
+part thereof, has not furnished returns for a continuous period of two tax periods; or
+(e) violates the provisions of rule 10A.

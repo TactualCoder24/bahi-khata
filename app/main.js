@@ -1,6 +1,6 @@
 import { formatINR } from './src/numbers.js';
 import { el } from './src/dom.js';
-import { newCase, hear, next, showFact } from './src/interview.js';
+import { newCase, hear, next, showFact, knownFor } from './src/interview.js';
 import { QUESTIONS, PATHS, SOURCES, PREMISES, CONSTITUTIONS, PARA_QUOTES, limitsFor, addressDiff, fromAi, yesNo, refusal } from './src/journey.js';
 import { sharpness, SHARP_ENOUGH } from './src/sharp.js';
 import { buildPack, packToText } from './src/pack.js';
@@ -37,7 +37,7 @@ $('again').onclick = () => speak(...lastSaid);
 const YES_NO = [['Yes', 'yes'], ['No', 'no']];
 function quick() {
   const choices = c.conflict ? [['Yes, change it', 'yes'], ['No, keep the first', 'no']] : c.confirming ? [['Yes, that is right', 'yes'], ['No, ask again', 'no']]
-    : { sells: [['Goods', 'goods'], ['Services', 'services'], ['Both', 'both']], exempt: [...YES_NO, ['Not sure', 'not sure']], state: null, turnover: null }[c.asking] ?? (c.asking && !['state', 'turnover'].includes(c.asking) ? YES_NO : null);
+    : { sells: [['Goods', 'goods'], ['Services', 'services'], ['Both', 'both']], exempt: [...YES_NO, ['Not sure', 'not sure']], state: null, turnover: null }[c.asking] ?? (c.asking && !['state', 'turnover', 'product'].includes(c.asking) ? YES_NO : null);
   const hint = { state: 'Say the city or the state', turnover: 'A yearly or monthly figure is fine' }[c.asking];
   $('quick').replaceChildren(...(choices ? choices.map(([label, say]) => el('button', { type: 'button', onclick: () => answer(say) }, label))
     : hint ? [el('p', {}, hint)] : c.result ? [el('p', {}, 'Has something changed? Just say it.')] : []));
@@ -46,7 +46,8 @@ function quick() {
 function reply(r) {
   const hindi = $('reply').value === 'hi' && r.hi;
   const text = hindi ? r.hi : r.text;
-  const li = bubble('app', text, r.kind); if (r.source) li.append(el('a', { href: `/sources/${SOURCES[r.source].file}`, target: '_blank', rel: 'noopener' }, SOURCES[r.source].name));
+  const li = bubble('app', text, r.kind); const s = SOURCES[r.source] || r.source;
+  if (s) { if (r.quote) li.append(el('q', {}, r.quote)); li.append(el('a', { href: s.url || `/sources/${s.file}`, target: '_blank', rel: 'noopener' }, s.name)); }
   speak(text, hindi ? 'hi-IN' : 'en-IN');
 }
 
@@ -63,7 +64,22 @@ async function answer(text, fromAudio = null) {
   // Short answers need no AI. Longer ones get a second reading.
   if (!help && ai && !refusal(text) && (text.split(/\s+/).length > 3 || !yesNo(text)))
     try { help = fromAi(await post('/api/hear', { text, question: c.asking && QUESTIONS[c.asking].en })); } catch { /* carry on without AI */ }
-  thinking(false); reply(hear(c, text, help, papersFor(input))); busy = false; draw();
+  const r = hear(c, text, help, papersFor(input));
+  if (r.lookup && ai) await lookUp(r, text);
+  thinking(false); reply(r); busy = false; draw();
+}
+
+// The owner's own question, answered from the official documents. The server rejects any answer it cannot prove.
+async function lookUp(r, question) {
+  const known = knownFor(c);
+  const hindi = $('reply').value === 'hi';
+  try {
+    const o = await post('/api/ask', { question, search: r.search, known, hindi });
+    c.log.push({ at: new Date().toISOString(), type: 'answered', detail: o.answered ? `${o.answer} [${o.name}: "${o.quote}"]` : `held back: ${o.problem}` });
+    if (!o.answered) return;
+    Object.assign(r, { text: o.answer + (hindi ? '' : r.again), source: { name: o.name, file: o.file, url: o.url }, quote: o.quote });
+    if (hindi) r.hi = o.answer;
+  } catch { /* the built-in answer stays */ }
 }
 
 // ---- Microphone ----
@@ -215,7 +231,7 @@ function draw() {
       demo && el('div', { className: 'examples' }, el('h2', {}, 'Demo examples'), demo.EXAMPLES.map(([name, line]) => el('button', { type: 'button', onclick: () => answer(line) }, el('strong', {}, name), `“${line}”`))));
     page.replaceChildren(...out.filter(Boolean)); return;
   }
-  if (p) out.push(el('nav', { className: 'jump', 'aria-label': 'Case file' }, [['result', 'Result'], ['needs', 'Requirements'], ...(p.steps.length ? [['next', 'Next steps']] : []), ...(p.registering ? [['papers', 'Papers'], ['officer', 'Officer check', p.findings.length], ['draft', 'Mock application']].slice(0, p.draft ? 3 : 1) : p.brief ? [['brief', 'Brief for a CA']] : [])]
+  if (p) out.push(el('nav', { className: 'jump', 'aria-label': 'Case file' }, [['result', 'Result'], ['needs', 'Requirements'], ...(p.steps.length ? [['next', 'Next steps']] : []), ...(p.registering ? [['papers', 'Papers'], ['officer', 'Officer check', p.findings.length], ['draft', 'Mock application']].slice(0, p.draft ? 3 : 1) : p.brief ? [['brief', 'Your one question']] : [])]
     .map(([id, label, n]) => el('a', { href: `#${id}` }, label, n > 0 && el('span', { className: 'count' }, String(n))))));
   if (p && c.changedFrom) out.push(el('div', { className: 'change' }, el('s', {}, PATHS[c.changedFrom]), svg('M3 12h17m-6-6l6 6-6 6'), el('strong', {}, `Now: ${p.headline}`)));
   out.push(el('p', { className: 'path', id: 'result' }, p ? p.headline : c.confirming ? 'One number needs checking.' : 'A few facts are still missing.'));
@@ -250,7 +266,7 @@ function draw() {
         el('dl', {}, p.draft.fields.map(([k, v]) => [el('dt', {}, k), el('dd', {}, v)]).flat()))));
       if (p.reply.length) out.push(block('reply04', 'Mock reply if the officer asks, FORM GST REG-04', el('p', {}, 'Use each line only after you have fixed that point. The reply is due within 7 working days.'), el('ul', { className: 'plain' }, p.reply.map(r => el('li', {}, r.answer)))));
     }
-    if (p.brief) out.push(block('brief', 'Brief for a CA or GST officer', el('div', { className: 'sheet' }, el('div', { className: 'stamp' }, 'MOCK', el('br'), 'Not sent'), el('strong', {}, p.brief.question), el('p', {}, p.brief.ask), el('dl', {}, p.brief.facts.map(f => [el('dt', {}, f.label), el('dd', {}, f.value)]).flat()))));
+    if (p.brief) out.push(block('brief', 'Brief for a CA or GST officer', el('div', { className: 'sheet' }, el('div', { className: 'stamp' }, 'MOCK', el('br'), 'Not sent'), el('strong', {}, p.brief.question), el('p', {}, `Safe step meanwhile: ${p.brief.meanwhile}`), el('p', {}, p.brief.ask), el('dl', {}, p.brief.facts.map(f => [el('dt', {}, f.label), el('dd', {}, f.value)]).flat()))));
     out.push(el('section', { className: 'part no-print' }, el('button', { type: 'button', className: 'main', onclick: () => {
       const url = URL.createObjectURL(new Blob([packToText(buildPack(c, papersFor(input)))], { type: 'text/plain;charset=utf-8' }));
       el('a', { href: url, download: 'gst-readiness-pack.txt' }).click(); setTimeout(() => URL.revokeObjectURL(url), 1000);

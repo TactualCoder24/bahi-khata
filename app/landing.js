@@ -37,7 +37,7 @@ function weigh() {
 form.addEventListener('input', weigh); form.addEventListener('submit', (e) => e.preventDefault()); weigh();
 
 // ---- The written page ----
-const c = newCase(), lines = { shop: 'Meri kapde ki dukaan hai Jaipur mein, saal ka 28 lakh', answers: ['nahi', 'nahi', 'taxable', 'no'], news: 'Ab Gujarat bhi bhejte hain' };
+const c = newCase(), lines = { shop: 'Meri kapde ki dukaan hai Jaipur mein, saal ka 28 lakh', answers: ['nahi', 'nahi', 'no'], news: 'Ab Gujarat bhi bhejte hain' };
 hear(c, lines.shop); const heard = ['sells', 'state', 'turnover'].map(k => showFact(k, c.facts[k]));
 lines.answers.forEach(l => hear(c, l)); const first = c.result;
 hear(c, lines.news); hear(c, 'no'); const second = c.result;
