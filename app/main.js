@@ -127,6 +127,7 @@ $('mic').onclick = async () => {
         await sendRecording(await toFile(await toWav(new Blob(bits, { type }))));
       };
       recorder.start(); micState(true);
+      const mine = recorder; setTimeout(() => { if (recorder === mine) mine.stop(); }, 90e3); // longer recordings are too big to send
     } catch { recorder = null; bubble('app', 'The microphone is blocked. Allow it in the browser, or type your answer.'); }
     return;
   }

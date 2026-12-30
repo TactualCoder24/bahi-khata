@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "node build.js",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
+  "regions": ["bom1"],
+  "functions": { "api/*.js": { "maxDuration": 60, "includeFiles": "sources/*.txt" } },
+  "redirects": [{ "source": "/", "has": [{ "type": "query", "key": "demo" }], "destination": "/app", "permanent": false }]
+}

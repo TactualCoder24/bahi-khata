@@ -22,7 +22,7 @@ test('the landing page comes first and leads to the guide', async () => {
 });
 test('the guide opens at /app', async () => { const r = await get('/app'); assert.equal(r.status, 200); assert.match(await r.text(), /id="mic"/); });
 test('the old demo link still works', async () => { const r = await get('/?demo'); assert.equal(r.status, 302); assert.equal(r.headers.get('location'), '/app?demo'); });
-test('private files are not served', async () => { for (const p of ['/.env', '/server.js', '/package.json', '/src/../.env', '/src/%2e%2e/.env']) assert.equal((await get(p)).status, 404, p); });
+test('private files are not served', async () => { for (const p of ['/.env', '/server.js', '/service.js', '/guard.js', '/api/hear.js', '/sources/cgst-act.txt', '/package.json', '/src/../.env', '/src/%2e%2e/.env']) assert.equal((await get(p)).status, 404, p); });
 test('neither page names the AI provider or a made-up person', async () => {
   for (const p of ['/', '/app', '/landing.js', '/main.js', '/src/site.js']) assert.doesNotMatch(await (await get(p)).text(), /gemini|Meena/i, p);
 });
@@ -38,5 +38,5 @@ test('the quick check uses the real limits', () => {
 test('every document in the footer can be opened', async () => {
   const { readFileSync, existsSync } = await import('node:fs');
   const server = readFileSync(new URL('../server.js', import.meta.url), 'utf8'), footer = readFileSync(new URL('../src/site.js', import.meta.url), 'utf8');
-  for (const [, f] of footer.matchAll(/file: '([^']+)'/g)) { assert.ok(existsSync(new URL('../../sources/' + f, import.meta.url)), f); assert.ok(f.endsWith('.pdf') || server.includes(f.replace('.', '\\.')), f); }
+  for (const [, f] of footer.matchAll(/file: '([^']+)'/g)) { assert.ok(existsSync(new URL('../sources/' + f, import.meta.url)), f); assert.ok(f.endsWith('.pdf') || server.includes(f.replace('.', '\\.')), f); }
 });

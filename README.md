@@ -31,6 +31,9 @@ The landing page is at `/` and the guide is at `/app`. The guide starts empty. F
 
 It works without a key, using Chrome's speech recognition and typed papers. For better speech and photo reading, copy `app/.env.example` to `app/.env` and add a free Gemini key. Google may use free-tier content to improve its products, so use made-up people and papers only.
 
+## Put it online
+Import the repository on Vercel, set Root Directory to `app`, and add `GEMINI_API_KEY` under Environment Variables. `app/vercel.json` holds the rest. The online version accepts at most 20 AI calls a minute and 200 a day from one visitor. The count is kept in memory, so it slows misuse but is not a hard cap.
+
 ## How it works
 1. `app/src/gst/listen.js` and the AI model each read the sentence. If they disagree, Bahi Khata asks.
 2. `app/src/gst/rules.js` decides the path with ordinary code. AI never decides.
@@ -39,7 +42,7 @@ It works without a key, using Chrome's speech recognition and typed papers. For 
 5. `app/src/gst/officer.js` checks papers against CBIC Instruction 03/2025-GST, the instruction officers follow.
 6. `app/src/pack.js` writes the decision pack, mock REG-01, mock REG-04 reply or CA brief.
 
-Everything specific to GST is in `app/src/gst/`. Official documents are in `sources/`. Tests check that every fixed quote is really in them and is still the law today. `sources/law-now.txt` holds the current wording of the Act and Rules (to 31 October 2025, from ICAI's bare-law book) and the rules changed on 1 November 2026.
+Everything specific to GST is in `app/src/gst/`. Official documents are in `app/sources/`. Tests check that every fixed quote is really in them and is still the law today. `app/sources/law-now.txt` holds the current wording of the Act and Rules (to 31 October 2025, from ICAI's bare-law book) and the rules changed on 1 November 2026.
 
 ## Results so far (31 December 2026)
 **Typed sentences the rules were not written for (26 sentences, 52 facts)**

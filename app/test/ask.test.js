@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadPassages, search, problemWith, numbersIn } from '../ask.js';
-const lib = loadPassages(new URL('../../sources/', import.meta.url));
+const lib = loadPassages(new URL('../sources/', import.meta.url));
 const finds = (q, re) => assert.ok(search(lib, q).some(p => re.test(p.text)), q);
 
 test('search finds the right part of the law', () => {
