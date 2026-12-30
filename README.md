@@ -4,6 +4,8 @@
 
 A voice-first guide to GST registration for small Indian businesses. An owner explains their business in Hindi, Hinglish or English. Bahi Khata finds the registration path, checks their papers for points an officer may question, and prepares a mock application or a brief for a CA.
 
+**Try it:** [open the guide](https://bahi-khata-app-azure.vercel.app/app), [see the demo with made-up shops](https://bahi-khata-app-azure.vercel.app/app?demo) or [start at the landing page](https://bahi-khata-app-azure.vercel.app). Please use made-up names and papers.
+
 It is a hackathon prototype. It files nothing, approves nothing, and is not a government or EY product.
 
 ![The landing page: a red cloth account book with a paper label to write on](screenshots/cover.png)
