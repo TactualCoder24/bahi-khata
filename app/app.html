@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#9c1c2e">
+  <title>Bahi Khata: GST registration guide</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%239c1c2e'/><path d='M25 0v32' stroke='%23f6dfa6' stroke-width='3' stroke-dasharray='5 3'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@400;500;600;750&family=Kalam:wght@400;700&family=Rozha+One&family=Yatra+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <a class="skip" href="#page">Skip to your case file</a>
+  <header class="bar">
+    <a class="brand" href="/" aria-label="Bahi Khata, home">
+      <svg viewBox="0 0 34 40" aria-hidden="true"><rect width="34" height="40" rx="3" fill="#9c1c2e"/><path d="M27 1v38" stroke="#f6dfa6" stroke-width="2.4" stroke-dasharray="4 3"/><path d="M6 11h14M6 18h14M6 25h9" stroke="#fff" stroke-width="2.4"/></svg>
+      <h1>Bahi Khata</h1>
+    </a>
+    <p class="what">GST registration guide</p>
+    <p id="service" class="service" role="status"></p>
+    <button type="button" id="new" hidden>New case</button>
+  </header>
+  <main class="book">
+    <section class="cover" aria-label="Conversation">
+      <button type="button" id="again" class="quiet">Repeat question</button>
+      <ol id="talk" class="talk" aria-live="polite" tabindex="0" aria-label="Conversation so far"></ol>
+      <div id="quick" class="quick"></div>
+      <button type="button" id="mic" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15a4 4 0 0 0 4-4V6a4 4 0 0 0-8 0v5a4 4 0 0 0 4 4Zm7-4a7 7 0 0 1-6 6.9V21h-2v-3.1A7 7 0 0 1 5 11h2a5 5 0 0 0 10 0h2Z"/></svg>
+        <i class="wave" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></i>
+        <span id="mic-label">Tap and speak</span>
+      </button>
+      <form id="say">
+        <label class="sr" for="text">Type your answer</label>
+        <input id="text" autocomplete="off" placeholder="Or type in Hindi or English">
+        <button class="send">Send</button>
+      </form>
+      <details class="settings">
+        <summary>Language and sound</summary>
+        <label>I speak <select id="speech"><option value="hi-IN">Hindi or Hinglish</option><option value="en-IN">English</option></select></label>
+        <label>Questions in <select id="reply"><option value="en">English</option><option value="hi">Hindi</option></select></label>
+        <label class="tick"><input type="checkbox" id="aloud" checked> Read aloud</label>
+      </details>
+      <p class="privacy">Use made-up names and papers. An outside AI service may process your speech and photos.</p>
+    </section>
+    <section class="page" id="page" aria-label="Your case file"></section>
+  </main>
+  <footer class="foot"></footer>
+  <script type="module" src="/main.js"></script>
+  <script type="module" src="/src/site.js"></script>
+</body>
+</html>

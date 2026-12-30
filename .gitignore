@@ -1,0 +1,8 @@
+.env
+node_modules/
+
+# Local working files
+/.claude/
+/docs/
+/EY_*.pdf
+/__MACOSX/

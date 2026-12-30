@@ -1,0 +1,69 @@
+/* The landing page is the account book itself: cover, balance, one written page, folds, back cover. */
+.landing { --side: clamp(20px, 6vw, 96px); font-size: 18px; overflow-x: clip; }
+.landing h2 { font: 400 clamp(36px, 4.6vw, 64px)/1.08 var(--paint); margin: 0; text-wrap: balance; }
+.landing p { margin: 0; }
+.landing .foot { padding-left: var(--side); padding-right: var(--side); } .landing .foot h2 { font: 600 19px/1.2 'Anek Devanagari', sans-serif; margin-bottom: 8px; } .landing .foot p { margin-bottom: 10px; }
+
+/* Header: the yellow binding tape */
+.tape { position: sticky; top: 0; z-index: 5; height: var(--bar); background: var(--haldi); display: flex; align-items: center; gap: 30px; padding: 0 var(--side); }
+.tape a { text-decoration: none; font-weight: 600; padding: 10px 0 6px; } .tape nav { display: flex; gap: 28px; margin-left: auto; } .tape nav a:hover { text-decoration: underline; text-underline-offset: 6px; }
+.tape .name { font: 400 28px/1 var(--paint); color: var(--cloth); }
+.open, .label button { background: var(--ink); color: #fff; font: 600 18px/1.2 'Anek Devanagari', sans-serif; padding: 15px 22px 10px; border-radius: 3px; text-decoration: none; display: inline-block; } .tape .open { padding: 13px 18px 8px; font-size: 17px; }
+
+/* Cover */
+.hero { position: relative; background: var(--weave), var(--cloth); padding: 34px var(--side) 72px; display: grid; justify-items: center; min-height: calc(100vh - var(--bar)); align-content: center; }
+.quilt { position: absolute; inset: 0; width: 100%; height: 100%; } .quilt rect { fill: none; stroke: #fff; stroke-width: 2.5; stroke-dasharray: 11 7; } .quilt rect:first-child { width: calc(100% - 32px); height: calc(100% - 32px); } .quilt rect:last-child { width: calc(100% - 56px); height: calc(100% - 56px); }
+.title { width: min(100%, 1080px); max-height: 50vh; font-family: 'Yatra One', 'Anek Devanagari', serif; position: relative; overflow: visible; }
+.title text { stroke-linejoin: round; } .title .patch { fill: var(--haldi); stroke: var(--haldi); stroke-width: 40; } .title .stitch { fill: none; stroke: var(--cloth); stroke-width: 20; stroke-dasharray: 3 9; } .title .fill { fill: var(--cloth); stroke: var(--haldi); stroke-width: 9; paint-order: stroke; }
+.title g { filter: drop-shadow(0 5px 0 #5c0c18); }
+/* The paper label pasted on every shop's account book */
+.label { position: relative; margin-top: 4px; width: min(100%, 720px); background: #fff; color: var(--ink); padding: 30px 38px 28px; outline: 2px solid var(--cloth); outline-offset: -11px; box-shadow: 0 5px 0 #5c0c18; transform: rotate(-1.2deg); }
+.label h1 { font: 400 clamp(27px, 3.2vw, 38px)/1.12 var(--paint); margin: 0 0 8px; text-align: center; } .label > label { display: block; text-align: center; }
+.label textarea { display: block; width: 100%; margin: 8px 0 16px; border: 0; resize: none; scrollbar-width: none; color: var(--ink); font: 400 25px/40px var(--hand); height: 82px; padding: 4px 6px 0; background: repeating-linear-gradient(#0000 0 38px, #9fb0dc 38px 40px); border-radius: 0; } .label textarea::placeholder { color: #67719a; opacity: 1; }
+.acts { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px; } .acts a { font-weight: 500; text-underline-offset: 4px; padding: 10px 0; }
+
+/* Balance */
+.weigh { background: var(--haldi); padding: 84px var(--side) 60px; display: grid; grid-template-columns: minmax(320px, 5fr) 7fr; gap: 40px 64px; align-items: center; }
+.controls { display: grid; gap: 16px; } .controls h2 { margin-bottom: 10px; }
+fieldset { border: 0; margin: 0; padding: 0; display: flex; align-items: center; gap: 10px; } legend { float: left; margin-right: 6px; }
+fieldset label { position: relative; cursor: pointer; } fieldset input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; } fieldset span { display: block; border: 2px solid var(--ink); border-radius: 3px; padding: 9px 20px 5px; font-weight: 600; }
+fieldset input:checked + span { background: var(--ink); color: #fff; } fieldset input:focus-visible + span { outline: 3px solid var(--cloth); outline-offset: 2px; }
+html:has(.landing) { scroll-padding-top: var(--bar); }
+.sales { margin-bottom: -14px; display: flex; justify-content: space-between; align-items: baseline; } .sales output { font: 400 28px/1 var(--paint); } #sales { width: 100%; height: 34px; margin: 0; accent-color: var(--cloth); cursor: pointer; }
+.verdict { min-height: 150px; border-top: 2px solid var(--ink); padding-top: 18px; } #path { font: 400 32px/1.15 var(--paint); color: #86131f; margin-bottom: 8px; } .small { font-size: 15.5px; }
+.scale { width: 100%; font-family: var(--paint); --tilt: 0deg; }
+.beam, .pan { transition: transform .7s cubic-bezier(.3, 1.6, .5, 1); } .beam { transform-origin: 400px 82px; transform: rotate(var(--tilt)); } .pan { transform: rotate(calc(-1 * var(--tilt))); } .sold { transform-origin: 130px 96px; } .law { transform-origin: 670px 96px; }
+.post, .dish, .pin { fill: var(--cloth); } .post { stroke: var(--cloth); stroke-width: 14; } .bar-line, .needle { fill: none; stroke: var(--cloth); stroke-width: 14; stroke-linecap: round; } .needle { stroke-width: 7; } .cord, .ring { fill: none; stroke: var(--ink); stroke-width: 3; } .ring { stroke-width: 9; } .iron { fill: var(--ink); }
+.scale rect { fill: #fff; stroke: var(--ink); stroke-width: 2.5; } .scale text { text-anchor: middle; font-size: 38px; fill: var(--ink); } .scale .cap { font: 500 21px 'Anek Devanagari', sans-serif; }
+.scale.none :is(.iron, .ring) { visibility: hidden; }
+
+/* A written page */
+.folio { padding: 92px var(--side) 84px; background: #fff; } .folio > * { max-width: 1240px; margin-inline: auto; }
+.folio header { display: flex; justify-content: space-between; align-items: center; gap: 24px; margin-bottom: 30px; } .folio .stamp { position: static; font-size: 19px; flex: none; }
+.heads, #ledger li { display: grid; grid-template-columns: 5fr 7fr; } .heads { border-block: 3px double var(--cloth); font-weight: 600; } .heads span { padding: 11px 0 6px; } .heads span + span, .writes { padding-left: 36px !important; border-left: 3px double var(--cloth); }
+#ledger { list-style: none; padding: 0; margin-top: 0; margin-bottom: 0; font: 400 25px/1.42 var(--hand); border-bottom: 3px double var(--cloth); }
+.says, .writes { padding: 20px 0 14px; } .says { padding-right: 28px; } .says small { display: block; font: 400 16px/1.4 'Anek Devanagari', sans-serif; color: var(--soft); } #ledger li + li > * { border-top: 1px solid #c3cfeb; }
+.writes strong { display: block; font-weight: 700; font-size: 29px; line-height: 1.25; } .writes .new { color: var(--cloth); }
+.writes s { text-decoration: line-through 3px var(--cloth); } .writes .ring-mark { background: none; color: inherit; font-weight: 700; padding: 0 9px; border: 3px solid var(--cloth); border-radius: 50% 46% 52% 44%; }
+/* Entries are written in one after another, once, when the page comes into view. */
+.ready li > * { clip-path: inset(0 100% 0 0); } .ready.seen li > * { clip-path: inset(0 -10px 0 0); transition: clip-path .7s linear calc(var(--i) * .7s); }
+
+/* Folds */
+.folds { background: var(--wash); padding: 84px 0 0; } .folds h2 { padding: 0 var(--side) 34px; }
+.folds ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); counter-reset: n; }
+.folds li { counter-increment: n; padding: 34px 30px 72px; background: linear-gradient(90deg, #fff, #e3eaf8); } .folds li:nth-child(even) { background: linear-gradient(90deg, #cfdaf1, #f6f9ff); } .folds li:first-child { padding-left: var(--side); }
+.folds li::before { content: counter(n, devanagari); font: 400 92px/1 'Yatra One', 'Anek Devanagari', serif; color: var(--cloth); display: block; margin-bottom: 14px; } .folds h3 { font: 400 28px/1.15 var(--paint); margin: 0 0 8px; }
+
+/* Back cover */
+.back { background: var(--weave), var(--cloth); color: #fff; padding: 92px var(--side); display: grid; gap: 34px; justify-items: start; } .back p { font: 400 clamp(32px, 4.4vw, 60px)/1.16 var(--paint); max-width: 22ch; } .back .open { background: var(--haldi); color: var(--ink); font-size: 21px; padding: 18px 28px 13px; }
+.back :focus-visible { outline-color: #fff; }
+
+@media (max-width: 860px) {
+  .tape nav { display: none; } .tape .open { margin-left: auto; }
+  .hero { padding: 44px 34px 60px; } .hero .title { margin-bottom: 18px; } .label { padding: 28px 24px 24px; } .label textarea { font-size: 21px; }
+  .quilt rect:first-child { x: 9px; y: 9px; width: calc(100% - 18px); height: calc(100% - 18px); } .quilt rect:last-child { x: 18px; y: 18px; width: calc(100% - 36px); height: calc(100% - 36px); }
+  .weigh { grid-template-columns: minmax(0, 1fr); padding: 56px var(--side) 40px; gap: 20px; } .scale text { font-size: 46px; } .scale .cap { font-size: 28px; }
+  .folio { padding: 60px var(--side); } .heads { display: none; } #ledger { border-top: 3px double var(--cloth); font-size: 21px; } #ledger li { grid-template-columns: minmax(0, 1fr); } .says { padding: 18px 0 4px; } #ledger .writes { padding: 6px 0 18px 18px !important; border-top: 0; } .writes strong { font-size: 24px; }
+  .folds { padding-top: 56px; } .folds ol { grid-template-columns: minmax(0, 1fr); } .folds li { padding: 22px var(--side) 26px 104px; position: relative; } .folds li::before { position: absolute; left: var(--side); font-size: 68px; }
+  .back { padding: 60px var(--side); }
+}
