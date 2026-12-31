@@ -3,7 +3,10 @@ import { bestVoice } from './src/voice.js';
 import { formatINR } from './src/numbers.js';
 import { el } from './src/dom.js';
 import { newCase, hear, next, showFact, knownFor } from './src/interview.js';
-import { QUESTIONS, PATHS, SOURCES, PREMISES, CONSTITUTIONS, PARA_QUOTES, limitsFor, addressDiff, fromAi, yesNo, refusal } from './src/journey.js';
+import { QUESTIONS, PATHS, SOURCES, PREMISES, CONSTITUTIONS, PARA_QUOTES, limitsFor, addressDiff, checkPapers, showDate, fromAi, yesNo, refusal, extract } from './src/journey.js';
+import { takePapers, paperQuestion, papersFor, PAPER_CHOICES, sayFindings } from './src/intake.js';
+import { filePaper, findingsFor, KINDS, SLOTS } from './src/verify.js';
+import { thread } from './src/thread.js';
 import { sharpness, SHARP_ENOUGH } from './src/sharp.js';
 import { buildPack, packToText } from './src/pack.js';
 
@@ -16,14 +19,13 @@ function freshPapers() { return { applicant: '', address: '', constitution: '', 
 // Made-up examples exist only at /app?demo.
 const demo = new URLSearchParams(location.search).has('demo') ? await import('./src/demo.js') : null;
 
-const PLACES = { '': 'Choose one', owned: PREMISES.owned, rentedRegistered: 'Rented, registered agreement', rentedUnregistered: 'Rented, agreement not registered', noAgreement: PREMISES.noAgreement, family: PREMISES.family, inherited: PREMISES.inherited, coworking: PREMISES.coworking };
-// The form's one "premises" answer covers two facts the officer check needs.
-const papersFor = (i) => ({ ...i, premises: i.place.startsWith('rented') ? 'rented' : i.place, registered: i.place === 'rentedRegistered' });
+const PLACES = { '': 'Choose one', owned: PREMISES.owned, rented: 'Rented', rentedRegistered: 'Rented, registered agreement', rentedUnregistered: 'Rented, agreement not registered', noAgreement: PREMISES.noAgreement, family: PREMISES.family, inherited: PREMISES.inherited, coworking: PREMISES.coworking };
 
 // Keep the newest message in view when the phone turns or its keyboard opens.
 new ResizeObserver(() => { $('talk').scrollTop = $('talk').scrollHeight; }).observe($('talk'));
 function bubble(who, text, kind = '') { const li = el('li', { className: `${who} ${kind}` }, text); $('talk').append(li); $('talk').scrollTop = $('talk').scrollHeight; return li; }
 
+const line = thread($('thread')); // the stitch above the microphone
 let lastSaid = ['', 'en-IN'];
 function speak(text, lang) {
   lastSaid = [text, lang];
@@ -31,6 +33,7 @@ function speak(text, lang) {
   speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(text); u.lang = lang;
   const voice = bestVoice(speechSynthesis.getVoices(), lang); if (voice) u.voice = voice;
+  u.onstart = () => { if (!recorder && !recognition) line.mode('speak'); }; u.onend = u.onerror = () => { if (!recorder && !recognition && !busy) line.mode('rest'); };
   speechSynthesis.speak(u);
 }
 $('again').onclick = () => speak(...lastSaid);
@@ -38,7 +41,7 @@ $('again').onclick = () => speak(...lastSaid);
 // Buttons for noisy places, or for anyone who would rather not speak.
 const YES_NO = [['Yes', 'yes'], ['No', 'no']];
 function quick() {
-  const choices = c.conflict ? [['Yes, change it', 'yes'], ['No, keep the first', 'no']] : c.confirming ? [['Yes, that is right', 'yes'], ['No, ask again', 'no']]
+  const choices = c.askingPaper ? PAPER_CHOICES[c.askingPaper] : c.conflict ? [['Yes, change it', 'yes'], ['No, keep the first', 'no']] : c.confirming ? [['Yes, that is right', 'yes'], ['No, ask again', 'no']]
     : { sells: [['Goods', 'goods'], ['Services', 'services'], ['Both', 'both']], exempt: [...YES_NO, ['Not sure', 'not sure']], state: null, turnover: null }[c.asking] ?? (c.asking && !['state', 'turnover', 'product'].includes(c.asking) ? YES_NO : null);
   const hint = { state: 'Say the city or the state', turnover: 'A yearly or monthly figure is fine' }[c.asking];
   $('quick').replaceChildren(...(choices ? choices.map(([label, say]) => el('button', { type: 'button', onclick: () => answer(say) }, label))
@@ -58,19 +61,70 @@ async function post(url, body) {
   const out = await res.json(); if (!res.ok) throw new Error(out.error); return out;
 }
 
-const thinking = (on) => { $('say').querySelector('.send').disabled = on; $('say').querySelector('.send').textContent = on ? 'Wait' : 'Send'; };
+const thinking = (on) => { line.mode(on ? 'think' : 'rest'); $('say').querySelector('.send').disabled = on; $('say').querySelector('.send').textContent = on ? 'Wait' : 'Send'; };
 async function answer(text, fromAudio = null) {
   text = text.trim(); if (!text || busy) return;
   busy = true; bubble('me', text); thinking(true);
   let help = fromAudio;
+  // The papers part of the talk needs no AI. Said earlier, for example inside a business profile, it is kept for later.
+  const address = c.askingPaper === 'address', aboutPapers = takePapers(c, input, text);
+  const news = !address && Object.entries(extract(text, c.facts).facts).some(([k, v]) => c.facts[k] !== v); // a change in the business still goes to the rules
+  if (aboutPapers && c.result && !news) { c.log.push({ at: new Date().toISOString(), type: 'heard', detail: text }); thinking(false); busy = false; draw(); reply(paperReply()); quick(); return; }
   // A typed question is looked up while it is still being understood, so nobody waits for two steps in a row.
   const early = !fromAudio && ai && QUESTION.test(text) && !refusal(text) ? ask(text, '') : null;
   // Short answers need no AI. Longer ones get a second reading.
   if (!help && ai && !refusal(text) && (text.split(/\s+/).length > 3 || !yesNo(text)))
     try { help = fromAi(await post('/api/hear', { text, question: c.asking && QUESTIONS[c.asking].en })); } catch { /* carry on without AI */ }
   const r = hear(c, text, help, papersFor(input));
+  if (r.unclear && aboutPapers) { const q = c.asking && QUESTIONS[c.asking]; Object.assign(r, { text: `Noted for your papers. ${q ? q.en : ''}`, hi: q && `कागज़ों के लिए लिख लिया। ${q.hi}` }); }
+  const q = c.result && r.kind !== 'explain' && r.kind !== 'refuse' && paperQuestion(c, input);
+  if (q) Object.assign(r, r.unclear ? { text: `I didn't catch that. ${q.en}`, hi: q.hi } : { text: `${r.text} ${q.en}`, hi: r.hi && `${r.hi} ${q.hi}` });
   if (r.lookup && ai) { const wait = bubble('app', 'Let me check the law.', 'wait'); if (fromAudio) speak('Let me check the law.', 'en-IN'); await lookUp(r, text, early); wait.remove(); }
   thinking(false); reply(r); busy = false; draw();
+}
+
+// ---- Papers shown to the camera ----
+const card = (title, o, preview, lines) => { const li = el('li', { className: 'card' }, preview ? el('img', { src: preview, alt: '' }) : el('span', { className: 'pdf' }, 'PDF'), el('strong', {}, title),
+  el('p', {}, [o.name, o.tenant && `for ${o.tenant}`].filter(Boolean).join(', ')), el('p', {}, [o.address, showDate(o.date)].filter(Boolean).join('. ')), el('ul', {}, lines.map(([ok, text]) => el('li', { className: ok ? '' : 'bad' }, text))));
+  $('talk').append(li); $('talk').scrollTop = $('talk').scrollHeight; };
+async function readPaper(file) {
+  const pdf = file.type === 'application/pdf';
+  if (pdf && file.size > 3e6) return { say: 'That PDF is too large. Use one under 3 MB, or take a photo of the page.' };
+  const photo = pdf ? null : await preparePhoto(file);
+  const o = await post('/api/paper', { file: await toFile(pdf ? file : photo.blob) }), clear = pdf || photo.sharp >= SHARP_ENOUGH;
+  const preview = pdf ? null : URL.createObjectURL(photo.blob), { slot, learned } = filePaper(input, o, clear, preview);
+  c.log.push({ at: new Date().toISOString(), type: 'paper-read', detail: slot ? `${KINDS[o.kind]}: ${o.address || 'no address'}, ${o.name || 'no name'}, ${clear && o.readable ? 'clear' : 'unclear'}${photo ? `, sharpness ${photo.sharp.toFixed(2)}` : ', PDF'}` : `${KINDS[o.kind]}: not used and not kept` });
+  if (!slot) return { say: o.kind === 'identity' ? 'That is an identity card. It is not one of the papers for the business place, so I have not kept it.' : 'That is not one of the papers for GST registration. Show a bill, tax receipt, rent agreement or consent letter.' };
+  const doc = input.papers[slot], p = papersFor(input), found = findingsFor(slot, checkPapers({ ...p, premises: p.premises || (slot === 'ownership' ? 'owned' : 'rented'), state: c.facts.state }).findings);
+  const same = [!doc.unclear && 'Clear enough to read', input.address && doc.address && !found.some(f => f.code === 'ADDRESS_MISMATCH') && 'Address matches your application', doc.tenant && input.applicant && !learned.some(x => x.includes('applicant')) && !found.some(f => f.code === 'TENANT_MISMATCH') && 'It is in the applicant\u2019s name',
+    doc.validUntil && !found.some(f => f.code === 'EXPIRED') && `Valid until ${showDate(doc.validUntil)}`, /bill/.test(o.kind) && doc.date && !found.some(f => f.code === 'OLD_BILL') && 'Recent enough'].filter(Boolean);
+  card(KINDS[o.kind], doc, preview, [...same.map(x => [true, x]), ...found.map(f => [false, f.compare ? `The address is different from your application: ${f.compare[1]}` : f.query])]);
+  c.papersAsked = true;
+  return { slot, say: `I read your ${KINDS[o.kind].toLowerCase()}. ${learned.length ? `From it, I noted that ${learned.join(' and ')}. ` : ''}${found.length ? `${found[0].compare ? 'Its address does not match your application.' : found[0].query} ${found[0].fix}` : 'I found no problem in it.'}`,
+    hi: `मैंने आपका कागज़ पढ़ लिया। ${found.length ? 'इसमें एक बात ठीक करनी है। स्क्रीन पर देखिए।' : 'इसमें कोई दिक्कत नहीं मिली।'}` };
+}
+async function takeFiles(files) {
+  if (busy || !files.length) return;
+  busy = true; $('show').disabled = $('mic').disabled = true; let last = null;
+  for (const f of files) {
+    const wait = bubble('app', 'Reading your paper.', 'wait'); line.mode('think');
+    try { last = await readPaper(f); } catch { last = { say: 'That paper could not be read. Try a new photo in daylight, or type what is printed on it.' }; }
+    wait.remove(); if (files.length > 1 && f !== files[files.length - 1]) bubble('app', last.say);
+  }
+  busy = false; $('show').disabled = $('mic').disabled = false; line.mode('rest'); draw();
+  // Then carry on with whatever was being asked.
+  const left = (buildPack(c, papersFor(input))?.findings || []).filter(f => f.code !== 'MISSING' && f.slot !== last.slot).length;
+  if (left) last.say += ` ${left} point${left > 1 ? 's' : ''} from the other papers still need${left > 1 ? '' : 's'} fixing.`;
+  const q = c.result ? paperQuestion(c, input) : c.asking ? QUESTIONS[c.asking] : null;
+  reply({ kind: 'explain', text: `${last.say} ${q ? q.en : ''}`.trim(), hi: last.hi && `${last.hi} ${q ? q.hi : ''}`.trim() }); quick();
+}
+$('show').onclick = () => $('paper-file').click();
+$('paper-file').onchange = async (e) => { const files = [...e.target.files]; e.target.value = ''; await takeFiles(files); };
+
+// After something about the papers: the next question, or what the officer check found.
+function paperReply() {
+  const q = paperQuestion(c, input);
+  return q ? { kind: 'ask', text: q.key === 'have' && input.address ? `Address: ${input.address}. ${q.en}` : q.en, hi: q.hi } : { kind: 'done', ...sayFindings(buildPack(c, papersFor(input))?.findings || []) };
 }
 
 // The owner's own question, answered from the official documents. The server rejects any answer it cannot prove.
@@ -95,10 +149,12 @@ function stopWhenQuiet(stream, mine) {
   const timer = setInterval(() => {
     if (recorder !== mine) { clearInterval(timer); return sound.close(); }
     meter.getFloatTimeDomainData(slice);
-    if (done(Math.sqrt(slice.reduce((s, x) => s + x * x, 0) / slice.length), 100)) mine.stop();
-  }, 100);
+    const loud = Math.sqrt(slice.reduce((s, x) => s + x * x, 0) / slice.length);
+    $('mic').style.setProperty('--level', line.level(loud));
+    if (done(loud, 60)) mine.stop();
+  }, 60);
 }
-const micState = (on, label) => { $('mic').classList.toggle('on', on); $('mic-label').textContent = label || (on ? 'Listening. Tap to stop' : 'Tap and speak'); $('mic').setAttribute('aria-pressed', on); };
+const micState = (on, label) => { line.mode(on ? 'listen' : label ? 'think' : 'rest'); $('mic').classList.toggle('on', on); $('mic-label').textContent = label || (on ? 'Listening. Tap to stop' : 'Tap and speak'); $('mic').setAttribute('aria-pressed', on); };
 const toFile = (blob) => new Promise((ok) => { const r = new FileReader(); r.onload = () => ok({ type: blob.type.split(';')[0], data: r.result.split(',')[1] }); r.readAsDataURL(blob); });
 
 // Browsers record in different formats. Plain 16 kHz WAV is small and widely accepted.
@@ -124,7 +180,7 @@ async function sendRecording(file) {
     bubble('app', 'The speech service is busy. Your recording is saved.');
     $('quick').replaceChildren(el('button', { type: 'button', onclick: () => sendRecording(file) }, 'Send it again'));
   }
-  $('mic').disabled = false; micState(false);
+  $('mic').disabled = false; const talking = window.speechSynthesis?.speaking; micState(false); if (talking) line.mode('speak');
 }
 
 $('mic').onclick = async () => {
@@ -218,26 +274,24 @@ function paperRow(n) {
   const set = (k, v) => { input.papers[n.id] = { ...input.papers[n.id], [k]: v }; draw(); };
   const row = el('div', { className: 'paper' },
     el('label', { className: 'tick' }, el('input', { key: `${n.id}-have`, type: 'checkbox', checked: Boolean(doc), onchange: (e) => { if (e.target.checked) input.papers[n.id] = {}; else delete input.papers[n.id]; draw(); } }), n.label),
-    el('span', { className: 'src' }, n.para));
+    el('span', { className: 'src' }, n.para, doc?.kind ? ` Read from your ${KINDS[doc.kind].toLowerCase()}.` : ''));
   if (doc && ['ownership', 'agreement', 'consent', 'membership'].includes(n.id)) {
-    const photo = el('input', { type: 'file', accept: 'image/png,image/jpeg,image/webp', onchange: async (e) => {
-      const f = e.target.files[0]; if (!f) return;
-      e.target.disabled = true; e.target.after(el('span', { className: 'reading', role: 'status' }, 'Reading the photo'));
-      try {
-        const photo = await preparePhoto(f), o = await post('/api/paper', { file: await toFile(photo.blob) });
-        const clear = o.readable && photo.sharp >= SHARP_ENOUGH;
-        input.papers[n.id] = { address: o.addressEnglish || o.address || '', name: o.nameEnglish || o.name || '', printed: o.addressEnglish && o.address !== o.addressEnglish ? o.address : null, unclear: !clear, fromPhoto: true, photo: URL.createObjectURL(photo.blob) };
-        c.log.push({ at: new Date().toISOString(), type: 'paper-read', detail: `${n.label}: ${o.address || 'no address'}, ${o.name || 'no name'}, ${clear ? 'clear' : 'unclear'}, sharpness ${photo.sharp.toFixed(2)}` });
-      } catch { bubble('app', 'That photo could not be read. Try again, or type what is printed on the paper.'); }
-      draw();
-    } });
     row.append(el('div', { className: 'form' },
-      ai && el('label', {}, 'Photo of the paper', photo),
       el('label', {}, doc.fromPhoto ? `Address read from the photo. Correct it if wrong.${doc.printed ? ` Printed as: ${doc.printed}` : ''}` : 'Address printed on it', el('input', { key: `${n.id}-address`, value: doc.address || '', onchange: (e) => set('address', e.target.value) })),
       el('label', {}, n.id === 'agreement' ? "Landlord's name on it" : 'Name printed on it', el('input', { key: `${n.id}-name`, value: doc.name || '', onchange: (e) => set('name', e.target.value) })),
       el('label', { className: 'tick' }, el('input', { key: `${n.id}-unclear`, type: 'checkbox', checked: Boolean(doc.unclear), onchange: (e) => set('unclear', e.target.checked) }), 'Blurred or cut off')));
   }
   return row;
+}
+// Every paper beside the application, with the words that differ marked.
+function matchTable(findings) {
+  const has = (code) => findings.some(f => f.code === code), flag = (code, text) => (has(code) ? el('mark', {}, text) : text);
+  const rows = Object.values(input.papers).filter(d => d.fromPhoto); if (!rows.length) return null;
+  const differ = (x, y) => (x && y ? addressDiff(x, y).map(w => [w.differs ? el('mark', {}, w.text) : w.text, ' ']).flat() : x || 'Not found');
+  return el('div', { className: 'scroll' }, el('table', { className: 'match' }, el('thead', {}, el('tr', {}, ['Paper', 'Name', 'Address', 'Date'].map(x => el('th', { scope: 'col' }, x)))),
+    el('tbody', {}, el('tr', {}, el('td', {}, 'Your application'), el('td', { 'data-of': 'Name' }, input.applicant || 'Not given yet'), el('td', { 'data-of': 'Address' }, input.address || 'Not given yet'), el('td', {}, '')),
+      rows.map(d => el('tr', {}, el('td', {}, KINDS[d.kind]), el('td', { 'data-of': 'Name' }, d.name ? flag(d.kind in SLOTS && SLOTS[d.kind] === 'ownership' ? 'NAME_MISMATCH' : '', d.name) : 'Not found', d.tenant && ', for ', d.tenant && flag('TENANT_MISMATCH', d.tenant)), el('td', { 'data-of': 'Address' }, differ(d.address, input.address)), el('td', { 'data-of': 'Date' }, d.validUntil ? flag('EXPIRED', `Valid until ${showDate(d.validUntil)}`) : d.date ? flag(SLOTS[d.kind] === 'ownership' ? 'OLD_BILL' : '', showDate(d.date)) : 'Not found'))))),
+    el('p', { className: 'src' }, 'This compares what is printed. It cannot tell whether a paper is genuine.'));
 }
 
 function draw() {
@@ -270,6 +324,8 @@ function draw() {
     if (p.steps.length) out.push(block('next', 'What to do next', el('ol', { className: 'steps' }, p.steps.map(x => el('li', {}, x))), source('ins')));
     if (p.registering) {
       out.push(block('papers', 'Your papers',
+        ai && el('p', { className: 'lead' }, 'Show me your papers and I will check them against your application and each other.'),
+        ai && el('button', { type: 'button', className: 'main no-print', onclick: () => $('show').click() }, 'Show photos or PDFs'), matchTable(p.findings),
         demo && el('button', { type: 'button', className: 'link no-print', onclick: () => { input = { ...freshPapers(), ...structuredClone(demo.SAMPLE_PAPERS) }; draw(); } }, 'Fill in the sample papers'),
         el('div', { className: 'form' }, field('Your name', 'applicant'), field('Business address with PIN code', 'address'),
           choose('Business type', 'constitution', { '': 'Choose one', ...CONSTITUTIONS }), choose('Premises', 'place', PLACES),
@@ -305,7 +361,7 @@ $('new').onclick = () => { window.speechSynthesis?.cancel(); c = newCase(); inpu
 // Leaving the page loses the case, so ask first.
 addEventListener('beforeunload', (e) => { if (Object.keys(c.facts).length) e.preventDefault(); });
 
-fetch('/api/status').then(r => r.json()).then(s => { ai = s.ai; $('service').textContent = ai ? 'AI speech is on' : 'Using browser speech'; draw(); }).catch(() => {}).then(() => {
+fetch('/api/status').then(r => r.json()).then(s => { ai = s.ai; $('show').hidden = !ai; $('service').textContent = ai ? 'AI speech is on' : 'Using browser speech'; draw(); }).catch(() => {}).then(() => {
   // A line written on the landing page's label starts the case.
   const line = sessionStorage.getItem('first-line'); sessionStorage.removeItem('first-line'); if (line) answer(line);
 });

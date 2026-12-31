@@ -3,7 +3,7 @@ import { run } from './service.js';
 
 export const MAX_BODY = 4.4e6; // Vercel refuses a request above 4.5 MB
 export const PER_MINUTE = 20, PER_DAY = 200; // for one visitor
-const FILES = { hear: /^audio\/wav$/, paper: /^image\/(jpeg|png|webp)$/ };
+const FILES = { hear: /^audio\/wav$/, paper: /^(image\/(jpeg|png|webp)|application\/pdf)$/ };
 const reply = (status, data) => Response.json(data, { status, headers: { 'Cache-Control': 'no-store' } });
 
 // Counts live in memory. A restart or a second copy of the function starts again from zero, so this slows misuse but is not a hard cap.

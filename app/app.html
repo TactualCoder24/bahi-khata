@@ -24,14 +24,21 @@
   </header>
   <main class="book">
     <section class="cover" aria-label="Conversation">
-      <button type="button" id="again" class="quiet">Repeat question</button>
       <ol id="talk" class="talk" aria-live="polite" tabindex="0" aria-label="Conversation so far"></ol>
       <div id="quick" class="quick"></div>
-      <button type="button" id="mic" aria-pressed="false">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15a4 4 0 0 0 4-4V6a4 4 0 0 0-8 0v5a4 4 0 0 0 4 4Zm7-4a7 7 0 0 1-6 6.9V21h-2v-3.1A7 7 0 0 1 5 11h2a5 5 0 0 0 10 0h2Z"/></svg>
-        <i class="wave" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></i>
-        <span id="mic-label">Tap and speak</span>
-      </button>
+      <!-- The thread moves with the speaker's own voice -->
+      <canvas id="thread" class="thread" aria-hidden="true"></canvas>
+      <div class="dock">
+        <button type="button" id="show" class="side" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h9l5 5v13H5zM14 3v5h5M8.5 13h7M8.5 16.5h5"/></svg>Show a paper</button>
+        <button type="button" id="mic" aria-pressed="false" aria-labelledby="mic-label">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path class="talking" d="M12 15a4 4 0 0 0 4-4V6a4 4 0 0 0-8 0v5a4 4 0 0 0 4 4Zm7-4a7 7 0 0 1-6 6.9V21h-2v-3.1A7 7 0 0 1 5 11h2a5 5 0 0 0 10 0h2Z"/><path class="stopping" d="M7 7h10v10H7z"/></svg>
+        </button>
+        <button type="button" id="again" class="side">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg>Say it again</button>
+      </div>
+      <p id="mic-label" class="state" role="status">Tap and speak</p>
+      <input type="file" id="paper-file" class="sr" tabindex="-1" aria-label="Photos or PDFs of your papers" accept="image/png,image/jpeg,image/webp,application/pdf" multiple>
       <form id="say">
         <label class="sr" for="text">Type your answer</label>
         <input id="text" autocomplete="off" placeholder="Or type in Hindi or English">

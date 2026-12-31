@@ -67,6 +67,7 @@ const HINTS = [
   [/consent|^(?!.*(died|death|dead|expired|guzar|dehant)).*(father|mother|papa|pita|mummy|wife|husband|family|pati |patni|noc\b|सहमति|पिता|माँ)/, 'premises owned by father mother relative declare Consent consent letter family member plain paper Annexure-VI'],
   [/co-?working|virtual office/, 'co-working space membership agreement provider premises'], [/udyam|msme/, 'Udyam MSME certificate required proof of PPOB'],
   [/photo\b|फोटो/, 'photograph full front face recent colour photograph not copy of identity document cropped'],
+  [/kitne din|how (long|many days)|kab tak|kitna time|कितने दिन|कब तक/, 'rule 9 registration application processed within seven working days from the date of submission of the application thirty days physical verification'],
   [/visit|verification|jaanch/, 'rule 25 physical verification of business premises'],
   [/invoice|\bbill (kaise|banana|format)/, 'section 31 tax invoice rule 46 particulars'],
   [/input (tax )?credit|\bitc\b/, 'section 16 section 18 input tax credit eligibility registration'],

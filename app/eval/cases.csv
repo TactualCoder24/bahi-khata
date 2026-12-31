@@ -1,0 +1,16 @@
+case,business,state,sells,yearly_sales_lakh,facts,expected_path,rule,why
+1,Saree shop,Maharashtra,goods,39,,NOT_REQUIRED,Notification 10/2019,Only goods inside one state and not above 40 lakh
+2,Saree shop on Amazon,Maharashtra,goods,28,online,ESCALATE,Notification 34/2023,"It points to the 20 lakh limit of section 22(1) and does not say whether 40 lakh applies"
+3,Saree shop sending to other states,Maharashtra,goods,8,interstate,REGULAR,Section 24(i),Inter-State taxable supply at any turnover
+4,Beauty salon,Uttar Pradesh,services,18,,NOT_REQUIRED,Section 22(1),Not above 20 lakh
+5,Software freelancer,Karnataka,services,15,interstate,NOT_REQUIRED,Notification 10/2017-Integrated Tax,Services to other states are exempt from registration up to 20 lakh
+6,Furniture maker with a few repairs,Gujarat,both,30,composition fewServices,COMPOSITION,Sections 22(1) and 10(1),Above 20 lakh with services. Small services are allowed in composition
+7,Vegetable seller,Bihar,goods,60,exempt,NOT_REQUIRED,Section 23(1)(a),Everything sold is exempt
+8,Kirana store with some exempt items,Delhi,goods,55,composition,COMPOSITION,Sections 22(1) and 2(6),Exempt sales count in turnover. Above 40 lakh and below 1.5 crore
+9,Pickle maker on Flipkart,Rajasthan,goods,14,online,ENROL,Notification 34/2023,Enrolment number instead of registration
+10,Tiffin service,Maharashtra,food,45,composition,COMPOSITION,Sections 22(1) and 10(1)(b),Above 20 lakh. Restaurant service may use composition
+11,Ice cream maker,Punjab,goods,30,specialGoods composition makes,REGULAR,Notification 10/2019 and section 10(2)(e),Ice cream does not get the 40 lakh limit and its makers cannot use composition
+12,Grocery shop,Telangana,goods,25,,REGULAR,Notification 10/2019,Telangana is not covered by the 40 lakh limit
+13,Hardware shop,Mizoram,goods,12,,REGULAR,Section 22(1) proviso,Above the 10 lakh limit there
+14,Toy seller at a fair in another state,Rajasthan,goods,6,special=casual stallAway,CASUAL,Sections 24(ii) and 27,Temporary taxable person at any turnover
+15,Dhaba on a delivery app,Haryana,food,15,online,NOT_REQUIRED,Notification 65/2017,Restaurant service through an operator is not caught at this turnover

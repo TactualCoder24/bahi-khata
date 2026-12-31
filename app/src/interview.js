@@ -104,7 +104,7 @@ export function hear(c, text, ai = null, papersInput = null) {
   let learned = false;
   for (const [k, v] of Object.entries(ai?.facts || {})) {
     if (facts[k] === undefined || facts[k] === v) continue;
-    if (k === c.asking) { delete facts[k]; continue; } // a direct answer: trust the fuller reading
+    if (k === c.asking && v !== 'food') { delete facts[k]; continue; } // a direct answer: trust the fuller reading
     note(c, 'disagreement', `${QUESTIONS[k].label}: two readings of the same words, so I will ask`);
     delete facts[k]; delete ai.facts[k]; delete c.facts[k]; learned = true;
   }

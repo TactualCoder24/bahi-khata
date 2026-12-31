@@ -43,6 +43,9 @@ export const PARA_QUOTES = {
   'Para 5.4(iii)': 'Where the address of place of business is incomplete or vague',
   'Para 5.4.1': 'residential address of the applicant/Managing Director/Authorized Signatory not being in the same city or the State',
   'Para 6': 'classifying electricity connections as domestic or commercial, scrutinizing bill amounts, or deeming residential premises unfit for business',
+  'Para 6, agreements': 'inclusion of both the applicant\'s and lessor\'s names and the exact property address',
+  'Para 3.8.3(a)(iii), valid': 'along with a valid rent agreement',
+  'Annexure I, question 31': 'it should be ensured that it is not too old & you should upload latest copy of the electricity or water bill',
   'Annexure I, question 23': 'If the rent or lease agreement is registered, a clear and legible copy of the registered agreement corresponding to the declared address is required to be uploaded',
   'Annexure I, question 35': 'Will photos of the applicant or landlord on the premises be required or accepted as PPOB proof?',
   'Annexure I, question 36': 'Neither the Udyam/MSME certificate is required nor it can be treated as a proof',
@@ -104,8 +107,11 @@ export function statesOfPin(address) {
   return (pin && PIN.find(([re]) => re.test(pin))?.[1].split(',')) || null;
 }
 
+const OLD_AFTER_DAYS = 120;
+const isDate = (d) => /^\d{4}-\d{2}-\d{2}$/.test(d || '') && !Number.isNaN(Date.parse(d));
+export const showDate = (d) => (isDate(d) ? new Date(d).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) : d);
 export function checkPapers(input) {
-  const { address = '', papers = {}, applicant, cancelledGstin, premises, billInMyName } = input;
+  const { address = '', papers = {}, applicant, cancelledGstin, premises, billInMyName, today = new Date().toISOString().slice(0, 10) } = input;
   const needed = neededPapers(input);
   const findings = [];
   const add = (code, query, fix, para, reply, more) => findings.push({ code, query, fix, para, reply, ...more });
@@ -117,15 +123,22 @@ export function checkPapers(input) {
     add('STATE_MISMATCH', `You told me the business is in ${input.state}, but this PIN code is in ${places.join(' or ')}.`, 'Register in the state where the business place is. Correct the state or the address.', 'Para 3.2.2', 'The state and address of the business place now agree.');
   for (const n of needed) {
     const doc = papers[n.id];
-    if (!doc) { add('MISSING', `${SHORT_NAME[n.id]} is not attached.`, `Get this ready: ${n.label}.`, n.para, `${SHORT_NAME[n.id]} is attached.`); continue; }
-    if (doc.unclear) add('UNCLEAR', `${SHORT_NAME[n.id]} cannot be read clearly.`, 'Take a new photo in daylight showing all four corners.', 'Para 5.4(i)', `${SHORT_NAME[n.id]} is attached again as a clear copy.`);
+    if (!doc) { add('MISSING', `${SHORT_NAME[n.id]} is not attached.`, `Get this ready: ${n.label}.`, n.para, `${SHORT_NAME[n.id]} is attached.`, { slot: n.id }); continue; }
+    if (doc.unclear) add('UNCLEAR', `${SHORT_NAME[n.id]} cannot be read clearly.`, 'Take a new photo in daylight showing all four corners.', 'Para 5.4(i)', `${SHORT_NAME[n.id]} is attached again as a clear copy.`, { slot: n.id });
     if (doc.address && address && !sameAddress(doc.address, address))
-      add('ADDRESS_MISMATCH', `${SHORT_NAME[n.id]} shows "${doc.address}", but the application says "${address}".`, 'Correct the application if it is wrong, or use a paper that shows the right address.', 'Para 5.4(ii)', 'The address has been corrected and matching proof is attached.', { compare: [doc.address, address], paper: SHORT_NAME[n.id] });
+      add('ADDRESS_MISMATCH', `${SHORT_NAME[n.id]} shows "${doc.address}", but the application says "${address}".`, 'Correct the application if it is wrong, or use a paper that shows the right address.', 'Para 5.4(ii)', 'The address has been corrected and matching proof is attached.', { slot: n.id, compare: [doc.address, address], paper: SHORT_NAME[n.id] });
+    if (n.id === 'agreement' && doc.tenant && applicant && !sameName(doc.tenant, applicant))
+      add('TENANT_MISMATCH', `The rent agreement is for ${doc.tenant}, but the applicant is ${applicant}.`, 'Use an agreement in the name of the person or firm that is applying.', 'Para 6, agreements', 'A rent agreement in the name of the applicant is attached.', { slot: n.id });
+    if (n.id === 'agreement' && isDate(doc.validUntil) && doc.validUntil < today)
+      add('EXPIRED', `The rent agreement ended on ${showDate(doc.validUntil)}.`, 'Renew it and attach the valid one.', 'Para 3.8.3(a)(iii), valid', 'A valid rent agreement is attached.', { slot: n.id });
+    // The Circular says "latest copy" and "not too old", without a number. Four months covers one missed two-month bill.
+    if (n.id === 'ownership' && ['electricity_bill', 'water_bill'].includes(doc.kind) && isDate(doc.date) && (new Date(today) - new Date(doc.date)) / 864e5 > OLD_AFTER_DAYS)
+      add('OLD_BILL', `The bill is dated ${showDate(doc.date)}.`, 'Attach the latest bill. Officers look for a recent one.', 'Annexure I, question 31', 'The latest bill is attached.', { slot: n.id });
   }
   const own = needed.some(n => n.id === 'ownership') && papers.ownership?.name;
   const expected = premises === 'owned' || billInMyName || premises === 'noAgreement' ? applicant : premises === 'rented' || premises === 'family' ? papers.agreement?.name || papers.consent?.name : null; // inherited and co-working papers can be in more than one name
   if (own && expected && !sameName(own, expected))
-    add('NAME_MISMATCH', `The ownership paper is in the name of ${own}, but ${expected} was expected.`, 'Use a paper in the right name, or explain the link with proof.', 'Para 5.4(ii)', 'A valid ownership paper in the correct name is attached.');
+    add('NAME_MISMATCH', `The ownership paper is in the name of ${own}, but ${expected} was expected.`, 'Use a paper in the right name, or explain the link with proof.', 'Para 5.4(ii)', 'A valid ownership paper in the correct name is attached.', { slot: 'ownership' });
   if (cancelledGstin) add('CANCELLED_GSTIN', 'Another GSTIN on this PAN was cancelled or suspended.', 'File every pending return of that GSTIN, including the final return GSTR-10, and clear its dues before you apply.', 'Para 4', 'All returns of the earlier registration are filed and no dues are pending.');
   return { needed, findings, notNeeded: notNeeded(input) };
 }

@@ -29,7 +29,7 @@ const FAR = /other states?|another state|outside (the |my )?state|all over india
 const FOOD = /restaurant|\bdhaba|catering|caterer|\bcafe\b|\bhotel\b|tiffin|रेस्टोरेंट|ढाबा|कैटरिंग|टिफिन/;
 const LOCAL = /(same|within (the |my )?) ?state|(apne|isi) (sheher|shehar|state|rajya)|local(ly)?\b|(अपने|इसी) (शहर|राज्य)/;
 const NEAR = /\b(only|just|sirf|keval)\b|within|same state|सिर्फ|केवल/;
-const SENDS = /send|ship|deliver|supply|bhej|भेज|डिलीवर/;
+const SENDS = /\b(send|ship|deliver|suppl)|bhej|भेज|डिलीवर/;
 
 export function yesNo(text) {
   const t = text.normalize('NFC').toLowerCase();
