@@ -4,6 +4,7 @@ import { quickCheck } from './src/quick.js';
 import { newCase, hear, showFact } from './src/interview.js';
 import { PATHS, SOURCES, LIMITS, addressDiff } from './src/journey.js';
 import { el } from './src/dom.js';
+import { desk } from './src/desk.js';
 
 const $ = (id) => document.getElementById(id);
 
@@ -14,6 +15,8 @@ $('first').onsubmit = (e) => {
   location.href = '/app';
 };
 $('line').onkeydown = (e) => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); $('first').requestSubmit(); } };
+
+desk($('desk'));
 
 // ---- The balance ----
 const form = $('quick-check'), sales = $('sales'), STEP = 1e5;

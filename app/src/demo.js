@@ -5,5 +5,5 @@ export const EXAMPLES = [
   ['A salon in Lucknow', 'लखनऊ में मेरा सैलून है, महीने का डेढ़ लाख'],
 ];
 export const SAMPLE_PAPERS = {
-  applicant: 'Meena Joshi', address: 'Shop 4, Laxmi Road, Pune 411030', constitution: 'proprietor', place: 'rentedUnregistered', papers: { photo: {},
+  applicant: 'Meena Joshi', address: 'Shop 4, Laxmi Road, Pune 411030', constitution: 'proprietor', place: 'rentedUnregistered', papers: {
     agreement: { address: 'Shop No. 4, Laxmi Rd, Pune-411030', name: 'Suresh Kulkarni' }, ownership: { address: 'Shop 14, Laxmi Road, Pune 411030', name: 'S. Kulkarni Suresh' } } };

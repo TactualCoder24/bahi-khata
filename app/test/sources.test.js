@@ -10,8 +10,11 @@ for (const [id, s] of Object.entries(SOURCES))
   });
 
 import { PARA_QUOTES } from '../src/gst/officer.js';
-const instruction = flat(readFileSync(new URL('../sources/ins-03-2025.txt', import.meta.url), 'utf8').replace(/Page \d of 8/g, ''));
-for (const [para, quote] of Object.entries(PARA_QUOTES)) test(`${para}: quote is exact`, () => assert.ok(instruction.includes(flat(quote)), quote));
+const circular = flat(readFileSync(new URL('../sources/circular-257-2026.txt', import.meta.url), 'utf8'));
+for (const [para, quote] of Object.entries(PARA_QUOTES)) test(`${para}: quote is exact`, () => assert.ok(circular.includes(flat(quote)), quote));
+
+import { LETTERS } from '../src/gst/letters.js';
+for (const l of Object.values(LETTERS)) test(`${l.annex}: every line is the official wording`, () => { for (const x of l.lines) assert.ok(circular.includes(flat(x)), x); });
 
 import { ITEMS, gstFree } from '../src/gst/items.js';
 const rates = flat(readFileSync(new URL('../sources/gst-rates-2026.txt', import.meta.url), 'utf8'));

@@ -6,7 +6,7 @@ import { buildPack, packToText } from '../src/pack.js';
 
 const A = 'Shop 4, Laxmi Road, Pune 411030';
 const papers = { premises: 'rented', registered: false, constitution: 'proprietor', address: A, applicant: 'Meena Joshi',
-  papers: { photo: {}, agreement: { address: A }, ownership: { address: A } } };
+  papers: { photo: {}, agreement: { address: A } } };
 const talk = (c, ...lines) => { for (const l of lines) hear(c, l); return c; };
 const meena = () => talk(newCase(), 'Meri Pune mein saree ki dukaan hai, saal ka 28 lakh, sirf Maharashtra mein', 'nahi', 'taxable', 'no');
 
@@ -14,7 +14,7 @@ test('1. a changed fact changes the path', () => {
   const c = meena(); assert.equal(c.result.path, 'NOT_REQUIRED');
   talk(c, 'ab Gujarat bhi bhejte hain', 'no'); assert.equal(c.result.path, 'REGULAR');
 });
-test('2. missing landlord ID is found and the draft is held back', () => {
+test('2. a missing landlord paper is found and the draft is held back', () => {
   const p = buildPack(talk(meena(), 'ab Gujarat bhi bhejte hain', 'no'), papers);
   assert.ok(p.findings.some(f => f.code === 'MISSING')); assert.equal(p.draft.ready, false);
   assert.ok(p.reply.length > 0);

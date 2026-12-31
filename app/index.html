@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#9c1c2e">
-  <title>Bahi Khata: does your business need GST registration?</title>
-  <meta name="description" content="Explain your business in Hindi, Hinglish or English. Find your GST registration path, the papers you need and what an officer may question.">
+  <title>Bahi Khata: find the mistake before the GST officer does</title>
+  <meta name="description" content="Explain your business in Hindi, Hinglish or English. Bahi Khata finds your GST registration path and checks your papers for what an officer may question.">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%239c1c2e'/><path d='M25 0v32' stroke='%23f6dfa6' stroke-width='3' stroke-dasharray='5 3'/></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,7 +17,7 @@
   <a class="skip" href="#top">Skip to the page</a>
   <header class="tape">
     <a class="name" href="/">Bahi Khata</a>
-    <nav aria-label="Main"><a href="#weigh">Weigh your sales</a><a href="#what">What it does</a><a href="#how">How to use it</a></nav>
+    <nav aria-label="Main"><a href="#desk">Spot the mistake</a><a href="#what">What it does</a><a href="#weigh">Weigh your sales</a><a href="#how">How to use it</a></nav>
     <a class="open" href="/app">Open the guide</a>
   </header>
   <main id="top">
@@ -28,11 +28,29 @@
         <g text-anchor="middle" font-size="330"><text class="patch" x="590" y="300">बही खाता</text><text class="stitch" x="590" y="300">बही खाता</text><text class="fill" x="590" y="300">बही खाता</text></g>
       </svg>
       <form class="label" id="first" action="/app">
-        <h1>Does your shop need GST registration?</h1>
-        <label for="line">Write one line about your business, in Hindi, Hinglish or English</label>
+        <h1>Find the mistake before the GST officer does</h1>
+        <label for="line">Get your GST registration path, then have your papers checked. Start with one line about your business, in Hindi, Hinglish or English.</label>
         <textarea id="line" rows="2" maxlength="400" placeholder="kapde ki dukaan, Jaipur, saal ka 28 lakh"></textarea>
-        <div class="acts"><button>Find my GST path</button><a href="/app">or speak instead</a></div>
+        <div class="acts"><button>Start my GST file</button><a href="/app">or speak instead</a></div>
       </form>
+    </section>
+
+    <!-- The officer's desk: find the mistakes yourself. The answers come from the guide's own check. -->
+    <section class="desk" id="desk">
+      <header><h2>Be the GST officer for a minute</h2>
+        <p>A saree shop owner in Pune is registering for GST. The papers look fine, but three things do not match. Tap a mistake on any paper.</p></header>
+      <div class="papers"></div>
+      <div class="found"><p class="tally" role="status"></p><ol class="notes"></ol>
+        <button type="button" class="reveal">Show me the mistakes</button>
+        <div class="done" hidden><p>Any of these can bring a query and hold up a registration. The institute of chartered accountants says the GST portal has no preview before you submit. This is that preview.</p><a class="open" href="/app">Check my papers</a></div></div>
+      <p class="small">Made-up people and papers.</p>
+    </section>
+
+    <!-- One page of the book, filled in by running the real rules on a made-up shop -->
+    <section class="folio" id="what">
+      <header><h2>You talk. It keeps the book.</h2><p class="stamp">Made-up<br>example</p></header>
+      <div class="heads"><span>You say</span><span>Bahi Khata writes</span></div>
+      <ol id="ledger"></ol>
     </section>
 
     <!-- The shop balance: sales against the legal limit, decided by the real rules -->
@@ -56,13 +74,6 @@
           <g class="pan law"><path class="cord" d="M670 96L592 350M670 96L748 350"/><path class="iron" d="M632 350l-14-26 22-64h60l22 64-14 26z"/><path class="ring" d="M652 260q18-34 36 0"/><path class="dish" d="M576 350h188q-14 46-94 46t-94-46z"/><text id="limit" x="670" y="440"></text><text class="cap" id="limit-cap" x="670" y="468"></text></g>
         </g><circle class="pin" cx="400" cy="82" r="13"/>
       </svg>
-    </section>
-
-    <!-- One page of the book, filled in by running the real rules on a made-up shop -->
-    <section class="folio" id="what">
-      <header><h2>You talk. It keeps the book.</h2><p class="stamp">Made-up<br>example</p></header>
-      <div class="heads"><span>You say</span><span>Bahi Khata writes</span></div>
-      <ol id="ledger"></ol>
     </section>
 
     <!-- The accordion folds shopkeepers used in place of ruled lines -->

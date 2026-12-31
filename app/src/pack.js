@@ -1,5 +1,5 @@
 // Builds the regulatory-readiness decision pack from the case. Nothing here is sent anywhere.
-import { PATHS, SOURCES, QUESTIONS, PREMISES, CONSTITUTIONS, LIMITS, checkPapers } from './journey.js';
+import { PATHS, SOURCES, QUESTIONS, PREMISES, CONSTITUTIONS, LIMITS, checkPapers, letterFor, meterNumberNeeded } from './journey.js';
 import { formatINR } from './numbers.js';
 import { showFact } from './interview.js';
 
@@ -31,6 +31,7 @@ export function buildPack(c, papersInput) {
     put('applicable', 'Reply to any officer query (REG-03) in FORM GST REG-04 within 7 working days.', 'ins');
     if (path !== 'CASUAL') put('conditional', `Faster registration in 3 working days, if GST on sales to registered buyers is ${formatINR(LIMITS.fastTrackMonthlyTax.amount)} a month or less and Aadhaar is verified.`, 'r14a');
     put('conditional', 'A visit to your premises, if Aadhaar is not verified or the application is marked risky.', 'ins');
+    if (meterNumberNeeded(c.facts.state)) put('applicable', `The name of your electricity board and the consumer number on the bill. The form asks for both in ${c.facts.state}.`, 'meter');
     if (path === 'COMPOSITION') put('applicable', 'Choose the composition scheme in the application.', 's10');
     else if (compositionRefused) put('inapplicable', `Composition scheme. ${reasons.at(-1).text}`, reasons.at(-1).source);
     if (papersInput?.premises && papersInput.constitution) check = checkPapers({ ...papersInput, state: c.facts.state });
@@ -52,10 +53,11 @@ export function buildPack(c, papersInput) {
       ['Composition scheme', path === 'COMPOSITION' ? 'Yes' : 'No'],
       ['Reason to register', reasons[0].text]],
   } : null;
+  const letter = registering && check ? letterFor(papersInput) : null;
   const brief = path === 'ESCALATE' ? { question, facts, meanwhile, source: SOURCES[reasons[0].source],
     ask: 'Please confirm which rule applies, and note the provision you relied on.' } : null;
   return { path, registering, headline: PATHS[path], steps, reasons, groups, facts, needed: check?.needed || [], notNeeded: check?.notNeeded || [],
-    findings, reply: findings.map(f => ({ query: f.query, answer: f.reply, para: f.para })), draft, brief, log: c.log };
+    findings, reply: findings.map(f => ({ query: f.query, answer: f.reply, para: f.para })), draft, letter, brief, log: c.log };
 }
 
 export function packToText(p) {
@@ -65,10 +67,11 @@ export function packToText(p) {
   section('Business facts', p.facts.map(f => `${f.label}: ${f.value}`));
   for (const [g, title] of [['applicable', 'Applies'], ['conditional', 'Applies only if'], ['inapplicable', 'Does not apply'], ['unresolved', 'Not settled']])
     section(title, p.groups[g].map(r => `${r.text} [${SOURCES[r.source].name}]`));
-  section('What to do next [CBIC Instruction 03/2025-GST]', p.steps.map((s, i) => `${i + 1}. ${s}`));
+  section('What to do next [CBIC Circular 257/03/2026-GST]', p.steps.map((s, i) => `${i + 1}. ${s}`));
   section('Papers needed', p.needed.map(n => `${n.label} (${n.para})`));
   section('What an officer may question', p.findings.map(f => `${f.query} Fix: ${f.fix} (${f.para})`));
   if (p.draft) section(`Mock application, FORM GST REG-01 (${p.draft.ready ? 'papers complete' : 'not ready, fix the points above'})`, p.draft.fields.map(([k, v]) => `${k}: ${v}`));
+  if (p.letter) section(`${p.letter.title} (draft in the official format, ${SOURCES.ins.name}, ${p.letter.annex}). ${p.letter.how}`, p.letter.lines);
   section('Mock reply, FORM GST REG-04 (use only after fixing each point)', p.reply.map(r => `Query: ${r.query} Reply: ${r.answer}`));
   if (p.brief) section('Brief for a CA or GST officer', [`Question: ${p.brief.question}`, `Source: ${p.brief.source.name}`, `Safe step meanwhile: ${p.brief.meanwhile}`, p.brief.ask]);
   section('Record of the conversation', p.log.map(e => `${e.at.slice(11, 19)} ${e.type}: ${e.detail}`));

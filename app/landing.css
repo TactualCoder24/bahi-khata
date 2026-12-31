@@ -22,6 +22,20 @@
 .label textarea { display: block; width: 100%; margin: 8px 0 16px; border: 0; resize: none; scrollbar-width: none; color: var(--ink); font: 400 25px/40px var(--hand); height: 82px; padding: 4px 6px 0; background: repeating-linear-gradient(#0000 0 38px, #9fb0dc 38px 40px); border-radius: 0; } .label textarea::placeholder { color: #67719a; opacity: 1; }
 .acts { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px; } .acts a { font-weight: 500; text-underline-offset: 4px; padding: 10px 0; }
 
+/* The officer's desk: three papers on a dark table, marked in red pencil */
+.desk { background: var(--ink); color: #fff; padding: 84px var(--side) 72px; } .desk > * { max-width: 1240px; margin-inline: auto; } .desk header { display: grid; gap: 14px; margin-bottom: 44px; } .desk header p { font-size: 20px; max-width: 62ch; }
+.papers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px; align-items: start; }
+.sheet-paper { color: var(--ink); background: #fff; padding: 22px 22px 26px; box-shadow: 0 6px 0 #0c1536; } .sheet-paper h3 { font: 400 25px/1.1 var(--paint); margin: 0 0 16px; padding-bottom: 12px; border-bottom: 2px solid currentColor; }
+.bill { transform: rotate(-1.6deg); border-top: 12px solid var(--haldi); } .stamp-paper { transform: translateY(18px) rotate(.9deg); background: #e4f0e2; border: 5px double #2f6b4f; } .form-paper { transform: rotate(-.5deg); border-top: 12px solid #9fb0dc; }
+.sheet-paper dl { margin: 0; } .sheet-paper dt { font-size: 15.5px; color: var(--soft); } .sheet-paper dd { margin: 0 0 14px; font: 400 24px/1.6 var(--hand); }
+.sheet-paper button { all: unset; cursor: pointer; border-radius: 6px; padding: 4px 3px; } .sheet-paper button:hover { background: #f6dfa6; } .sheet-paper button:focus-visible { outline: 3px solid var(--cloth); }
+.sheet-paper .ringed { background: none; font-weight: 700; padding: 0 9px; box-shadow: 0 0 0 3.5px var(--cloth); border-radius: 50% 46% 52% 44%; animation: ring .3s ease-out; } @keyframes ring { from { box-shadow: 0 0 0 14px #9c1c2e00; } }
+.found { margin-top: 58px !important; } .tally { font: 400 28px/1.2 var(--paint); color: var(--haldi); }
+.notes { list-style: none; margin: 20px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px; } .notes li { border-top: 3px solid var(--haldi); padding-top: 14px; } .notes strong { display: block; font-size: 21px; line-height: 1.25; margin-bottom: 6px; } .notes p { margin-bottom: 8px; } .notes a { color: #f6dfa6; font-size: 16px; }
+.reveal { margin-top: 24px; background: none; color: #fff; border: 2px solid #f6dfa6; border-radius: 3px; font: 600 18px/1.2 'Anek Devanagari', sans-serif; padding: 13px 20px 9px; }
+.done { margin-top: 36px; display: flex; flex-wrap: wrap; align-items: center; gap: 18px 34px; } .done[hidden] { display: none; } .done p { font-size: 21px; max-width: 52ch; } .done .open { background: var(--haldi); color: var(--ink); }
+.desk > .small { margin-top: 30px; opacity: .85; } .desk :focus-visible { outline-color: var(--haldi); }
+
 /* Balance */
 .weigh { background: var(--haldi); padding: 84px var(--side) 60px; display: grid; grid-template-columns: minmax(320px, 5fr) 7fr; gap: 40px 64px; align-items: center; }
 .controls { display: grid; gap: 16px; } .controls h2 { margin-bottom: 10px; }
@@ -62,6 +76,7 @@ html:has(.landing) { scroll-padding-top: var(--bar); }
   .tape nav { display: none; } .tape .open { margin-left: auto; }
   .hero { padding: 44px 34px 60px; } .hero .title { margin-bottom: 18px; } .label { padding: 28px 24px 24px; } .label textarea { font-size: 21px; }
   .quilt rect:first-child { x: 9px; y: 9px; width: calc(100% - 18px); height: calc(100% - 18px); } .quilt rect:last-child { x: 18px; y: 18px; width: calc(100% - 36px); height: calc(100% - 36px); }
+  .desk { padding: 56px var(--side); } .papers, .notes { grid-template-columns: minmax(0, 1fr); } .stamp-paper { transform: rotate(.9deg); }
   .weigh { grid-template-columns: minmax(0, 1fr); padding: 56px var(--side) 40px; gap: 20px; } .scale text { font-size: 46px; } .scale .cap { font-size: 28px; }
   .folio { padding: 60px var(--side); } .heads { display: none; } #ledger { border-top: 3px double var(--cloth); font-size: 21px; } #ledger li { grid-template-columns: minmax(0, 1fr); } .says { padding: 18px 0 4px; } #ledger .writes { padding: 6px 0 18px 18px !important; border-top: 0; } .writes strong { font-size: 24px; }
   .folds { padding-top: 56px; } .folds ol { grid-template-columns: minmax(0, 1fr); } .folds li { padding: 22px var(--side) 26px 104px; position: relative; } .folds li::before { position: absolute; left: var(--side); font-size: 68px; }

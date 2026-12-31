@@ -143,3 +143,7 @@ mark { display: inline-block; line-height: 1.15; background: var(--haldi); color
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } .wave b { transform: scaleY(.7); } }
 @media print { .bar, .foot, .skip, .cover, .no-print, .jump { display: none; } .book { display: block; } .sheet, .query { break-inside: avoid; } }
+
+.proof { display: block; max-width: min(100%, 420px); max-height: 300px; margin: 0 0 14px; border: 1px solid #c3cfeb; }
+.letter p { margin: 0 0 .7em; }
+.letter mark { background: none; color: inherit; padding: 0; border-bottom: 2px dotted currentColor; }

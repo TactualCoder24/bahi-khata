@@ -154,10 +154,10 @@ export function hear(c, text, ai = null, papersInput = null) {
   return next(c);
 }
 
-// Current procedure, where the saved Rules are older than CBIC Instruction 03/2025-GST or easy to misread.
+// Current procedure, where the saved Rules are easy to misread.
 const SETTLED = [
   'Time for approval: 7 working days if papers are complete. 30 days if a visit is needed, which happens without Aadhaar authentication or for a risky application. Any longer period in the Rules is out of date.',
-  'Proof of the place (CBIC Instruction 03/2025-GST): if the owner owns it, one document such as the electricity bill is enough and the officer should not ask for more. If it is rented, the rent agreement and one proof in the landlord\'s name. Questions about a rent agreement: a bill in the owner\'s own name for their own home or shop means no rent agreement is needed. Start with that, then give the rented case.',
+  'Proof of the place (CBIC Circular 257/03/2026-GST): if the owner owns it, one document in their name, such as the latest electricity bill, is enough. If it is rented with a registered agreement, that agreement alone is enough. If the agreement is not registered, the agreement and one paper in the landlord\'s name. With no agreement, an undertaking (Annexure V) and a bill in the owner\'s own name. If family owns it, a consent letter on plain paper (Annexure VI) and one paper in that person\'s name. Questions about a rent agreement: a bill in the owner\'s own name for their own home or shop means no rent agreement is needed. Start with that, then give the rented case.',
   'One registration in a state covers all shops in that state. Separate registrations for each shop are optional (section 25(2)).',
   'The owner applies on the GST portal. Bahi Khata files nothing.',
 ];

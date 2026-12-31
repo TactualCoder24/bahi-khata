@@ -10,9 +10,14 @@ It is a hackathon prototype. It files nothing, approves nothing, and is not a go
 
 ![The landing page: a red cloth account book with a paper label to write on](screenshots/cover.png)
 
+![Three papers with the mistakes ringed in red: a different shop number, a PIN code from another state, and two landlord names](screenshots/desk.png)
+
 | Weigh your sales against the limit | See the result change when the business does |
 |---|---|
 | ![A shop balance with yearly sales on one pan and the GST limit on the other](screenshots/balance.png) | ![A handwritten ledger where the old result is struck out](screenshots/ledger.png) |
+
+## Why a check before applying
+The Institute of Chartered Accountants of India told the government in October 2026 that the GST portal [has no preview before submission](https://a2ztaxcorp.net/wp-content/uploads/2026/10/ICAI-Suggestions-on-Registartion-and-Refund-processes.pdf), and that the resulting errors often end in rejections or notices. CBIC's circular of the same month says wrong or insufficient details of the business place are one of the major reasons for rejections and queries. Bahi Khata is that missing check: it compares the owner's papers with the application the way an officer would, before anything is sent.
 
 ## Run it
 Needs Node 22 or newer. No packages to install.
@@ -41,7 +46,7 @@ Import the repository on Vercel, set Root Directory to `app`, and add `GEMINI_AP
 2. `app/src/gst/rules.js` decides the path with ordinary code. AI never decides.
 3. `app/ask.js` answers the owner's own questions. Code finds the right sections, AI writes a short answer and copies the words that prove it, and code rejects the answer if those words are not in the document or if it contains a number the document does not. It never answers "ask a CA".
 4. `app/src/interview.js` asks a question only if an answer could change the result, and confirms a number only if a likely mishearing would change it.
-5. `app/src/gst/officer.js` checks papers against CBIC Instruction 03/2025-GST, the instruction officers follow.
+5. `app/src/gst/officer.js` checks papers against CBIC Circular 257/03/2026-GST (26 October 2026), the newest rules on what owners attach and what officers may question. `app/src/gst/letters.js` prepares the consent letter, undertaking or affidavit in that circular's own format.
 6. `app/src/pack.js` writes the decision pack, mock REG-01, mock REG-04 reply or CA brief.
 
 Everything specific to GST is in `app/src/gst/`. Official documents are in `app/sources/`. Tests check that every fixed quote is really in them and is still the law today. `app/sources/law-now.txt` holds the current wording of the Act and Rules (to 31 October 2025, from ICAI's bare-law book) and the rules changed on 1 November 2026.
@@ -64,17 +69,18 @@ The rules were improved after seeing set 1, so the baseline flatters them: on fi
 
 These voices are synthetic, and bugs found with these clips were fixed, so they are no longer unseen. "Monthly 1 and a half lakhs" was read as half a lakh in this run; that is fixed and tested, but the table is unchanged. The unnoticed error was "furniture" heard as "printing". Results vary between runs.
 
-**Owners' own questions (real AI):** 24 development questions, all as expected on their latest run. Two of them have no answer in the documents, and Bahi Khata said so. Of 6 new questions, 4 were right the first time and 2 were held back instead of guessed. Both now work, so those are no longer unseen. The expected answers were checked against the documents, not by a CA.
+**Owners' own questions (real AI):** 36 questions, all as expected on their latest run. Two of them have no answer in the documents, and Bahi Khata said so. Six were written for Circular 257 and were right the first time. Adding the circular broke one older question (what happens to a registration when the owner dies); it was fixed and rerun. In the last round two calls were first refused by the free-tier limit and were right when repeated. The questions were used while building, so they are not unseen, and the expected answers were checked against the documents, not by a CA.
 
 **Paper photos:** 5 of 5 fictional papers handled correctly, including tilted, dim and Hindi ones. In later repeat runs some calls were refused by the free-tier limit; every answered call in the runs checked was right. In one earlier run the AI accepted a blurred bill, so the app now measures blur itself.
 
 **Misheard numbers (simulation, 259 trials):** never confirming gives 52 wrong paths; always confirming gives 0 with 259 extra questions; Bahi Khata gives 0 with 117. The mishearings come from Bahi Khata's own list, so this shows the logic works, not how microphones perform.
 
 ## Speed and cost
-- AI replies: about 1 second for text and 2 for speech or a photo (medians). The slowest was about 17 seconds, when the free tier was busy.
-- If the AI is busy, the server retries and switches model. If that fails, the recording is kept and can be sent again.
+- An owner's typed question is answered in about 1.1 to 1.3 seconds (median of 30 on the development computer, slowest 10). It used to take about 7 in one timed run online, because two steps ran one after the other.
+- Speech gets a reply about 2 seconds after the speaker stops. The microphone notices silence and stops by itself.
+- If an AI model is slow or busy, a second one starts and the faster reply wins. If both fail, the recording is kept and can be sent again.
 - Cost now: nothing, on the free tier.
-- Paid estimate: about $0.003 a case (roughly 30 paise at an assumed ₹90 to the dollar). This uses measured tokens (about 500 in and 115 out per spoken answer, 1,180 in and 65 out per photo), 6 spoken answers, 2 photos, and list prices of $0.30 and $2.50 per million tokens. Each question the owner asks adds about $0.0015, because the passages are sent along. Check the current prices before quoting this.
+- Paid estimate: about $0.003 a case (roughly 30 paise at an assumed ₹90 to the dollar). This uses measured tokens (about 500 in and 115 out per spoken answer, 1,180 in and 65 out per photo), 6 spoken answers, 2 photos, and list prices of $0.30 and $2.50 per million tokens. Each question the owner asks adds about $0.0015, because the passages are sent along, and up to twice that when a second search or model is needed. Check the current prices before quoting this.
 
 ## Not yet tested
 - Real people's voices and accents, and real phone photos
@@ -82,6 +88,7 @@ These voices are synthetic, and bugs found with these clips were fixed, so they 
 
 ## Known limits
 - All states are covered. Four points the documents do not settle get a safe step and a ready brief: marketplace goods sellers between ₹20 lakh and ₹40 lakh, small handicraft makers selling to other states, exempt sellers who pay reverse charge, and restaurants wanting both composition and a delivery app. Goods missing from the rate chart are handled the same way.
-- The law text is current to 31 October 2025 plus Notification 05/2026. The rate chart is current to 31 March 2026. Later changes must be added by hand.
+- The saved copy of Circular 257 comes from a tax website, because no CBIC link was found. Two separately hosted copies have identical text.
+- The law text is current to 31 October 2025 plus Notification 05/2026 and its correction of 25 November 2026. The rate chart is current to 31 March 2026. Later changes must be added by hand.
 - Agents, temporary stalls, reverse charge and handicrafts are noticed only if the owner mentions them. SEZ units and companies' papers are not covered or detected.
 - Mixed taxable and exempt sales are not analysed.

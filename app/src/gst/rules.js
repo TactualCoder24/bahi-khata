@@ -53,8 +53,10 @@ export const SOURCES = {
     quote: 'whether the invoice for the further supply of goods on behalf of the principal is being issued by the agent or not' },
   rates: { name: 'GST rate chart of goods, West Bengal Commercial Taxes, up to 31 March 2026', about: 'Which goods are taxed', file: 'gst-rates-2026.pdf',
     quote: 'CONSOLIDATED GST RATE CHART OF GOODS' },
-  ins: { name: 'CBIC Instruction 03/2025-GST', about: 'What officers may ask for', file: 'ins-03-2025.pdf',
-    quote: 'should not ask any presumptive query which is not related to the documents or information submitted by the applicant' },
+  ins: { name: 'CBIC Circular 257/03/2026-GST', about: 'What to attach and what officers may ask', file: 'circular-257-2026.pdf',
+    quote: 'the proper officer may seek a clarification or information or documents through a notice in FORM GST REG-03, within seven working days' },
+  meter: { name: 'CBIC Circular 257/03/2026-GST', about: 'Electricity details in some states', file: 'circular-257-2026.pdf',
+    quote: 'Name of Electricity Board or Unit and Consumer Account Number/ Electricity Consumer Number is mandatory' },
 };
 
 export const STATES = ['Andhra Pradesh', 'Assam', 'Bihar', 'Chhattisgarh', 'Delhi', 'Goa', 'Gujarat', 'Haryana', 'Himachal Pradesh',

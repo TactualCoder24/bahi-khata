@@ -5,6 +5,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { STATES } from './src/gst/rules.js';
 import { TOPIC_NAMES } from './src/gst/explain.js';
+import { fastest } from './race.js';
 import { loadPassages, search, problemWith, askPrompt, ASK_SCHEMA } from './ask.js';
 
 const HERE = fileURLToPath(new URL('.', import.meta.url));
@@ -49,16 +50,10 @@ async function gemini(prompt, schema, file, text) {
     method: 'POST', signal: AbortSignal.timeout(12000), headers: { 'Content-Type': 'application/json', 'x-goog-api-key': KEY },
     body: JSON.stringify({ contents: [{ parts }], generationConfig: { temperature: 0, responseMimeType: 'application/json', responseSchema: schema } }),
   });
-  // The free tier is sometimes busy or over its per-minute limit. A second model has its own limit.
-  let model, res = null;
-  for (const [name, pause] of [[MODEL, 0], [BACKUP, 0], [MODEL, 1500], [BACKUP, 1500]]) {
-    if (Date.now() - started > 20000) break;
-    await new Promise(r => setTimeout(r, pause));
-    model = name; res = await call(name).catch(() => null);
-    if (res && res.status !== 429 && res.status < 500) break;
-    console.log(`${name} busy (${res?.status || 'no answer'}), trying again`);
-  }
-  if (!res?.ok) throw new Error(`Gemini answered ${res?.status || 'too slowly'}`);
+  // The free tier is sometimes slow, busy or over its per-minute limit. A second model has its own limit.
+  // For text, the backup answered in about 0.8 s and the main model in 1 to 4 s (measured 31 December 2026), so it goes first.
+  const order = file ? [MODEL, BACKUP] : [BACKUP, MODEL];
+  const { model, res } = await fastest(call, [...order, ...order], { wait: file ? 3500 : 1500 });
   const body = await res.json();
   const out = JSON.parse(body.candidates[0].content.parts.map(p => p.text || '').join(''));
   const usage = { model, ms: Date.now() - started, in: body.usageMetadata?.promptTokenCount, out: (body.usageMetadata?.candidatesTokenCount || 0) + (body.usageMetadata?.thoughtsTokenCount || 0) };
